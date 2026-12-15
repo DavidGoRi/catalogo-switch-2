@@ -17,7 +17,7 @@ export default defineConfig({
             { name: 'react', test: /node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/ },
             { name: 'motion', test: /node_modules[\\/](motion|framer-motion|motion-dom|motion-utils)[\\/]/ },
             // Catálogo y precios aparte: cambian a diario y así el código sigue en caché
-            { name: 'datos', test: /src[\\/]data[\\/]/ },
+            { name: 'datos', test: /src[\\/]data[\\/](?!historial)/ },
           ],
         },
       },

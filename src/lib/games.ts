@@ -30,6 +30,10 @@ export interface Precios {
   digital: { precio: number; url: string; precioMejora?: number } | null
   ofertas: Oferta[]
   actualizado: string
+  /** Precio más bajo registrado en el historial (fecha ISO) y desde cuándo hay datos. */
+  minimos?: Partial<Record<'nuevo' | 'usado' | 'digital', { precio: number; fecha: string; desde: string }>>
+  /** Bajada reciente (últimos 7 días) del mejor precio nuevo o digital. */
+  bajada?: { tipo: 'nuevo' | 'digital'; antes: number; ahora: number; pct: number; fecha: string }
 }
 
 export interface Juego {
@@ -59,7 +63,7 @@ export const juegos = datos as Juego[]
 
 export const generos = [...new Set(juegos.flatMap(j => j.generos))].sort((a, b) => a.localeCompare(b, 'es'))
 
-export type Orden = 'fecha' | 'alfabetico' | 'genero' | 'precio-nuevo' | 'precio-usado'
+export type Orden = 'fecha' | 'alfabetico' | 'genero' | 'precio-nuevo' | 'precio-usado' | 'bajada'
 export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones' | 'multiplataforma'
 export type FiltroEstado = 'todos' | 'disponible' | 'proximamente'
 export type FiltroFormato = 'todos' | 'fisico' | 'digital'
@@ -135,6 +139,9 @@ export function filtrarJuegos(lista: Juego[], f: Filtros): Juego[] {
     const precio = (j: Juego) => (f.orden === 'precio-nuevo' ? j.precios?.nuevo?.minimo : j.precios?.usado?.minimo) ?? Infinity
     return res.sort((a, b) => precio(a) - precio(b) || porTitulo(a, b))
   }
+  // Mayor bajada de precio primero; después, el resto por fecha
+  if (f.orden === 'bajada')
+    return res.sort((a, b) => (b.precios?.bajada?.pct ?? 0) - (a.precios?.bajada?.pct ?? 0) || claveFecha(b).localeCompare(claveFecha(a)) || porTitulo(a, b))
   // Fecha: lo más reciente (y lo próximo) primero
   return res.sort((a, b) => claveFecha(b).localeCompare(claveFecha(a)) || porTitulo(a, b))
 }

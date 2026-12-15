@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'motion/react'
 import { formatoEuros, type Juego } from '../lib/games'
 import { CountUp } from './CountUp'
+import { PriceHistory } from './PriceHistory'
 
 const fecha = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })
 
@@ -66,6 +67,16 @@ export function PriceSection({ juego }: { juego: Juego }) {
           </p>
         )}
       </div>
+
+      {p?.bajada && (
+        <p className="inline-flex flex-wrap items-center gap-2 rounded-2xl bg-emerald-600/10 px-4 py-2.5 text-sm text-emerald-900 dark:bg-emerald-500/15 dark:text-emerald-200">
+          <span aria-hidden className="text-emerald-600 dark:text-emerald-400">▼</span>
+          <strong>El precio {p.bajada.tipo === 'nuevo' ? 'nuevo' : 'digital'} ha bajado un {p.bajada.pct}%</strong>
+          <span>
+            de {formatoEuros(p.bajada.antes)} a {formatoEuros(p.bajada.ahora)} el {fecha.format(new Date(p.bajada.fecha))}
+          </span>
+        </p>
+      )}
 
       <div className="grid gap-3 sm:grid-cols-3">
         {destacados.map((d, i) => {
@@ -171,6 +182,8 @@ export function PriceSection({ juego }: { juego: Juego }) {
           {proximamente ? 'Todavía no hay precios: el juego aún no ha salido.' : 'No hemos encontrado precios de este juego en las tiendas consultadas.'}
         </p>
       )}
+
+      {p && <PriceHistory juego={juego} />}
 
       <p className="text-xs text-zinc-500 dark:text-zinc-400">
         Los precios pueden haber cambiado desde la última actualización: compruébalos en la tienda antes de comprar. Solo se tiene en cuenta la edición física estándar;

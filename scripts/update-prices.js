@@ -587,7 +587,7 @@ for (const j of juegos) {
     } else {
       // Fuente no consultada o caída: se conservan sus ofertas, marcadas como desactualizadas si falló
       for (const o of previas.filter(o => nombres.includes(o.tienda.split(' · ')[0]) || (f === 'eshop' && o.tipo === 'digital')))
-        ofertas.push(fallidas.has(f) ? { ...o, desactualizado: true } : o)
+        ofertas.push(fallidas.has(f) && (!o.consultado || o.consultado < HOY) ? { ...o, desactualizado: true } : o)
     }
   }
   // Las manuales se vuelven a leer siempre del archivo (no se arrastran de la ejecución anterior)
@@ -624,6 +624,45 @@ for (const j of juegos) {
   }
   if (n) j.fisico = true
 }
+
+// --- Historial de precios (src/data/historial.json): un punto cada vez que cambia el mejor precio ---
+// Formato: { id: { nuevo: [[fechaISO, precio], ...], usado: [...], digital: [...] } }. Se guardan 2 años.
+const RUTA_HISTORIAL = join(raiz, 'src/data/historial.json')
+const historial = existsSync(RUTA_HISTORIAL) ? JSON.parse(readFileSync(RUTA_HISTORIAL, 'utf8')) : {}
+const AHORA = new Date().toISOString().slice(0, 16) + 'Z'
+const limite = new Date(Date.now() - 730 * 864e5).toISOString()
+const HORAS_MINIMAS = 6 // un precio anterior que duró menos que esto no cuenta para una "bajada"
+for (const j of juegos) {
+  if (!j.precios) continue
+  const h = (historial[j.id] ??= {})
+  const actual = { nuevo: j.precios.nuevo?.minimo, usado: j.precios.usado?.minimo, digital: j.precios.digital?.precio }
+  for (const [tipo, precio] of Object.entries(actual)) {
+    if (!precio) continue
+    const serie = (h[tipo] ??= [])
+    if (serie.at(-1)?.[1] !== precio) serie.push([AHORA, precio])
+    while (serie.length > 1 && serie[0][0] < limite) serie.shift()
+  }
+  // Mínimo histórico y bajada reciente (nuevo y digital; el usado es una mediana y varía demasiado)
+  const minimos = {}
+  let bajada = null
+  for (const tipo of ['nuevo', 'usado', 'digital']) {
+    const serie = h[tipo]
+    if (!serie?.length || !actual[tipo]) continue
+    const min = serie.reduce((a, p) => (p[1] < a[1] ? p : a))
+    minimos[tipo] = { precio: min[1], fecha: min[0], desde: serie[0][0] }
+    if (tipo === 'usado' || serie.length < 2) continue
+    const [tUlt, pUlt] = serie.at(-1), [tAnt, pAnt] = serie.at(-2)
+    const dias = (Date.now() - Date.parse(tUlt)) / 864e5
+    const duro = (Date.parse(tUlt) - Date.parse(tAnt)) / 3600e3
+    const pct = Math.round((1 - pUlt / pAnt) * 100)
+    if (pUlt < pAnt && dias <= 7 && duro >= HORAS_MINIMAS && pct >= 5 && pAnt - pUlt >= 1 && (!bajada || pct > bajada.pct))
+      bajada = { tipo, antes: pAnt, ahora: pUlt, pct, fecha: tUlt }
+  }
+  j.precios.minimos = minimos
+  if (bajada) j.precios.bajada = bajada
+  else delete j.precios.bajada
+}
+writeFileSync(RUTA_HISTORIAL, JSON.stringify(historial) + '\n')
 
 writeFileSync(RUTA_JSON, JSON.stringify(juegosTodos, null, 2) + '\n')
 // Hora de la última consulta completa (la web la muestra en la cabecera)

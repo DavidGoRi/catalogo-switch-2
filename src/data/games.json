@@ -45,7 +45,19 @@
         "nombre": "Nintendo Switch 2 Welcome Tour",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -130,7 +142,24 @@
         "nombre": "Mario Kart World",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 65,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -226,7 +255,24 @@
         "nombre": "Donkey Kong Bananza",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 56.12,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 55,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -275,7 +321,19 @@
         "nombre": "Drag x Drive",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -309,7 +367,14 @@
         "nombre": "Fast Fusion",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -333,7 +398,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -390,7 +456,19 @@
         "nombre": "Survival Kids",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 32.57,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -416,7 +494,7 @@
       "nuevo": {
         "minimo": 69.99,
         "tienda": "GAME",
-        "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556"
+        "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054"
       },
       "usado": {
         "minimo": 60,
@@ -463,7 +541,24 @@
         "nombre": "Hyrule Warriors: La era del destierro",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 60,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -542,7 +637,24 @@
         "nombre": "Kirby Air Riders",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 38.45,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -576,7 +688,14 @@
         "nombre": "POOL ROOM BILLIARD",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -611,7 +730,14 @@
         "nombre": "TOKYO SCRAMBLE",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -636,7 +762,7 @@
       "nuevo": {
         "minimo": 69.99,
         "tienda": "GAME",
-        "url": "https://www.game.es/mario-tennis-fever-switch-2/259559"
+        "url": "https://www.game.es/mario-tennis-fever-nintendo-switch-2/251057"
       },
       "usado": {
         "minimo": 50,
@@ -699,7 +825,24 @@
         "nombre": "Mario Tennis Fever",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 50,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -794,7 +937,24 @@
         "nombre": "Pokémon Pokopia",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 60,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -829,7 +989,14 @@
         "nombre": "CARD&CASINO",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -900,7 +1067,24 @@
         "nombre": "Yoshi and the Mysterious Book",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 50,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -934,7 +1118,14 @@
         "nombre": "eFootball™ Kick-Off!",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -1027,7 +1218,24 @@
         "nombre": "Star Fox",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 53,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1114,7 +1322,24 @@
         "nombre": "Splatoon Raiders",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1202,7 +1427,24 @@
         "nombre": "Orbitals",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1290,7 +1532,24 @@
         "nombre": "Fire Emblem: Fortune's Weave",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 55,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1325,7 +1584,14 @@
         "nombre": "Beyond the Dark: Nightwatch",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -1394,7 +1660,24 @@
         "nombre": "Nintendo Switch Sports Resort",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1471,7 +1754,24 @@
         "nombre": "The Legend of Zelda: Ocarina of Time",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 57,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1506,7 +1806,14 @@
         "nombre": "Mouse Work",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -1562,7 +1869,19 @@
         "nombre": "Metroid Ravenous",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1627,7 +1946,19 @@
         "nombre": "Kirby and the World Beyond",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 79.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1675,7 +2006,19 @@
         "nombre": "The Duskbloods",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1704,7 +2047,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -1728,7 +2072,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -1752,7 +2097,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -1776,7 +2122,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -1830,7 +2177,14 @@
           "consultado": "2026-12-15"
         }
       ],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1859,7 +2213,7 @@
       "nuevo": {
         "minimo": 79.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-switch-2-edition-1598259.html"
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html"
       },
       "usado": {
         "minimo": 60,
@@ -1899,7 +2253,24 @@
         "nombre": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 60,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -1963,7 +2334,19 @@
         "nombre": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2057,7 +2440,24 @@
         "nombre": "Kirby y la tierra olvidada – Nintendo Switch 2 Edition + El mundo astral",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 63,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2148,7 +2548,24 @@
         "nombre": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 60,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2235,7 +2652,24 @@
         "nombre": "Leyendas Pokémon: Z-A – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2348,7 +2782,24 @@
         "nombre": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2433,7 +2884,24 @@
         "nombre": "Animal Crossing: New Horizons – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 64.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2526,7 +2994,19 @@
         "nombre": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Encuentro en el Parque Belabel",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2612,7 +3092,24 @@
         "nombre": "Pikmin 4 – Nintendo Switch 2 Edition + Academia Dandori",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 66.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 57.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2680,7 +3177,24 @@
         "nombre": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 82.61,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 52.5,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2751,7 +3265,19 @@
         "nombre": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2837,7 +3363,24 @@
         "nombre": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 50.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 64.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2900,7 +3443,19 @@
         "nombre": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -2941,7 +3496,14 @@
         "nombre": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -2972,7 +3534,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -3056,7 +3619,24 @@
         "nombre": "Rune Factory: Guardians of Azuma Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 46.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -3102,7 +3682,14 @@
         "nombre": "No Man's Sky – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3150,7 +3737,14 @@
         "nombre": "Sid Meier’s Civilization® VII – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3192,7 +3786,14 @@
         "nombre": "Tamagotchi Plaza Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3239,7 +3840,14 @@
         "nombre": "Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3285,7 +3893,14 @@
         "nombre": "Shadow Labyrinth Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3375,7 +3990,24 @@
         "nombre": "Story of Seasons: Grand Bazaar Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 32,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -3455,7 +4087,24 @@
         "nombre": "High On Life: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 42.5,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 14.59,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -3535,7 +4184,24 @@
         "nombre": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 41,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 19.5,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -3581,7 +4247,14 @@
         "nombre": "Lynked: Banner of the Spark – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 13.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3622,7 +4295,14 @@
         "nombre": "KUUKIYOMI 4: Consider It Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 12.79,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3669,7 +4349,14 @@
         "nombre": "Trails in the Sky 1st Chapter: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 60.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3765,7 +4452,24 @@
         "nombre": "Hades II – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -3811,7 +4515,14 @@
         "nombre": "FINAL FANTASY TACTICS - The Ivalice Chronicles Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3858,7 +4569,14 @@
         "nombre": "BALL x PIT – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -3886,7 +4604,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -3967,7 +4686,24 @@
         "nombre": "DAVE THE DIVER Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 43.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -4015,7 +4751,14 @@
         "nombre": "Overcooked! 2 – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4043,7 +4786,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -4087,7 +4831,14 @@
         "nombre": "INAZUMA ELEVEN: Heroes' Victory Road - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 72.26,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4135,7 +4886,14 @@
         "nombre": "Hello Kitty Island Adventure Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4163,7 +4921,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -4209,7 +4968,14 @@
         "nombre": "Brotato - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 4.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4254,7 +5020,14 @@
         "nombre": "ONE PIECE: PIRATE WARRIORS 4 Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4316,7 +5089,19 @@
         "nombre": "SHUTEN ORDER - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 70.72,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 52.48,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -4364,7 +5149,14 @@
         "nombre": "Red Dead Redemption: Nintendo Switch 2™ Edition ",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4410,7 +5202,14 @@
         "nombre": "Simogo Legacy Collection - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4457,7 +5256,14 @@
         "nombre": "Sonic Racing: CrossWorlds - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -4503,7 +5309,14 @@
         "nombre": "Storm Lancers – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4549,7 +5362,14 @@
         "nombre": "Little Rocket Lab - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 11.69,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4593,7 +5413,14 @@
         "nombre": "Divinity: Original Sin 2 - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4638,7 +5465,14 @@
         "nombre": "Teenage Mutant Ninja Turtles: Splintered Fate – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 7,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4685,7 +5519,14 @@
         "nombre": "A-Train: All Aboard! Tourism Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 65.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4733,7 +5574,14 @@
         "nombre": "BEYBLADE X EVOBATTLE Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 58.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4778,7 +5626,14 @@
         "nombre": "Cast n Chill - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.79,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4824,7 +5679,14 @@
         "nombre": "Factorio – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 32,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4890,7 +5752,19 @@
         "nombre": "Stardew Valley – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -4938,7 +5812,14 @@
         "nombre": "PRITTO PRISONER - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 10.73,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -4986,7 +5867,14 @@
         "nombre": "Overrogue Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5031,7 +5919,14 @@
         "nombre": "Sail Forth – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.54,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5078,7 +5973,14 @@
         "nombre": "Isekai Rondo Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5125,7 +6027,14 @@
         "nombre": "The Rumble Fish 2 - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 8.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5171,7 +6080,14 @@
         "nombre": "Core Keeper – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5238,7 +6154,19 @@
         "nombre": "Dispatch Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 21.74,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -5286,7 +6214,14 @@
         "nombre": "Card-en-Ciel Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 27.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5334,7 +6269,14 @@
         "nombre": "Novel Rogue Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5381,7 +6323,14 @@
         "nombre": "4PGP - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 11.24,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5462,7 +6411,24 @@
         "nombre": "Hollow Knight – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 36.45,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -5510,7 +6476,14 @@
         "nombre": "SUPER BOMBERMAN COLLECTION - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5558,7 +6531,14 @@
         "nombre": "Braid, Anniversary Edition – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 16.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5592,7 +6572,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -5638,7 +6619,14 @@
         "nombre": "Subnautica - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5684,7 +6672,14 @@
         "nombre": "Subnautica: Below Zero - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5732,7 +6727,14 @@
         "nombre": "The Fox's Way Home – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 18.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5792,7 +6794,19 @@
         "nombre": "Minishoot' Adventures – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "usado": {
+          "precio": 95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5838,7 +6852,14 @@
         "nombre": "Planet of Lana II: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5883,7 +6904,14 @@
         "nombre": "Cozy Grove – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 6.68,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5923,7 +6951,14 @@
         "nombre": "R-Type Tactics I • II Cosmos – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 54.98,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -5964,7 +6999,14 @@
         "nombre": "BANG! BANG! BANDITS Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 35.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6025,7 +7067,19 @@
         "nombre": "Human Fall Flat - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -6070,7 +7124,14 @@
         "nombre": "Psyvariar 3 – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6116,7 +7177,14 @@
         "nombre": "Disney Dreamlight Valley – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6154,7 +7222,14 @@
         "nombre": "Tales of the Shire: A The Lord of The Rings™ Game – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 32.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6202,7 +7277,14 @@
         "nombre": "Demon Castle Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6247,7 +7329,14 @@
         "nombre": "Dinkum – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6292,7 +7381,14 @@
         "nombre": "Fruit Mountain Party – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6338,7 +7434,14 @@
         "nombre": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 12.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6384,7 +7487,14 @@
         "nombre": "Lorelei and the Laser Eyes – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 11.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6429,7 +7539,14 @@
         "nombre": " Sayonara Wild Hearts - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 5.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6477,7 +7594,14 @@
         "nombre": "Chippy&Noppo – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 21.79,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6511,7 +7635,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -6557,7 +7682,14 @@
         "nombre": "Skyship Quest Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6603,7 +7735,14 @@
         "nombre": "Blood: Refreshed Supply™ - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6650,7 +7789,14 @@
         "nombre": "Dream Town Island – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6697,7 +7843,14 @@
         "nombre": "LOLLIPOP CHAINSAW RePOP Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 32.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6743,7 +7896,14 @@
         "nombre": "Mina the Hollower - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6791,7 +7951,14 @@
         "nombre": "RollerCoaster Tycoon® Classic – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6838,7 +8005,14 @@
         "nombre": "Touhou Yukkuri Mountain – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 16.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6885,7 +8059,14 @@
         "nombre": "Isekai Villain Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -6912,7 +8093,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -6960,7 +8142,14 @@
         "nombre": "Dark Auction – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 31.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7006,7 +8195,14 @@
         "nombre": "Unrailed 2: Back on Track – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7052,7 +8248,14 @@
         "nombre": "The Drifter – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.5,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7098,7 +8301,14 @@
         "nombre": "Citizen Sleeper – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7132,7 +8342,7 @@
       "nuevo": {
         "minimo": 49.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-citizen-sleeper-2-starward-vector-1671192.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-citizen-sleeper-2-starward-vector-ns2-juego-de-rol-181192410.html"
       },
       "usado": null,
       "digital": {
@@ -7157,7 +8367,19 @@
         "nombre": "Citizen Sleeper 2: Starward Vector – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -7204,7 +8426,14 @@
         "nombre": "Game Dev Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7251,7 +8480,14 @@
         "nombre": "Botany Manor – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7320,7 +8556,19 @@
         "nombre": "Moonlight Peaks – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -7368,7 +8616,14 @@
         "nombre": "Gunvolt Chronicles: Luminous Avenger iX 1+2 Dual Collection Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7415,7 +8670,14 @@
         "nombre": "STARBITES - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 54.98,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7460,7 +8722,14 @@
         "nombre": "Cozy Grove: Camp Spirit – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.98,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7494,7 +8763,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -7571,7 +8841,19 @@
         "nombre": "Go-Go Town! – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -7609,7 +8891,14 @@
         "nombre": "Outlaws + Handful of Missions: Remaster – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 27.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7657,7 +8946,14 @@
         "nombre": "Dungeon Village 2 – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7705,7 +9001,14 @@
         "nombre": "Memory of Memorie : A Chill Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7751,7 +9054,14 @@
         "nombre": "SOMA – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 28.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7796,7 +9106,14 @@
         "nombre": "LEGO® Party! - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7829,7 +9146,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -7862,7 +9180,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -7909,7 +9228,14 @@
         "nombre": "Jumbo Airport Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 7.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -7950,7 +9276,14 @@
         "nombre": "Blazblue Entropy Effect X – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 26.69,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8009,7 +9342,19 @@
         "nombre": "1000xRESIST – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -8055,7 +9400,14 @@
         "nombre": "Another Crab's Treasure – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8101,7 +9453,14 @@
         "nombre": "Pipistrello and the Cursed Yoyo – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8149,7 +9508,14 @@
         "nombre": "Wobbly Life - Nintendo Switch™  2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8194,7 +9560,14 @@
         "nombre": "Blood Dungeon - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8240,7 +9613,14 @@
         "nombre": "Lou's Lagoon – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8287,7 +9667,14 @@
         "nombre": "The Ramen Sensei – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8334,7 +9721,14 @@
         "nombre": "Asdivine Knot Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.74,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8380,7 +9774,14 @@
         "nombre": "Deep Rock Galactic: Survivor - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 12.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8425,7 +9826,14 @@
         "nombre": "Woodo – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8499,7 +9907,24 @@
         "nombre": "Absolum - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 55.97,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -8546,7 +9971,14 @@
         "nombre": "Another Eden Begins Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 33.74,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8587,7 +10019,14 @@
         "nombre": "hololive Treasure Mountain MegaPack – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 22.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8634,7 +10073,14 @@
         "nombre": "Spirit Valor Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8723,7 +10169,24 @@
         "nombre": "Trails in the Sky 2nd Chapter – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "usado": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 64.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -8768,7 +10231,14 @@
         "nombre": "Twofold – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8802,7 +10272,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -8849,7 +10320,14 @@
         "nombre": "Party Party Time 3 Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 6,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8895,7 +10373,14 @@
         "nombre": "FOUNTAINS - Nintendo Switch™ 2 Edition ",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8940,7 +10425,14 @@
         "nombre": "SiN Reloaded: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -8987,7 +10479,14 @@
         "nombre": "Alphadia I & II Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9034,7 +10533,14 @@
         "nombre": "Viractal: Will You Trust Your Party? Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 35.91,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9081,7 +10587,14 @@
         "nombre": "Burger Bistro Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9127,7 +10640,14 @@
         "nombre": "Astral Ascent – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9175,7 +10695,14 @@
         "nombre": "Colorbound – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9235,7 +10762,19 @@
         "nombre": "Harvest Moon®: Echoes of Teradea - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 53.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -9283,7 +10822,14 @@
         "nombre": "Azure Striker Gunvolt Trilogy Enhanced Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 43.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9330,7 +10876,14 @@
         "nombre": "Cult of the Lamb – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9379,7 +10932,14 @@
         "nombre": "Darkest Dungeon II – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 41.48,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9427,7 +10987,14 @@
         "nombre": "Hitman: Absolution - Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 26.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9473,7 +11040,14 @@
         "nombre": "Reel Fishing®: Days of Summer - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9521,7 +11095,14 @@
         "nombre": "Urban Myth Dissolution Center – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 18.48,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9549,7 +11130,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -9595,7 +11177,14 @@
         "nombre": "Manairons - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9642,7 +11231,14 @@
         "nombre": "Shelterra the Skyworld - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9687,7 +11283,14 @@
         "nombre": "A Little to the Left Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9746,7 +11349,19 @@
         "nombre": "The Slormancer – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -9799,7 +11414,19 @@
         "nombre": "Just Dance: Decades of Hits - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "usado": {
+          "precio": 28.49,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9845,7 +11472,14 @@
         "nombre": "Rooftops & Alleys: The Parkour Game – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9890,7 +11524,14 @@
         "nombre": "Prinny Party: Going Overboard! – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9935,7 +11576,14 @@
         "nombre": "Herdling - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 23.79,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -9982,7 +11630,14 @@
         "nombre": "Station Manager – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10027,7 +11682,14 @@
         "nombre": "Alphadia III Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10068,7 +11730,14 @@
         "nombre": "Reverie in the Moonlight – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 9.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10116,7 +11785,14 @@
           "consultado": "2026-12-15"
         }
       ],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -10150,7 +11826,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10195,7 +11872,14 @@
         "nombre": "Sugardew Island - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 11.89,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10270,7 +11954,19 @@
         "nombre": "Thief: The Dark Project Remastered: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -10304,7 +12000,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10339,7 +12036,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10372,7 +12070,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10439,7 +12138,19 @@
         "nombre": "Terranigma – Nintendo Switch 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -10467,7 +12178,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10502,7 +12214,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10537,7 +12250,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10579,7 +12293,14 @@
           "consultado": "2026-12-15"
         }
       ],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 42.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -10613,7 +12334,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10646,7 +12368,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10679,7 +12402,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10712,7 +12436,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10745,7 +12470,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10778,7 +12504,8 @@
       "usado": null,
       "digital": null,
       "ofertas": [],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {}
     },
     "fisico": false
   },
@@ -10812,7 +12539,7 @@
       "nuevo": {
         "minimo": 42.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-culdcept-begins-1623659.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-culdcept-begins-nintendo-switch-aventura-173965933.html"
       },
       "usado": null,
       "digital": {
@@ -10855,7 +12582,19 @@
         "nombre": "Culdcept BEGINS - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 42.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -10902,7 +12641,14 @@
         "nombre": "System Shock® 2: 25th Anniversary Remaster - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10949,7 +12695,14 @@
         "nombre": "The Exit 8 Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 4.99,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z"
+        }
+      }
     },
     "fisico": false
   },
@@ -10984,7 +12737,14 @@
         "nombre": "EA SPORTS™ Madden NFL 26",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11041,7 +12801,19 @@
         "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11091,7 +12863,19 @@
         "nombre": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11154,7 +12938,24 @@
         "nombre": "FINAL FANTASY VII REMAKE INTERGRADE",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 32,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11232,7 +13033,24 @@
         "nombre": "Cyberpunk 2077: Ultimate Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11312,7 +13130,24 @@
         "nombre": "ELDEN RING Tarnished Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 79.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 50,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11382,7 +13217,24 @@
         "nombre": "SPLIT FICTION",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 38,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11445,7 +13297,24 @@
         "nombre": "Yakuza 0 Director’s Cut",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 27.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11494,7 +13363,19 @@
         "nombre": "Street Fighter™ 6",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 48.17,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11543,7 +13424,19 @@
         "nombre": "HITMAN World of Assassination – Signature Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 66.31,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11621,7 +13514,24 @@
         "nombre": "Hogwarts Legacy",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 35,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 17.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11710,7 +13620,24 @@
         "nombre": "WILD HEARTS S",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 29.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11780,7 +13707,24 @@
         "nombre": "Daemon X Machina: Titanic Scion",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 46.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11816,7 +13760,14 @@
         "nombre": "WWE 2K25 Edición Estándar",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11912,7 +13863,24 @@
         "nombre": "DRAGON QUEST I & II HD-2D Remake",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 64.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 38.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -11991,7 +13959,24 @@
         "nombre": "OCTOPATH TRAVELER 0",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 54.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12070,7 +14055,24 @@
         "nombre": "DRAGON QUEST VII Reimagined",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12142,7 +14144,24 @@
         "nombre": "Resident Evil Requiem",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 60,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12168,7 +14187,7 @@
       "nuevo": {
         "minimo": 71.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-adventures-of-elliot-the-millennium-tales-game-key-card-1620443.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-adventures-of-elliot-the-millennium-tales-accion-172072922.html"
       },
       "usado": null,
       "digital": {
@@ -12202,7 +14221,19 @@
         "nombre": "The Adventures of Elliot: The Millennium Tales",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 71.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12266,7 +14297,24 @@
         "nombre": "Persona 3 Reload",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 63.22,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 43,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12346,7 +14394,24 @@
         "nombre": "DRAGON BALL: Sparking! ZERO",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 39.47,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12418,7 +14483,24 @@
         "nombre": "Star Wars Outlaws Gold Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 28.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 28.98,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12492,7 +14574,24 @@
         "nombre": "Cronos: The New Dawn",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 30,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12580,7 +14679,24 @@
         "nombre": "Little Nightmares III",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 36.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12645,7 +14761,24 @@
         "nombre": "Disgaea 7 Complete",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 63.3,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 27.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12697,7 +14830,19 @@
         "nombre": "EA SPORTS FC™ 26",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "usado": {
+          "precio": 20,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12734,7 +14879,14 @@
         "nombre": "Farming Simulator: Signature Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12785,7 +14937,19 @@
         "nombre": "Little Nightmares Enhanced Edition - Complete Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12824,7 +14988,14 @@
         "nombre": "Bob Esponja: Titanes de las mareas",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12883,7 +15054,19 @@
         "nombre": "Monster Hunter Stories 3: Twisted Reflection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 38.49,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -12956,7 +15139,24 @@
         "nombre": "Yakuza Kiwami 2",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 25,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13037,7 +15237,24 @@
         "nombre": "Yakuza Kiwami 3 & Dark Ties",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13109,7 +15326,24 @@
         "nombre": "Mortal Kombat: Legacy Kollection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 39,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.59,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13159,7 +15393,19 @@
         "nombre": "Goodnight Universe",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13185,7 +15431,7 @@
       "nuevo": {
         "minimo": 46.1,
         "tienda": "MediaMarkt · vendido por Electro MGD",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-marvel-cosmic-invasion-1611530.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-marvel-cosmic-invasion-accion-166737143.html"
       },
       "usado": {
         "minimo": 38.95,
@@ -13240,7 +15486,24 @@
         "nombre": "MARVEL Cosmic Invasion",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 46.1,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 38.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13306,7 +15569,24 @@
         "nombre": "Ys X: Proud Nordics",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 75.12,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 54.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13379,7 +15659,24 @@
         "nombre": "Assassin's Creed Shadows",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 30,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13406,7 +15703,7 @@
       "nuevo": {
         "minimo": 35.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-squirrel-with-a-gun-game-key-card-1609071.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-squirrel-with-a-gun-accion-165066124.html"
       },
       "usado": null,
       "digital": {
@@ -13431,7 +15728,19 @@
         "nombre": "Squirrel with a Gun",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 35.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13497,7 +15806,24 @@
         "nombre": "ChromaGun 2: Dye Hard",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 42.69,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 21,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13578,7 +15904,24 @@
         "nombre": "The Rogue Prince of Persia™",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 30.32,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 21,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13630,7 +15973,19 @@
         "nombre": "The Elder Scrolls V: Skyrim Anniversary Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 77.32,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13712,7 +16067,19 @@
         "nombre": "LEGO® Batman™: El Legado del Caballero Oscuro",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 41.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13764,7 +16131,19 @@
         "nombre": "Gear.Club Unlimited 3",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13836,7 +16215,24 @@
         "nombre": "PRAGMATA",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 54.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 48.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.59,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13917,7 +16313,24 @@
         "nombre": "DYNASTY WARRIORS: ORIGINS",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 41.47,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -13989,7 +16402,24 @@
         "nombre": "The Legend of Heroes: Trails beyond the Horizon",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14047,7 +16477,19 @@
         "nombre": "Layers of Fear: The Final Masterpiece Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14120,7 +16562,24 @@
         "nombre": "MIO: Memories in Orbit",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 44.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14202,7 +16661,24 @@
         "nombre": "REANIMAL",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 51.29,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14254,7 +16730,19 @@
         "nombre": "Fallout 4: Anniversary Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "usado": {
+          "precio": 56.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14319,7 +16807,24 @@
         "nombre": "Indiana Jones y el Gran Círculo™",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 69.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14390,7 +16895,24 @@
         "nombre": "FINAL FANTASY VII REBIRTH",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 35,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14470,7 +16992,24 @@
         "nombre": "Digimon Story Time Stranger",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 43.98,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14547,7 +17086,19 @@
         "nombre": "The Disney Afternoon Collection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14585,7 +17136,14 @@
         "nombre": "Granblue Fantasy: Relink - Endless Ragnarok",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 38.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14659,7 +17217,24 @@
         "nombre": "WWE 2K26 Edición Estándar",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 53.36,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 29,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14684,7 +17259,7 @@
       "nuevo": {
         "minimo": 24.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-high-on-life-2-game-key-card-1618382.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-2-accion-170246364.html"
       },
       "usado": null,
       "digital": {
@@ -14717,7 +17292,19 @@
         "nombre": "High On Life 2",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 24.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 27.36,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14777,7 +17364,19 @@
         "nombre": "FATAL FRAME II: Crimson Butterfly REMAKE　 ",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14858,7 +17457,24 @@
         "nombre": "Blue Prince",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14884,7 +17500,7 @@
       "nuevo": {
         "minimo": 27.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-starship-troopers-ultimate-bug-war-game-key-card-1618660.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-starship-troopers-ultimate-bug-war-accion-170246455.html"
       },
       "usado": null,
       "digital": {
@@ -14917,7 +17533,19 @@
         "nombre": "Starship Troopers: Ultimate Bug War!",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 27.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -14997,7 +17625,24 @@
         "nombre": "Super Meat Boy 3D",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 35,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 17.49,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15034,7 +17679,14 @@
         "nombre": "Rushing Beat X: Return of Brawl Brothers",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15085,7 +17737,19 @@
         "nombre": "Truxton Extreme",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 22.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15112,7 +17776,7 @@
       "nuevo": {
         "minimo": 36.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-smalland-survive-the-wilds-game-key-card-1671763.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-smalland-survive-the-wilds-ns2-aventura-182960099.html"
       },
       "usado": null,
       "digital": {
@@ -15137,7 +17801,19 @@
         "nombre": "Smalland: Survive the Wilds",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 36.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15197,7 +17873,19 @@
         "nombre": "R-Type Dimensions III",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15261,7 +17949,24 @@
         "nombre": "Tales of ARISE - Beyond the Dawn Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 37.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15334,7 +18039,24 @@
         "nombre": "Monopoly: Star Wars™ Heroes vs. Villains",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 19.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 15,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15386,7 +18108,19 @@
         "nombre": "inKONBINI: One Store. Many Stories",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 20.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15445,7 +18179,19 @@
         "nombre": "Bandit Trap",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15526,7 +18272,24 @@
         "nombre": "Minecraft Dungeons II",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15597,7 +18360,24 @@
         "nombre": "Bluey's Quest For The Gold Pen",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 28,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15662,7 +18442,24 @@
         "nombre": "MOUSE: P.I. For Hire",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 30,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15687,7 +18484,7 @@
       "nuevo": {
         "minimo": 34.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-coffee-talk-tokyo-1667037.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-coffee-talk-tokyo-nintendo-switch-2-aventura-177395306.html"
       },
       "usado": null,
       "digital": {
@@ -15720,7 +18517,19 @@
         "nombre": "Coffee Talk Tokyo",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 14.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15770,7 +18579,19 @@
         "nombre": "DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15831,7 +18652,19 @@
         "nombre": "SnowRunner",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.98,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -15912,7 +18745,24 @@
         "nombre": "Onimusha: Way of the Sword",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 55,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 55.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16002,7 +18852,24 @@
         "nombre": "Lies of P: Complete Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 52.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16053,7 +18920,19 @@
         "nombre": "Devil May Cry 5 Devil Hunter Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16113,7 +18992,19 @@
         "nombre": "Little Nightmares II Enhanced Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16186,7 +19077,24 @@
         "nombre": "Rayman Legends Retold",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16212,7 +19120,7 @@
       "nuevo": {
         "minimo": 29.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-solarpunk-1668787.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-solarpunk-ns2-aventura-179667357.html"
       },
       "usado": null,
       "digital": {
@@ -16253,7 +19161,19 @@
         "nombre": "Solarpunk",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 18.39,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16280,7 +19200,7 @@
       "nuevo": {
         "minimo": 66.32,
         "tienda": "MediaMarkt · vendido por Electro MGD",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-dragons-dogma-2-dark-arisen-game-key-card-1669772.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragons-dogma-2-dark-arisen-ns2-accion-181190122.html"
       },
       "usado": {
         "minimo": 49.95,
@@ -16319,7 +19239,24 @@
         "nombre": "Dragon's Dogma 2: Dark Arisen",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 66.32,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 49.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16361,7 +19298,14 @@
           "consultado": "2026-12-15"
         }
       ],
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16433,7 +19377,24 @@
         "nombre": "FINAL FANTASY RESONANCE",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 49,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16484,7 +19445,19 @@
         "nombre": "PAW Patrol™: Mundo Dino",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16549,7 +19522,24 @@
         "nombre": "SHINOBI: Art of Vengeance",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 52.1,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 42,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16575,7 +19565,7 @@
       "nuevo": {
         "minimo": 39.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-destroy-all-humans-game-key-card-1625489.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-destroy-all-humans-nintendo-switch-2-accion-175525238.html"
       },
       "usado": null,
       "digital": {
@@ -16600,7 +19590,19 @@
         "nombre": "Destroy All Humans!",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16672,7 +19674,24 @@
         "nombre": "Sonic Frontiers - Definitive Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 35,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16744,7 +19763,24 @@
         "nombre": "Hell is Us",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16809,7 +19845,24 @@
         "nombre": "Stellar Blade™ Complete Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 47.98,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16868,7 +19921,19 @@
         "nombre": "Resident Evil 2 Deluxe Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16927,7 +19992,19 @@
         "nombre": "Resident Evil 3",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -16986,7 +20063,19 @@
         "nombre": "Resident Evil 4 Gold Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17036,7 +20125,19 @@
         "nombre": "Godzilla: Destroy All Monsters Melee Remastered",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17102,7 +20203,19 @@
         "nombre": "Order of the Sinking Star",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 30.49,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17161,7 +20274,19 @@
         "nombre": "Tomb Raider: Legacy of Atlantis",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17219,7 +20344,19 @@
         "nombre": "Romancing SaGa 3: Destinies United",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17271,7 +20408,19 @@
         "nombre": "Yu-Gi-Oh! TAG FORCE GX",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 46.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17334,7 +20483,24 @@
         "nombre": "EA SPORTS FC™ 27",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17372,7 +20538,14 @@
         "nombre": "Hello Kitty Party Land",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17398,7 +20571,7 @@
       "nuevo": {
         "minimo": 41.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-blueys-happy-snaps-ed-deluxe-game-key-card-1625690.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-happy-snaps-ed-deluxe-nintendo-switch-2-aventura-175526522.html"
       },
       "usado": null,
       "digital": {
@@ -17423,7 +20596,19 @@
         "nombre": "Bluey's Happy Snaps",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 41.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17449,7 +20634,7 @@
       "nuevo": {
         "minimo": 39.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-tormented-souls-ii-1671401.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-tormented-souls-ii-ns2-terror-181192403.html"
       },
       "usado": {
         "minimo": 33.95,
@@ -17487,7 +20672,24 @@
         "nombre": "Tormented Souls 2",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 33.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17558,7 +20760,24 @@
         "nombre": "Hasbro Games™ Junior Collection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 31.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17610,7 +20829,19 @@
         "nombre": "Disney Epic Mickey: Rebrushed",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 48.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17636,7 +20867,7 @@
       "nuevo": {
         "minimo": 39.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-destroy-all-humans-2-reprobed-1646874.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-destroy-all-humans-2-reprobed-nintendo-switch-2-accion-177395253.html"
       },
       "usado": null,
       "digital": {
@@ -17669,7 +20900,19 @@
         "nombre": "Destroy All Humans! 2 - Reprobed",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17748,7 +20991,24 @@
         "nombre": "Village in the Shade",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 46.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17787,7 +21047,14 @@
         "nombre": "Starsand Island",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17825,7 +21092,14 @@
         "nombre": "Momento",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 13.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17884,7 +21158,19 @@
         "nombre": "Spyro™: A Realm Beyond",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -17910,7 +21196,7 @@
       "nuevo": {
         "minimo": 42.12,
         "tienda": "MediaMarkt · vendido por Todoconsolas",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-wanderstop-1666596.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wanderstop-nsw2-aventura-177395209.html"
       },
       "usado": null,
       "digital": {
@@ -17936,7 +21222,19 @@
         "nombre": "Wanderstop",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 42.12,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 15.59,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18000,7 +21298,24 @@
         "nombre": "The Walking Dead: Streets of Survival",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 22.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18072,7 +21387,24 @@
         "nombre": "Tales of Eternia Remastered",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 27.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18111,7 +21443,14 @@
         "nombre": "Moonlighter 2: The Endless Vault",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 22.49,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18177,7 +21516,19 @@
         "nombre": "HOT WHEELS™ Infinite Rush",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18203,7 +21554,7 @@
       "nuevo": {
         "minimo": 44.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-disgaea-mayhem-deluxe-edition-game-key-card-1623656.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-mayhem-deluxe-edition-ns2-juego-de-rol-173965588.html"
       },
       "usado": null,
       "digital": {
@@ -18244,7 +21595,19 @@
         "nombre": "Disgaea Mayhem",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18269,7 +21632,7 @@
       "nuevo": {
         "minimo": 49.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-brigandine-abyss-deluxe-edition-game-key-card-1646865.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
       "usado": {
         "minimo": 42.45,
@@ -18315,7 +21678,24 @@
         "nombre": "BRIGANDINE ABYSS",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 42.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18340,7 +21720,7 @@
       "nuevo": {
         "minimo": 34.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-octopath-traveler-ii-game-key-card-1670672.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html"
       },
       "usado": null,
       "digital": {
@@ -18381,7 +21761,19 @@
         "nombre": "OCTOPATH TRAVELER II",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18406,7 +21798,7 @@
       "nuevo": {
         "minimo": 34.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-octopath-traveler-game-key-card-1670671.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
       "usado": null,
       "digital": {
@@ -18447,7 +21839,19 @@
         "nombre": "Octopath Traveler™ ",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18497,7 +21901,19 @@
         "nombre": "The Eminence in Shadow: Phantom Echoes",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18522,7 +21938,7 @@
       "nuevo": {
         "minimo": 34.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-supermarket-simulator-game-key-card-1671701.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-supermarket-simulator-ns2-simulaciones-182960070.html"
       },
       "usado": null,
       "digital": {
@@ -18547,7 +21963,19 @@
         "nombre": "Supermarket Simulator ",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18605,7 +22033,19 @@
         "nombre": "Adorable Adventures",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18665,7 +22105,19 @@
         "nombre": "Armatus",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18724,7 +22176,19 @@
         "nombre": "Ys VIII: Lacrimosa of DANA",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18790,7 +22254,19 @@
         "nombre": "Shrek 2 Remastered",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18871,7 +22347,24 @@
         "nombre": "It Takes Two",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 33.92,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18923,7 +22416,19 @@
         "nombre": "Nicktoons & The Dice of Destiny",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -18982,7 +22487,19 @@
         "nombre": "Marvel's Guardians of the Galaxy: Encore Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19019,7 +22536,14 @@
         "nombre": "Outbound",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19070,7 +22594,19 @@
         "nombre": "NBA 2K27",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "usado": {
+          "precio": 47.5,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19097,7 +22633,7 @@
       "nuevo": {
         "minimo": 71.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-wo-long-fallen-dynasty-complete-edition-game-key-card-1670406.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wo-long-fallen-dynasty-complete-edition-ns2-juego-de-rol-181192442.html"
       },
       "usado": {
         "minimo": 51,
@@ -19135,7 +22671,24 @@
         "nombre": "Wo Long: Fallen Dynasty Complete Edition",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 71.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 51,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19161,7 +22714,7 @@
       "nuevo": {
         "minimo": 36.9,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-remothered-red-nuns-legacy-ed-deluxe-game-key-card-1627906.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-remothered-red-nuns-legacy-nintendo-switch-2-aventura-175525992.html"
       },
       "usado": null,
       "digital": {
@@ -19186,7 +22739,19 @@
         "nombre": "Remothered: Red Nun's Legacy",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 36.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19273,7 +22838,24 @@
         "nombre": "The Crew Motorfest",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 46.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 37,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 49.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19345,7 +22927,24 @@
         "nombre": "Minecraft",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 24.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19371,7 +22970,7 @@
       "nuevo": {
         "minimo": 47.95,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-cotton-reboot-1669703.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-cotton-reboot-ns2-aventura-181189762.html"
       },
       "usado": null,
       "digital": {
@@ -19396,7 +22995,19 @@
         "nombre": "Cotton Reboot!",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 47.95,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19467,7 +23078,24 @@
         "nombre": "Metaphor: ReFantazio",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "usado": {
+          "precio": 39.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19527,7 +23155,19 @@
         "nombre": "LEGO® Harry Potter™ Collection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 29.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19577,7 +23217,19 @@
         "nombre": "DRAGON QUEST MONSTERS: El reino marchito",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19603,7 +23255,7 @@
       "nuevo": {
         "minimo": 39.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-two-point-hospital-full-health-collection-game-key-card-1671527.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-two-point-hospital-full-health-collection-ns2-simulaciones-181190107.html"
       },
       "usado": null,
       "digital": {
@@ -19628,7 +23280,19 @@
         "nombre": "Two Point Hospital: Full Health Collection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19688,7 +23352,19 @@
         "nombre": "Ratatan",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 44.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 34.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19727,7 +23403,14 @@
         "nombre": "Diablo® IV: Age of Hatred Collection",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19785,7 +23468,19 @@
         "nombre": "Danganronpa 2x2",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 59.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19823,7 +23518,14 @@
         "nombre": "Monster Hunter Wilds",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   },
@@ -19849,7 +23551,7 @@
       "nuevo": {
         "minimo": 71.99,
         "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-my-hero-academia-alls-justice-game-key-card-1669040.html"
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-my-hero-academia-alls-justice-ns2-accion-179667802.html"
       },
       "usado": null,
       "digital": {
@@ -19874,7 +23576,19 @@
         "nombre": "MY HERO ACADEMIA: All’s Justice",
         "consultado": "2026-12-15"
       },
-      "actualizado": "2026-12-15"
+      "actualizado": "2026-12-15",
+      "minimos": {
+        "nuevo": {
+          "precio": 71.99,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        },
+        "digital": {
+          "precio": 46.89,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z"
+        }
+      }
     },
     "fisico": true
   }

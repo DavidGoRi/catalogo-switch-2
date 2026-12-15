@@ -5,7 +5,7 @@ import type { FiltroEstado, FiltroFormato, FiltroTipo, Filtros, Orden } from '..
 const TIPOS: FiltroTipo[] = ['todos', 'exclusivos', 'ediciones', 'multiplataforma']
 const ESTADOS: FiltroEstado[] = ['todos', 'disponible', 'proximamente']
 const FORMATOS: FiltroFormato[] = ['todos', 'fisico', 'digital']
-const ORDENES: Orden[] = ['fecha', 'alfabetico', 'genero', 'precio-nuevo', 'precio-usado']
+const ORDENES: Orden[] = ['fecha', 'alfabetico', 'genero', 'precio-nuevo', 'precio-usado', 'bajada']
 const numero = (v: string | null) => (v !== null && v !== '' && Number.isFinite(Number(v)) ? Number(v) : null)
 
 const valido = <T extends string>(v: string | null, lista: T[], def: T): T =>

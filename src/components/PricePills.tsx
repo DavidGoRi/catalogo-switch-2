@@ -16,6 +16,11 @@ export function PricePills({ juego }: { juego: Juego }) {
         Usado{' '}
         {p?.usado ? <>desde <strong className="font-semibold tabular-nums">{formatoEuros(p.usado.minimo)}</strong></> : <span>· {vacio}</span>}
       </span>
+      {p?.bajada && (
+        <span className={`${pildora} bg-emerald-600 font-semibold text-white`} title={`${p.bajada.tipo === 'nuevo' ? 'Nuevo' : 'Digital'}: antes ${formatoEuros(p.bajada.antes)}, ahora ${formatoEuros(p.bajada.ahora)}`}>
+          <span aria-hidden>▼</span> Bajada −{p.bajada.pct}%
+        </span>
+      )}
     </div>
   )
 }

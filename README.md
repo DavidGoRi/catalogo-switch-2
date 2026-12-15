@@ -164,7 +164,28 @@ El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se
 
 **Actualización cada hora:** `.github/workflows/prices.yml` ejecuta el script cada hora (minuto 17) en GitHub Actions y sube `games.json` y `PRECIOS.md` solo si cambian. Cada ejecución completa guarda su hora en `src/data/meta.json`, y al publicar, `pages.yml` toma la hora de la última ejecución correcta, así que la cabecera de la web muestra cuándo se comprobaron los precios ("hace 12 minutos"). El punto se pone ámbar si la última comprobación tiene más de 3 horas.
 
-Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403: sus precios solo se renuevan cuando el script se ejecuta desde tu PC, y mientras tanto se muestran los últimos conocidos con ⚠️. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
+Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403. Por eso hay también una actualización desde tu PC (abajo); un precio conservado solo lleva ⚠️ si es de otro día.
+
+**Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: `git pull`, consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Si tienes cambios sin subir en el repositorio, no hace nada; si choca con una actualización de GitHub Actions, descarta la suya y lo intenta en la hora siguiente. Deja un resumen en `.cache/actualizar-local.log`.
+
+La lanza cada hora (en el minuto 47, para no coincidir con GitHub en el 17) la tarea programada de Windows `CatalogoSwitch2-precios`, solo con tu sesión iniciada y sin abrir ventanas:
+
+```powershell
+# Crearla (ya está creada en este PC)
+schtasks /Create /TN "CatalogoSwitch2-precios" /SC HOURLY /MO 1 /ST 21:47 /TR "conhost.exe --headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\Users\<usuario>\Documents\Switch2Catalogo\scripts\actualizar-local.ps1\""
+schtasks /Run /TN "CatalogoSwitch2-precios"      # lanzarla ahora
+schtasks /Change /TN "CatalogoSwitch2-precios" /DISABLE   # pausarla
+schtasks /Delete /TN "CatalogoSwitch2-precios" /F         # quitarla
+```
+
+### Historial y bajadas de precio
+
+Cada consulta añade a `src/data/historial.json` un punto por juego y tipo (nuevo, usado, digital) cuando cambia el mejor precio, y guarda dos años. Con eso:
+
+- `precios.minimos`: el precio más bajo registrado de cada tipo y su fecha. La ficha muestra una gráfica escalonada (con tabla) y avisa si el juego está en su mínimo.
+- `precios.bajada`: si en los últimos 7 días el mejor precio nuevo o digital ha bajado al menos un 5 % (y 1 €) respecto a un precio que duró 6 horas o más. La tarjeta lleva la etiqueta "Bajada −X %" y se puede ordenar por "Mayor bajada de precio". El usado no cuenta porque es una mediana de anuncios y varía mucho.
+
+El historial se descarga aparte (unos 6 kB comprimidos) solo al abrir una ficha. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
 
 ## Despliegue
 
