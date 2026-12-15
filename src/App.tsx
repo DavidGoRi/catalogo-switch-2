@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import { useParams } from 'react-router-dom'
 import { AnimatePresence, LayoutGroup } from 'motion/react'
 import { AnimatedBackground } from './components/AnimatedBackground'
+import { Chollos } from './components/Chollos'
 import { Filters } from './components/Filters'
 import { GameDetail } from './components/GameDetail'
 import { GameGrid } from './components/GameGrid'
@@ -9,11 +10,12 @@ import { Header } from './components/Header'
 import { SearchBar } from './components/SearchBar'
 import { useFiltros } from './hooks/useFiltros'
 import { useTema } from './hooks/useTema'
-import { filtrarJuegos, generos, juegos } from './lib/games'
+import { chollos, filtrarJuegos, generos, juegos } from './lib/games'
 
 const exclusivos = juegos.filter(j => j.tipo === 'Exclusivo').length
 const ediciones = juegos.filter(j => j.tipo === 'Switch 2 Edition').length
 const multiplataforma = juegos.filter(j => j.multiplataforma).length
+const listaChollos = chollos(juegos)
 
 export default function App() {
   const { id } = useParams()
@@ -63,6 +65,8 @@ export default function App() {
           onLimpiar={limpiar}
           activos={activos}
         />
+        {/* Los chollos solo se muestran en la portada, sin filtros: con filtros estorbarían */}
+        {activos === 0 && <Chollos lista={listaChollos} />}
         <main id="catalogo" tabIndex={-1} className="outline-none">
           <h2 className="sr-only">Juegos</h2>
           <GameGrid juegos={visibles} onLimpiar={limpiar} />

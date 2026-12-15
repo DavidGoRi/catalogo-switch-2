@@ -14,17 +14,17 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 | Tienda | Estado | Notas | Ofertas guardadas |
 |---|---|---|---|
-| Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado | 1 |
-| Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
-| Carrefour | bloqueada | robots.txt no permite / | 0 |
-| CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 123 |
-| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 111 |
-| Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 287 fichas consultadas | 172 |
 | eShop Nintendo | ok | 807 fichas de Switch 2 en el catálogo de Nintendo España | 331 |
-| eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 328 búsquedas | 99 |
+| Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado (consulta del 2026-12-15) | 1 |
+| Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx (consulta del 2026-12-15) | 0 |
+| Carrefour | bloqueada | robots.txt no permite / (consulta del 2026-12-15) | 0 |
+| CeX | bloqueada | HTTP 403 (consulta del 2026-12-15) | 0 |
+| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas (consulta del 2026-12-15) | 123 |
+| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 112 fichas consultadas (consulta del 2026-12-15) | 111 |
+| Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas (consulta del 2026-12-15) | 31 |
+| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 287 fichas consultadas (consulta del 2026-12-15) | 172 |
+| eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env (consulta del 2026-12-15) | 0 |
+| Wallapop | ok | 328 búsquedas (consulta del 2026-12-15) | 99 |
 
 ## Enlaces por juego
 

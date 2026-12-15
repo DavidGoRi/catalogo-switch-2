@@ -284,9 +284,11 @@ FUENTES.eshop = async juegos => {
     if (!base.length) continue
     const completo = Math.min(...base)
     const mejora = j.tipo === 'Switch 2 Edition' && de('7005').length ? Math.min(...de('7005')) : undefined
+    // Oferta de la eShop: el precio normal del mismo producto, si ahora está rebajado
+    const normal = precios[doc.nsuid_txt.find(n => precios[n]?.actual === completo)]?.normal
     res[id] = [{
       tienda, tipo: 'digital', precio: completo, url: 'https://www.nintendo.com' + doc.url,
-      ...(mejora && mejora < completo ? { precioMejora: mejora } : {}), nombre: doc.title,
+      ...(mejora && mejora < completo ? { precioMejora: mejora } : {}), ...(normal > completo ? { precioNormal: normal } : {}), nombre: doc.title,
     }]
   }
   return res
@@ -618,7 +620,7 @@ for (const j of juegos) {
   j.precios = {
     nuevo: n ? { minimo: n.precio, tienda: n.tienda, url: n.url } : null,
     usado: u ? { minimo: u.precio, tienda: u.tienda, url: u.url } : null,
-    digital: d ? { precio: d.precio, url: d.url, ...(d.precioMejora ? { precioMejora: d.precioMejora } : {}) } : null,
+    digital: d ? { precio: d.precio, url: d.url, ...(d.precioMejora ? { precioMejora: d.precioMejora } : {}), ...(d.precioNormal ? { precioNormal: d.precioNormal } : {}) } : null,
     ofertas: unicas.filter(o => o.tipo !== 'digital').sort((a, b) => a.tipo.localeCompare(b.tipo) || a.precio - b.precio),
     ...(d ? { digitalOferta: d } : {}),
     actualizado: unicas.length ? unicas.reduce((a, o) => (o.consultado > a ? o.consultado : a), '') || HOY : HOY,
@@ -650,7 +652,7 @@ for (const j of juegos) {
     const serie = h[tipo]
     if (!serie?.length || !actual[tipo]) continue
     const min = serie.reduce((a, p) => (p[1] < a[1] ? p : a))
-    minimos[tipo] = { precio: min[1], fecha: min[0], desde: serie[0][0] }
+    minimos[tipo] = { precio: min[1], fecha: min[0], desde: serie[0][0], maximo: Math.max(...serie.map(p => p[1])) }
     if (tipo === 'usado' || serie.length < 2) continue
     const [tUlt, pUlt] = serie.at(-1), [tAnt, pAnt] = serie.at(-2)
     const dias = (Date.now() - Date.parse(tUlt)) / 864e5

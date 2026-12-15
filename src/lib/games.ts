@@ -30,11 +30,12 @@ export interface Precios {
   nuevo: MejorPrecio | null
   /** En usado, "minimo" es la mediana de los anuncios razonables. */
   usado: MejorPrecio | null
-  digital: { precio: number; url: string; precioMejora?: number } | null
+  /** precioNormal: precio sin rebaja cuando la eShop tiene el juego en oferta. */
+  digital: { precio: number; url: string; precioMejora?: number; precioNormal?: number } | null
   ofertas: Oferta[]
   actualizado: string
   /** Precio más bajo registrado en el historial (fecha ISO) y desde cuándo hay datos. */
-  minimos?: Partial<Record<'nuevo' | 'usado' | 'digital', { precio: number; fecha: string; desde: string }>>
+  minimos?: Partial<Record<'nuevo' | 'usado' | 'digital', { precio: number; fecha: string; desde: string; maximo?: number }>>
   /** Bajada reciente (últimos 7 días) del mejor precio nuevo o digital. */
   bajada?: { tipo: 'nuevo' | 'digital'; antes: number; ahora: number; pct: number; fecha: string }
 }
@@ -163,3 +164,28 @@ export function textoFecha(j: Juego) {
 export function tituloCorto(j: Juego) {
   return j.titulo.replace(/\s*–\s*Nintendo Switch 2 Edition/, '')
 }
+
+/** Un chollo: bajada reciente, oferta de la eShop o precio en su mínimo histórico (con un precio anterior más alto). */
+export interface Chollo { juego: Juego; motivo: 'bajada' | 'eshop' | 'minimo'; pct: number; antes: number; ahora: number; tipo: 'nuevo' | 'digital' }
+
+export function chollo(j: Juego): Chollo | null {
+  const p = j.precios
+  if (!p) return null
+  const opciones: Chollo[] = []
+  if (p.bajada) opciones.push({ juego: j, motivo: 'bajada', pct: p.bajada.pct, antes: p.bajada.antes, ahora: p.bajada.ahora, tipo: p.bajada.tipo })
+  const d = p.digital
+  if (d?.precioNormal && d.precio > 0 && d.precio < d.precioNormal)
+    opciones.push({ juego: j, motivo: 'eshop', pct: Math.round((1 - d.precio / d.precioNormal) * 100), antes: d.precioNormal, ahora: d.precio, tipo: 'digital' })
+  for (const tipo of ['nuevo', 'digital'] as const) {
+    const m = p.minimos?.[tipo]
+    const actual = tipo === 'nuevo' ? p.nuevo?.minimo : d?.precio
+    if (!m?.maximo || !actual || actual !== m.precio) continue
+    const pct = Math.round((1 - actual / m.maximo) * 100)
+    if (pct >= 5 && m.maximo - actual >= 1) opciones.push({ juego: j, motivo: 'minimo', pct, antes: m.maximo, ahora: actual, tipo })
+  }
+  return opciones.sort((a, b) => b.pct - a.pct)[0] ?? null
+}
+
+/** Los mejores chollos del catálogo, de mayor a menor descuento. */
+export const chollos = (lista: Juego[]) =>
+  lista.map(chollo).filter((c): c is Chollo => c !== null).sort((a, b) => b.pct - a.pct || a.juego.titulo.localeCompare(b.juego.titulo, 'es'))

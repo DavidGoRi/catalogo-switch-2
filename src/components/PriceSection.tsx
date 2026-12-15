@@ -53,7 +53,7 @@ export function PriceSection({ juego }: { juego: Juego }) {
 
   const filas = [
     ...(p?.ofertas ?? []),
-    ...(p?.digital ? [{ tienda: 'Nintendo eShop', tipo: 'digital' as const, precio: p.digital.precio, url: p.digital.url }] : []),
+    ...(p?.digital ? [{ tienda: 'Nintendo eShop', tipo: 'digital' as const, precio: p.digital.precio, url: p.digital.url, ...(p.digital.precioNormal ? { nota: `en oferta, precio normal ${formatoEuros(p.digital.precioNormal)}` } : {}) }] : []),
   ]
   const disponibles = filas.filter(f => !('agotado' in f && f.agotado))
   const minimoFila = disponibles.length ? Math.min(...disponibles.map(f => f.precio)) : null

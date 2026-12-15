@@ -54,12 +54,14 @@
         "nuevo": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         },
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -161,17 +163,20 @@
         "nuevo": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         },
         "usado": {
           "precio": 65,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 65
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -291,17 +296,20 @@
         "nuevo": {
           "precio": 56.12,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 56.12
         },
         "usado": {
           "precio": 54.5,
           "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 55
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -358,12 +366,14 @@
         "nuevo": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -412,7 +422,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -510,12 +521,14 @@
         "nuevo": {
           "precio": 32.57,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 32.57
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -605,17 +618,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 60,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 60
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -709,17 +725,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 38.45,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.4
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -768,7 +787,8 @@
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -818,7 +838,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -914,17 +935,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 50,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 50
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -1045,17 +1069,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 60,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 60
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -1105,7 +1132,8 @@
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -1184,17 +1212,20 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         },
         "usado": {
           "precio": 50,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 50.45
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -1257,12 +1288,14 @@
         "usado": {
           "precio": 32.5,
           "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T21:03Z"
+          "desde": "2026-12-15T21:03Z",
+          "maximo": 32.5
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -1372,17 +1405,20 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "usado": {
           "precio": 53,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 53
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -1477,17 +1513,20 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -1585,17 +1624,20 @@
         "nuevo": {
           "precio": 44.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 44.99
         },
         "usado": {
           "precio": 39.99,
           "fecha": "2026-12-15T20:01Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -1698,17 +1740,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 55,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 55
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -1758,7 +1803,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -1844,17 +1890,20 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "usado": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -1948,17 +1997,20 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         },
         "usado": {
           "precio": 57,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.95
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -2008,7 +2060,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -2081,12 +2134,14 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -2166,12 +2221,14 @@
         "nuevo": {
           "precio": 79.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.9
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -2234,12 +2291,14 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -2421,7 +2480,8 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.9
         }
       }
     },
@@ -2505,17 +2565,20 @@
         "nuevo": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         },
         "usado": {
           "precio": 60,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 60
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -2595,12 +2658,14 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -2710,17 +2775,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 63,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 63
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -2836,17 +2904,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 60,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 60
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -2946,17 +3017,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3091,17 +3165,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.95
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3202,17 +3279,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 64.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 64.99
         }
       }
     },
@@ -3319,12 +3399,14 @@
         "nuevo": {
           "precio": 69.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.95
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 79.99
         }
       }
     },
@@ -3426,17 +3508,20 @@
         "nuevo": {
           "precio": 66.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 66.95
         },
         "usado": {
           "precio": 57.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 57.99
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3520,17 +3605,20 @@
         "nuevo": {
           "precio": 82.61,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 82.61
         },
         "usado": {
           "precio": 52.5,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 52.5
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3617,12 +3705,14 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.9
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3730,17 +3820,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 50.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 50.95
         },
         "digital": {
           "precio": 64.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 64.99
         }
       }
     },
@@ -3816,12 +3909,14 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.9
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -3876,7 +3971,8 @@
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -4000,17 +4096,20 @@
         "nuevo": {
           "precio": 46.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 46.95
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -4063,7 +4162,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -4118,7 +4218,8 @@
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 69.99
         }
       }
     },
@@ -4172,7 +4273,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -4226,7 +4328,8 @@
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -4279,7 +4382,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -4376,17 +4480,20 @@
         "nuevo": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 34.9
         },
         "usado": {
           "precio": 32,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 32
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -4430,7 +4537,8 @@
       },
       "digital": {
         "precio": 14.59,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/High-On-Life-Nintendo-Switch-2-Edition-2909641.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/High-On-Life-Nintendo-Switch-2-Edition-2909641.html",
+        "precioNormal": 36.49
       },
       "ofertas": [
         {
@@ -4465,6 +4573,7 @@
         "tipo": "digital",
         "precio": 14.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/High-On-Life-Nintendo-Switch-2-Edition-2909641.html",
+        "precioNormal": 36.49,
         "nombre": "High On Life: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -4473,17 +4582,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 42.5,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 42.5
         },
         "digital": {
           "precio": 14.59,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.59
         }
       }
     },
@@ -4570,17 +4682,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 41,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 41
         },
         "digital": {
           "precio": 19.5,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.5
         }
       }
     },
@@ -4633,7 +4748,8 @@
         "digital": {
           "precio": 13.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 13.49
         }
       }
     },
@@ -4688,7 +4804,8 @@
         "digital": {
           "precio": 12.79,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 12.79
         }
       }
     },
@@ -4742,7 +4859,8 @@
         "digital": {
           "precio": 60.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 60.99
         }
       }
     },
@@ -4845,17 +4963,20 @@
         "nuevo": {
           "precio": 44.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 44.99
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -4908,7 +5029,8 @@
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.99
         }
       }
     },
@@ -4962,7 +5084,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -5079,17 +5202,20 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "usado": {
           "precio": 43.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 43.95
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -5127,7 +5253,8 @@
       "digital": {
         "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html",
-        "precioMejora": 6.99
+        "precioMejora": 6.99,
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -5136,6 +5263,7 @@
         "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html",
         "precioMejora": 6.99,
+        "precioNormal": 29.99,
         "nombre": "Overcooked! 2 – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -5144,7 +5272,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -5175,7 +5304,8 @@
       "digital": {
         "precio": 17.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -5184,6 +5314,7 @@
         "precio": 17.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
         "precioMejora": 4.99,
+        "precioNormal": 29.99,
         "nombre": "Broken Sword - La Leyenda de los Templarios: Reforged - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -5192,7 +5323,8 @@
         "digital": {
           "precio": 17.99,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 17.99
         }
       }
     },
@@ -5253,7 +5385,8 @@
         "digital": {
           "precio": 72.26,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 72.26
         }
       }
     },
@@ -5308,7 +5441,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -5390,7 +5524,8 @@
         "digital": {
           "precio": 4.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 4.99
         }
       }
     },
@@ -5442,7 +5577,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -5511,12 +5647,14 @@
         "nuevo": {
           "precio": 70.72,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 70.72
         },
         "digital": {
           "precio": 52.48,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 52.48
         }
       }
     },
@@ -5571,7 +5709,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -5624,7 +5763,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -5688,7 +5828,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -5741,7 +5882,8 @@
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -5778,7 +5920,8 @@
       "usado": null,
       "digital": {
         "precio": 11.69,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Little-Rocket-Lab-Nintendo-Switch-2-Edition-2976860.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Little-Rocket-Lab-Nintendo-Switch-2-Edition-2976860.html",
+        "precioNormal": 17.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -5786,6 +5929,7 @@
         "tipo": "digital",
         "precio": 11.69,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Little-Rocket-Lab-Nintendo-Switch-2-Edition-2976860.html",
+        "precioNormal": 17.99,
         "nombre": "Little Rocket Lab - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -5794,7 +5938,8 @@
         "digital": {
           "precio": 11.69,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 11.69
         }
       }
     },
@@ -5849,7 +5994,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -5887,7 +6033,8 @@
       "digital": {
         "precio": 7,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Teenage-Mutant-Ninja-Turtles-Splintered-Fate-Nintendo-Switch-2-Edition-2990308.html",
-        "precioMejora": 2
+        "precioMejora": 2,
+        "precioNormal": 28
       },
       "ofertas": [],
       "digitalOferta": {
@@ -5896,6 +6043,7 @@
         "precio": 7,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Teenage-Mutant-Ninja-Turtles-Splintered-Fate-Nintendo-Switch-2-Edition-2990308.html",
         "precioMejora": 2,
+        "precioNormal": 28,
         "nombre": "Teenage Mutant Ninja Turtles: Splintered Fate – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -5904,7 +6052,8 @@
         "digital": {
           "precio": 7,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 7
         }
       }
     },
@@ -5958,7 +6107,8 @@
         "digital": {
           "precio": 65.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 65.99
         }
       }
     },
@@ -6013,7 +6163,8 @@
         "digital": {
           "precio": 58.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 58.99
         }
       }
     },
@@ -6065,7 +6216,8 @@
         "digital": {
           "precio": 14.79,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.79
         }
       }
     },
@@ -6118,7 +6270,8 @@
         "digital": {
           "precio": 32,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 32
         }
       }
     },
@@ -6191,12 +6344,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 13.99
         }
       }
     },
@@ -6251,7 +6406,8 @@
         "digital": {
           "precio": 10.73,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 10.73
         }
       }
     },
@@ -6306,7 +6462,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -6342,7 +6499,8 @@
       "usado": null,
       "digital": {
         "precio": 9.54,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sail-Forth-Nintendo-Switch-2-Edition-3012419.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sail-Forth-Nintendo-Switch-2-Edition-3012419.html",
+        "precioNormal": 19.49
       },
       "ofertas": [],
       "digitalOferta": {
@@ -6350,6 +6508,7 @@
         "tipo": "digital",
         "precio": 9.54,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sail-Forth-Nintendo-Switch-2-Edition-3012419.html",
+        "precioNormal": 19.49,
         "nombre": "Sail Forth – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -6358,7 +6517,8 @@
         "digital": {
           "precio": 9.54,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.54
         }
       }
     },
@@ -6412,7 +6572,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -6449,7 +6610,8 @@
       "digital": {
         "precio": 8.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Rumble-Fish-2-Nintendo-Switch-2-Edition-2992202.html",
-        "precioMejora": 2.24
+        "precioMejora": 2.24,
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -6458,6 +6620,7 @@
         "precio": 8.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Rumble-Fish-2-Nintendo-Switch-2-Edition-2992202.html",
         "precioMejora": 2.24,
+        "precioNormal": 19.99,
         "nombre": "The Rumble Fish 2 - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -6466,7 +6629,8 @@
         "digital": {
           "precio": 8.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 8.99
         }
       }
     },
@@ -6519,7 +6683,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -6560,7 +6725,8 @@
       "usado": null,
       "digital": {
         "precio": 21.74,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dispatch-Nintendo-Switch-2-Edition-2991427.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dispatch-Nintendo-Switch-2-Edition-2991427.html",
+        "precioNormal": 28.99
       },
       "ofertas": [
         {
@@ -6585,6 +6751,7 @@
         "tipo": "digital",
         "precio": 21.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dispatch-Nintendo-Switch-2-Edition-2991427.html",
+        "precioNormal": 28.99,
         "nombre": "Dispatch Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -6593,12 +6760,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 21.74,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 21.74
         }
       }
     },
@@ -6653,7 +6822,8 @@
         "digital": {
           "precio": 27.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 27.99
         }
       }
     },
@@ -6708,7 +6878,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -6745,7 +6916,8 @@
       "digital": {
         "precio": 11.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/4PGP-Nintendo-Switch-2-Edition-2995035.html",
-        "precioMejora": 2.24
+        "precioMejora": 2.24,
+        "precioNormal": 24.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -6754,6 +6926,7 @@
         "precio": 11.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/4PGP-Nintendo-Switch-2-Edition-2995035.html",
         "precioMejora": 2.24,
+        "precioNormal": 24.99,
         "nombre": "4PGP - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -6762,7 +6935,8 @@
         "digital": {
           "precio": 11.24,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 11.24
         }
       }
     },
@@ -6850,17 +7024,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 36.45,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 36.45
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -6915,7 +7092,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -6970,7 +7148,8 @@
         "digital": {
           "precio": 16.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 16.99
         }
       }
     },
@@ -7070,7 +7249,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -7123,7 +7303,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -7178,7 +7359,8 @@
         "digital": {
           "precio": 18.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 18.99
         }
       }
     },
@@ -7245,12 +7427,14 @@
         "usado": {
           "precio": 95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 95
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -7303,7 +7487,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -7339,7 +7524,8 @@
       "usado": null,
       "digital": {
         "precio": 6.68,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Nintendo-Switch-2-Edition-3048300.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Nintendo-Switch-2-Edition-3048300.html",
+        "precioNormal": 13.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -7347,6 +7533,7 @@
         "tipo": "digital",
         "precio": 6.68,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Nintendo-Switch-2-Edition-3048300.html",
+        "precioNormal": 13.99,
         "nombre": "Cozy Grove – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -7355,7 +7542,8 @@
         "digital": {
           "precio": 6.68,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 6.68
         }
       }
     },
@@ -7409,7 +7597,8 @@
         "digital": {
           "precio": 54.98,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 54.98
         }
       }
     },
@@ -7464,7 +7653,8 @@
         "digital": {
           "precio": 35.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 35.99
         }
       }
     },
@@ -7541,12 +7731,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -7598,7 +7790,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -7651,7 +7844,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -7696,7 +7890,8 @@
         "digital": {
           "precio": 32.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 32.99
         }
       }
     },
@@ -7751,7 +7946,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -7803,7 +7999,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -7855,7 +8052,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -7908,7 +8106,8 @@
         "digital": {
           "precio": 12.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 12.99
         }
       }
     },
@@ -7945,7 +8144,8 @@
       "usado": null,
       "digital": {
         "precio": 11.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lorelei-and-the-Laser-Eyes-Nintendo-Switch-2-Edition-3080549.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lorelei-and-the-Laser-Eyes-Nintendo-Switch-2-Edition-3080549.html",
+        "precioNormal": 22.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -7953,6 +8153,7 @@
         "tipo": "digital",
         "precio": 11.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lorelei-and-the-Laser-Eyes-Nintendo-Switch-2-Edition-3080549.html",
+        "precioNormal": 22.99,
         "nombre": "Lorelei and the Laser Eyes – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -7961,7 +8162,8 @@
         "digital": {
           "precio": 11.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 11.49
         }
       }
     },
@@ -7997,7 +8199,8 @@
       "usado": null,
       "digital": {
         "precio": 5.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sayonara-Wild-Hearts-Nintendo-Switch-2-Edition-3080717.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sayonara-Wild-Hearts-Nintendo-Switch-2-Edition-3080717.html",
+        "precioNormal": 11.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -8005,6 +8208,7 @@
         "tipo": "digital",
         "precio": 5.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sayonara-Wild-Hearts-Nintendo-Switch-2-Edition-3080717.html",
+        "precioNormal": 11.99,
         "nombre": " Sayonara Wild Hearts - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -8013,7 +8217,8 @@
         "digital": {
           "precio": 5.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 5.99
         }
       }
     },
@@ -8068,7 +8273,8 @@
         "digital": {
           "precio": 21.79,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 21.79
         }
       }
     },
@@ -8156,7 +8362,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -8193,7 +8400,8 @@
       "usado": null,
       "digital": {
         "precio": 13.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html",
+        "precioNormal": 27.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -8201,6 +8409,7 @@
         "tipo": "digital",
         "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html",
+        "precioNormal": 27.99,
         "nombre": "Blood: Refreshed Supply™ - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -8209,7 +8418,8 @@
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 13.99
         }
       }
     },
@@ -8263,7 +8473,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -8300,7 +8511,8 @@
       "digital": {
         "precio": 32.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LOLLIPOP-CHAINSAW-RePOP-Nintendo-Switch-2-Edition-3092763.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -8309,6 +8521,7 @@
         "precio": 32.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LOLLIPOP-CHAINSAW-RePOP-Nintendo-Switch-2-Edition-3092763.html",
         "precioMejora": 4.99,
+        "precioNormal": 49.99,
         "nombre": "LOLLIPOP CHAINSAW RePOP Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -8317,7 +8530,8 @@
         "digital": {
           "precio": 32.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 32.49
         }
       }
     },
@@ -8370,7 +8584,8 @@
         "digital": {
           "precio": 20.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.49
         }
       }
     },
@@ -8425,7 +8640,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -8479,7 +8695,8 @@
         "digital": {
           "precio": 16.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 16.49
         }
       }
     },
@@ -8533,7 +8750,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -8587,7 +8805,8 @@
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 69.99
         }
       }
     },
@@ -8645,7 +8864,8 @@
         "digital": {
           "precio": 31.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 31.99
         }
       }
     },
@@ -8698,7 +8918,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -8751,7 +8972,8 @@
         "digital": {
           "precio": 19.5,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.5
         }
       }
     },
@@ -8804,7 +9026,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -8879,12 +9102,14 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -8938,7 +9163,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -8992,7 +9218,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -9077,12 +9304,14 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -9137,7 +9366,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -9191,7 +9421,8 @@
         "digital": {
           "precio": 54.98,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 54.98
         }
       }
     },
@@ -9227,7 +9458,8 @@
       "usado": null,
       "digital": {
         "precio": 15.98,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Camp-Spirit-Nintendo-Switch-2-Edition-3115336.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Camp-Spirit-Nintendo-Switch-2-Edition-3115336.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -9235,6 +9467,7 @@
         "tipo": "digital",
         "precio": 15.98,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cozy-Grove-Camp-Spirit-Nintendo-Switch-2-Edition-3115336.html",
+        "precioNormal": 19.99,
         "nombre": "Cozy Grove: Camp Spirit – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -9243,7 +9476,8 @@
         "digital": {
           "precio": 15.98,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.98
         }
       }
     },
@@ -9374,12 +9608,14 @@
         "nuevo": {
           "precio": 44.95,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 44.95
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -9431,7 +9667,8 @@
         "digital": {
           "precio": 27.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 27.99
         }
       }
     },
@@ -9486,7 +9723,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -9541,7 +9779,8 @@
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 13.99
         }
       }
     },
@@ -9594,7 +9833,8 @@
         "digital": {
           "precio": 28.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 28.99
         }
       }
     },
@@ -9646,7 +9886,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -9697,7 +9938,8 @@
         "digital": {
           "precio": 54.99,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 54.99
         }
       }
     },
@@ -9753,7 +9995,8 @@
         "digital": {
           "precio": 54.99,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 54.99
         }
       }
     },
@@ -9793,7 +10036,8 @@
       "digital": {
         "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Jumbo-Airport-Story-Nintendo-Switch-2-Edition-3156079.html",
-        "precioMejora": 2.99
+        "precioMejora": 2.99,
+        "precioNormal": 15.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -9802,6 +10046,7 @@
         "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Jumbo-Airport-Story-Nintendo-Switch-2-Edition-3156079.html",
         "precioMejora": 2.99,
+        "precioNormal": 15.99,
         "nombre": "Jumbo Airport Story – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -9810,7 +10055,8 @@
         "digital": {
           "precio": 7.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 7.99
         }
       }
     },
@@ -9864,7 +10110,8 @@
         "digital": {
           "precio": 26.69,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 26.69
         }
       }
     },
@@ -9930,12 +10177,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -9988,7 +10237,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -10041,7 +10291,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -10096,7 +10347,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -10148,7 +10400,8 @@
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -10201,7 +10454,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -10255,7 +10509,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -10292,7 +10547,8 @@
       "digital": {
         "precio": 15.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 20.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -10301,6 +10557,7 @@
         "precio": 15.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html",
         "precioMejora": 0.99,
+        "precioNormal": 20.99,
         "nombre": "Asdivine Knot Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -10309,7 +10566,8 @@
         "digital": {
           "precio": 15.74,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.74
         }
       }
     },
@@ -10362,7 +10620,8 @@
         "digital": {
           "precio": 12.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 12.99
         }
       }
     },
@@ -10414,7 +10673,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -10460,7 +10720,8 @@
       },
       "digital": {
         "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html",
+        "precioNormal": 24.99
       },
       "ofertas": [
         {
@@ -10496,6 +10757,7 @@
         "tipo": "digital",
         "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html",
+        "precioNormal": 24.99,
         "nombre": "Absolum - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -10504,17 +10766,20 @@
         "nuevo": {
           "precio": 55.97,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 55.97
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -10551,7 +10816,8 @@
       "digital": {
         "precio": 33.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Another-Eden-Begins-Nintendo-Switch-2-Edition-3150434.html",
-        "precioMejora": 5
+        "precioMejora": 5,
+        "precioNormal": 44.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -10560,6 +10826,7 @@
         "precio": 33.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Another-Eden-Begins-Nintendo-Switch-2-Edition-3150434.html",
         "precioMejora": 5,
+        "precioNormal": 44.99,
         "nombre": "Another Eden Begins Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -10568,7 +10835,8 @@
         "digital": {
           "precio": 33.74,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 33.74
         }
       }
     },
@@ -10623,7 +10891,8 @@
         "digital": {
           "precio": 22.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 22.99
         }
       }
     },
@@ -10677,7 +10946,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -10773,17 +11043,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         },
         "digital": {
           "precio": 64.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 64.99
         }
       }
     },
@@ -10835,7 +11108,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 19.99
         }
       }
     },
@@ -10887,7 +11161,8 @@
         "digital": {
           "precio": 19.5,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 19.5
         }
       }
     },
@@ -10944,7 +11219,8 @@
         "digital": {
           "precio": 6,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 6
         }
       }
     },
@@ -10997,7 +11273,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -11049,7 +11326,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -11103,7 +11381,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -11157,7 +11436,8 @@
         "digital": {
           "precio": 35.91,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 35.91
         }
       }
     },
@@ -11211,7 +11491,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -11264,7 +11545,8 @@
         "digital": {
           "precio": 24.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.49
         }
       }
     },
@@ -11319,7 +11601,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -11360,7 +11643,8 @@
       "digital": {
         "precio": 53.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Harvest-Moon-Echoes-of-Teradea-Nintendo-Switch-2-Edition-3197072.html",
-        "precioMejora": 10
+        "precioMejora": 10,
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -11378,6 +11662,7 @@
         "precio": 53.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Harvest-Moon-Echoes-of-Teradea-Nintendo-Switch-2-Edition-3197072.html",
         "precioMejora": 10,
+        "precioNormal": 59.99,
         "nombre": "Harvest Moon®: Echoes of Teradea - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -11386,12 +11671,14 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 59.9
         },
         "digital": {
           "precio": 53.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 53.99
         }
       }
     },
@@ -11446,7 +11733,8 @@
         "digital": {
           "precio": 43.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 43.49
         }
       }
     },
@@ -11500,7 +11788,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -11556,7 +11845,8 @@
         "digital": {
           "precio": 41.48,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 41.48
         }
       }
     },
@@ -11611,7 +11901,8 @@
         "digital": {
           "precio": 26.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 26.99
         }
       }
     },
@@ -11664,7 +11955,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -11719,7 +12011,8 @@
         "digital": {
           "precio": 18.48,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 18.48
         }
       }
     },
@@ -11771,7 +12064,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T20:20Z",
-          "desde": "2026-12-15T20:20Z"
+          "desde": "2026-12-15T20:20Z",
+          "maximo": 39.99
         }
       }
     },
@@ -11827,7 +12121,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -11881,7 +12176,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -11933,7 +12229,8 @@
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 14.99
         }
       }
     },
@@ -11999,12 +12296,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -12071,12 +12370,14 @@
         "usado": {
           "precio": 28.49,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 28.49
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 39.99
         }
       }
     },
@@ -12129,7 +12430,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -12181,7 +12483,8 @@
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -12233,7 +12536,8 @@
         "digital": {
           "precio": 23.79,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 23.79
         }
       }
     },
@@ -12287,7 +12591,8 @@
         "digital": {
           "precio": 15.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 15.99
         }
       }
     },
@@ -12339,7 +12644,8 @@
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 20.99
         }
       }
     },
@@ -12394,7 +12700,8 @@
         "digital": {
           "precio": 9.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 9.99
         }
       }
     },
@@ -12458,7 +12765,8 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.9
         }
       }
     },
@@ -12529,7 +12837,8 @@
       "usado": null,
       "digital": {
         "precio": 11.89,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html",
+        "precioNormal": 16.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -12537,6 +12846,7 @@
         "tipo": "digital",
         "precio": 11.89,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html",
+        "precioNormal": 16.99,
         "nombre": "Sugardew Island - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -12545,7 +12855,8 @@
         "digital": {
           "precio": 11.89,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 11.89
         }
       }
     },
@@ -12627,12 +12938,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 29.99
         }
       }
     },
@@ -12811,12 +13124,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 24.99
         }
       }
     },
@@ -12966,7 +13281,8 @@
         "nuevo": {
           "precio": 42.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 42.9
         }
       }
     },
@@ -13255,12 +13571,14 @@
         "nuevo": {
           "precio": 42.9,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 42.9
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 49.99
         }
       }
     },
@@ -13298,7 +13616,8 @@
       "usado": null,
       "digital": {
         "precio": 13.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html",
+        "precioNormal": 27.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -13306,6 +13625,7 @@
         "tipo": "digital",
         "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html",
+        "precioNormal": 27.99,
         "nombre": "System Shock® 2: 25th Anniversary Remaster - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-15"
       },
@@ -13314,7 +13634,8 @@
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 13.99
         }
       }
     },
@@ -13368,7 +13689,8 @@
         "digital": {
           "precio": 4.99,
           "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z"
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 4.99
         }
       }
     },
@@ -13416,7 +13738,8 @@
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 79.99
         }
       }
     },
@@ -13498,12 +13821,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -13565,12 +13890,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -13646,17 +13973,20 @@
         "nuevo": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         },
         "usado": {
           "precio": 32,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 32
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -13749,17 +14079,20 @@
         "nuevo": {
           "precio": 44.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.95
         },
         "usado": {
           "precio": 45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 45
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -13862,17 +14195,20 @@
         "nuevo": {
           "precio": 79.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 79.9
         },
         "usado": {
           "precio": 50,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 50
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 79.99
         }
       }
     },
@@ -13958,17 +14294,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 38,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 41.45
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -14045,17 +14384,20 @@
         "nuevo": {
           "precio": 44.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.95
         },
         "usado": {
           "precio": 27.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 27.5
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -14093,7 +14435,8 @@
       "usado": null,
       "digital": {
         "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Street-Fighter-6-2792834.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Street-Fighter-6-2792834.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -14111,6 +14454,7 @@
         "tipo": "digital",
         "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Street-Fighter-6-2792834.html",
+        "precioNormal": 39.99,
         "nombre": "Street Fighter™ 6",
         "consultado": "2026-12-15"
       },
@@ -14119,12 +14463,14 @@
         "nuevo": {
           "precio": 48.17,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 48.17
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -14189,12 +14535,14 @@
         "nuevo": {
           "precio": 66.31,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 66.31
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -14237,7 +14585,8 @@
       },
       "digital": {
         "precio": 17.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hogwarts-Legacy-2797135.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hogwarts-Legacy-2797135.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -14289,6 +14638,7 @@
         "tipo": "digital",
         "precio": 17.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hogwarts-Legacy-2797135.html",
+        "precioNormal": 59.99,
         "nombre": "Hogwarts Legacy",
         "consultado": "2026-12-15"
       },
@@ -14297,17 +14647,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 35,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 35
         },
         "digital": {
           "precio": 17.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 17.99
         }
       }
     },
@@ -14410,17 +14763,20 @@
         "nuevo": {
           "precio": 44.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.95
         },
         "usado": {
           "precio": 29.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.95
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -14506,17 +14862,20 @@
         "nuevo": {
           "precio": 46.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.95
         },
         "usado": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -14567,7 +14926,8 @@
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -14675,17 +15035,20 @@
         "nuevo": {
           "precio": 64.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 64.95
         },
         "usado": {
           "precio": 38.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 38.5
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -14777,17 +15140,20 @@
         "nuevo": {
           "precio": 54.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 54.95
         },
         "usado": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -14879,17 +15245,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -14933,7 +15302,8 @@
       },
       "digital": {
         "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-Requiem-2915501.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-Requiem-2915501.html",
+        "precioNormal": 79.99
       },
       "ofertas": [
         {
@@ -14967,6 +15337,7 @@
         "tipo": "digital",
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-Requiem-2915501.html",
+        "precioNormal": 79.99,
         "nombre": "Resident Evil Requiem",
         "consultado": "2026-12-15"
       },
@@ -14975,17 +15346,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 60,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 60
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -15059,12 +15433,14 @@
         "nuevo": {
           "precio": 71.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 71.99
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -15141,17 +15517,20 @@
         "nuevo": {
           "precio": 63.22,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 63.22
         },
         "usado": {
           "precio": 43,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 43
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -15244,17 +15623,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 39.47,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.47
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -15338,17 +15720,20 @@
         "nuevo": {
           "precio": 28.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 28.95
         },
         "usado": {
           "precio": 28.98,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.95
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -15392,7 +15777,8 @@
       },
       "digital": {
         "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -15426,6 +15812,7 @@
         "tipo": "digital",
         "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html",
+        "precioNormal": 59.99,
         "nombre": "Cronos: The New Dawn",
         "consultado": "2026-12-15"
       },
@@ -15434,17 +15821,20 @@
         "nuevo": {
           "precio": 27.9,
           "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 30,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 30
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -15555,17 +15945,20 @@
         "nuevo": {
           "precio": 36.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 36.95
         },
         "usado": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -15652,17 +16045,20 @@
         "nuevo": {
           "precio": 63.3,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 63.3
         },
         "usado": {
           "precio": 27.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 27.5
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -15735,12 +16131,14 @@
         "usado": {
           "precio": 20,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 20
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -15810,7 +16208,8 @@
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -15875,12 +16274,14 @@
         "nuevo": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -15941,7 +16342,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -15979,7 +16381,8 @@
       "usado": null,
       "digital": {
         "precio": 38.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -16013,6 +16416,7 @@
         "tipo": "digital",
         "precio": 38.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html",
+        "precioNormal": 69.99,
         "nombre": "Monster Hunter Stories 3: Twisted Reflection",
         "consultado": "2026-12-15"
       },
@@ -16021,12 +16425,14 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "digital": {
           "precio": 38.49,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 38.49
         }
       }
     },
@@ -16121,17 +16527,20 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "usado": {
           "precio": 25,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 25
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -16225,17 +16634,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 45
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -16277,7 +16689,8 @@
       },
       "digital": {
         "precio": 19.59,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html",
+        "precioNormal": 48.99
       },
       "ofertas": [
         {
@@ -16311,6 +16724,7 @@
         "tipo": "digital",
         "precio": 19.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html",
+        "precioNormal": 48.99,
         "nombre": "Mortal Kombat: Legacy Kollection",
         "consultado": "2026-12-15"
       },
@@ -16319,17 +16733,20 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         },
         "usado": {
           "precio": 39,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39
         },
         "digital": {
           "precio": 19.59,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.59
         }
       }
     },
@@ -16392,12 +16809,14 @@
         "nuevo": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -16491,17 +16910,20 @@
         "nuevo": {
           "precio": 46.1,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.1
         },
         "usado": {
           "precio": 38.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 38.95
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -16579,17 +17001,20 @@
         "nuevo": {
           "precio": 75.12,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 75.12
         },
         "usado": {
           "precio": 54.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 54.5
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -16676,17 +17101,20 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "usado": {
           "precio": 30,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 30
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -16750,12 +17178,14 @@
         "nuevo": {
           "precio": 35.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 35.9
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -16832,17 +17262,20 @@
         "nuevo": {
           "precio": 42.69,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.69
         },
         "usado": {
           "precio": 21,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 21
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -16937,17 +17370,20 @@
         "nuevo": {
           "precio": 30.32,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 30.32
         },
         "usado": {
           "precio": 21,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 21
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -17012,12 +17448,14 @@
         "nuevo": {
           "precio": 77.32,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 77.32
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -17056,7 +17494,8 @@
       "usado": null,
       "digital": {
         "precio": 41.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -17123,6 +17562,7 @@
         "tipo": "digital",
         "precio": 41.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html",
+        "precioNormal": 69.99,
         "nombre": "LEGO® Batman™: El Legado del Caballero Oscuro",
         "consultado": "2026-12-15"
       },
@@ -17131,12 +17571,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 41.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 41.99
         }
       }
     },
@@ -17199,12 +17641,14 @@
         "nuevo": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -17248,7 +17692,8 @@
       },
       "digital": {
         "precio": 39.59,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PRAGMATA-2987033.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PRAGMATA-2987033.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -17291,6 +17736,7 @@
         "tipo": "digital",
         "precio": 39.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PRAGMATA-2987033.html",
+        "precioNormal": 59.99,
         "nombre": "PRAGMATA",
         "consultado": "2026-12-15"
       },
@@ -17299,17 +17745,20 @@
         "nuevo": {
           "precio": 54.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 54.9
         },
         "usado": {
           "precio": 48.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 48.5
         },
         "digital": {
           "precio": 39.59,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.59
         }
       }
     },
@@ -17401,17 +17850,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 41.47,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 41.47
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -17494,17 +17946,20 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         },
         "usado": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -17538,7 +17993,8 @@
       "usado": null,
       "digital": {
         "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Layers-of-Fear-The-Final-Masterpiece-Edition-2992862.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Layers-of-Fear-The-Final-Masterpiece-Edition-2992862.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -17563,6 +18019,7 @@
         "tipo": "digital",
         "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Layers-of-Fear-The-Final-Masterpiece-Edition-2992862.html",
+        "precioNormal": 39.99,
         "nombre": "Layers of Fear: The Final Masterpiece Edition",
         "consultado": "2026-12-15"
       },
@@ -17571,12 +18028,14 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -17662,17 +18121,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 44.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.95
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -17768,17 +18230,20 @@
         "nuevo": {
           "precio": 51.29,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 51.29
         },
         "usado": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -17842,12 +18307,14 @@
         "usado": {
           "precio": 56.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 56.5
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -17924,17 +18391,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 69.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.45
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -18027,17 +18497,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 35,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 35
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -18139,17 +18612,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 43.98,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 43.98
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -18188,7 +18664,8 @@
       "usado": null,
       "digital": {
         "precio": 13.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html",
+        "precioNormal": 19.99
       },
       "ofertas": [
         {
@@ -18230,6 +18707,7 @@
         "tipo": "digital",
         "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html",
+        "precioNormal": 19.99,
         "nombre": "The Disney Afternoon Collection",
         "consultado": "2026-12-15"
       },
@@ -18238,12 +18716,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 13.99
         }
       }
     },
@@ -18278,7 +18758,8 @@
       "usado": null,
       "digital": {
         "precio": 38.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html",
+        "precioNormal": 59.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -18286,6 +18767,7 @@
         "tipo": "digital",
         "precio": 38.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html",
+        "precioNormal": 59.99,
         "nombre": "Granblue Fantasy: Relink - Endless Ragnarok",
         "consultado": "2026-12-15"
       },
@@ -18294,7 +18776,8 @@
         "digital": {
           "precio": 38.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 38.99
         }
       }
     },
@@ -18381,17 +18864,20 @@
         "nuevo": {
           "precio": 53.36,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 53.36
         },
         "usado": {
           "precio": 29,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -18430,7 +18916,8 @@
       "usado": null,
       "digital": {
         "precio": 27.36,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/High-On-Life-2-3027965.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/High-On-Life-2-3027965.html",
+        "precioNormal": 36.49
       },
       "ofertas": [
         {
@@ -18455,6 +18942,7 @@
         "tipo": "digital",
         "precio": 27.36,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/High-On-Life-2-3027965.html",
+        "precioNormal": 36.49,
         "nombre": "High On Life 2",
         "consultado": "2026-12-15"
       },
@@ -18463,12 +18951,14 @@
         "nuevo": {
           "precio": 24.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.9
         },
         "digital": {
           "precio": 27.36,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 27.36
         }
       }
     },
@@ -18506,7 +18996,8 @@
       "usado": null,
       "digital": {
         "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -18532,6 +19023,7 @@
         "tipo": "digital",
         "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html",
+        "precioNormal": 49.99,
         "nombre": "FATAL FRAME II: Crimson Butterfly REMAKE　 ",
         "consultado": "2026-12-15"
       },
@@ -18540,12 +19032,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -18588,7 +19082,8 @@
       },
       "digital": {
         "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Blue-Prince-3037699.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Blue-Prince-3037699.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -18630,6 +19125,7 @@
         "tipo": "digital",
         "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Blue-Prince-3037699.html",
+        "precioNormal": 29.99,
         "nombre": "Blue Prince",
         "consultado": "2026-12-15"
       },
@@ -18638,17 +19134,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 14.99
         }
       }
     },
@@ -18720,12 +19219,14 @@
         "nuevo": {
           "precio": 27.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 27.9
         },
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.99
         }
       }
     },
@@ -18767,7 +19268,8 @@
       },
       "digital": {
         "precio": 17.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html",
+        "precioNormal": 24.99
       },
       "ofertas": [
         {
@@ -18809,6 +19311,7 @@
         "tipo": "digital",
         "precio": 17.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html",
+        "precioNormal": 24.99,
         "nombre": "Super Meat Boy 3D",
         "consultado": "2026-12-15"
       },
@@ -18817,17 +19320,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 35,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 35
         },
         "digital": {
           "precio": 17.49,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 17.49
         }
       }
     },
@@ -18878,7 +19384,8 @@
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -18942,12 +19449,14 @@
         "nuevo": {
           "precio": 44.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.99
         },
         "digital": {
           "precio": 22.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 22.99
         }
       }
     },
@@ -19012,12 +19521,14 @@
         "nuevo": {
           "precio": 36.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 36.9
         },
         "digital": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         }
       }
     },
@@ -19089,12 +19600,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         }
       }
     },
@@ -19137,7 +19650,8 @@
       },
       "digital": {
         "precio": 24.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -19163,6 +19677,7 @@
         "tipo": "digital",
         "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html",
+        "precioNormal": 49.99,
         "nombre": "Tales of ARISE - Beyond the Dawn Edition",
         "consultado": "2026-12-15"
       },
@@ -19171,17 +19686,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 37.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 37.45
         },
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.99
         }
       }
     },
@@ -19266,17 +19784,20 @@
         "nuevo": {
           "precio": 19.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.9
         },
         "usado": {
           "precio": 15,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 15
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -19340,12 +19861,14 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "digital": {
           "precio": 20.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 20.99
         }
       }
     },
@@ -19417,12 +19940,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 14.99
         }
       }
     },
@@ -19516,17 +20041,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -19611,17 +20139,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 28,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 28
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -19698,17 +20229,20 @@
         "nuevo": {
           "precio": 44.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.99
         },
         "usado": {
           "precio": 30,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 30
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -19779,12 +20313,14 @@
         "nuevo": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.9
         },
         "digital": {
           "precio": 14.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 14.99
         }
       }
     },
@@ -19845,12 +20381,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -19933,12 +20471,14 @@
         "nuevo": {
           "precio": 44.98,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.98
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -19981,7 +20521,8 @@
       },
       "digital": {
         "precio": 55.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Onimusha-Way-of-the-Sword-3109216.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Onimusha-Way-of-the-Sword-3109216.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -20023,6 +20564,7 @@
         "tipo": "digital",
         "precio": 55.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Onimusha-Way-of-the-Sword-3109216.html",
+        "precioNormal": 69.99,
         "nombre": "Onimusha: Way of the Sword",
         "consultado": "2026-12-15"
       },
@@ -20031,17 +20573,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 55,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 55
         },
         "digital": {
           "precio": 55.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 55.99
         }
       }
     },
@@ -20143,17 +20688,20 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "usado": {
           "precio": 52.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 52.5
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -20191,7 +20739,8 @@
       "usado": null,
       "digital": {
         "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Devil-May-Cry-5-Devil-Hunter-Edition-3109582.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Devil-May-Cry-5-Devil-Hunter-Edition-3109582.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -20208,6 +20757,7 @@
         "tipo": "digital",
         "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Devil-May-Cry-5-Devil-Hunter-Edition-3109582.html",
+        "precioNormal": 39.99,
         "nombre": "Devil May Cry 5 Devil Hunter Edition",
         "consultado": "2026-12-15"
       },
@@ -20216,12 +20766,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -20294,12 +20846,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -20385,17 +20939,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -20435,7 +20992,8 @@
       "usado": null,
       "digital": {
         "precio": 18.39,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html",
+        "precioNormal": 22.99
       },
       "ofertas": [
         {
@@ -20468,6 +21026,7 @@
         "tipo": "digital",
         "precio": 18.39,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html",
+        "precioNormal": 22.99,
         "nombre": "Solarpunk",
         "consultado": "2026-12-15"
       },
@@ -20476,12 +21035,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 18.39,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 18.39
         }
       }
     },
@@ -20523,7 +21084,8 @@
       },
       "digital": {
         "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Dragon-s-Dogma-2-Dark-Arisen-3110779.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Dragon-s-Dogma-2-Dark-Arisen-3110779.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -20550,6 +21112,7 @@
         "tipo": "digital",
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Dragon-s-Dogma-2-Dark-Arisen-3110779.html",
+        "precioNormal": 49.99,
         "nombre": "Dragon's Dogma 2: Dark Arisen",
         "consultado": "2026-12-15"
       },
@@ -20558,17 +21121,20 @@
         "nuevo": {
           "precio": 66.32,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 66.32
         },
         "usado": {
           "precio": 49.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.95
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -20622,7 +21188,8 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -20707,17 +21274,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 49,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -20781,12 +21351,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -20882,17 +21454,20 @@
         "nuevo": {
           "precio": 52.1,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 52.1
         },
         "usado": {
           "precio": 42,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -20965,12 +21540,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -21065,17 +21642,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 35,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 35
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -21160,17 +21740,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 45
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -21247,17 +21830,20 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "usado": {
           "precio": 47.98,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 47.98
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -21329,12 +21915,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -21407,12 +21995,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -21483,12 +22073,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -21561,12 +22153,14 @@
         "nuevo": {
           "precio": 44.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.99
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -21645,12 +22239,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 30.49,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 30.49
         }
       }
     },
@@ -21721,12 +22317,14 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -21797,12 +22395,14 @@
         "nuevo": {
           "precio": 69.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.9
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -21866,12 +22466,14 @@
         "nuevo": {
           "precio": 46.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.95
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -21947,17 +22549,20 @@
         "nuevo": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         },
         "usado": {
           "precio": 40,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -22007,7 +22612,8 @@
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -22071,12 +22677,14 @@
         "nuevo": {
           "precio": 41.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 41.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -22154,17 +22762,20 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "usado": {
           "precio": 33.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 33.95
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -22249,17 +22860,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 31.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 31.45
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -22333,12 +22947,14 @@
         "nuevo": {
           "precio": 48.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 48.5
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -22410,12 +23026,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -22507,17 +23125,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 46.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.45
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -22568,7 +23189,8 @@
         "digital": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.9
         }
       }
     },
@@ -22604,7 +23226,8 @@
       "usado": null,
       "digital": {
         "precio": 13.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Momento-3115296.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Momento-3115296.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -22612,6 +23235,7 @@
         "tipo": "digital",
         "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Momento-3115296.html",
+        "precioNormal": 19.99,
         "nombre": "Momento",
         "consultado": "2026-12-15"
       },
@@ -22620,7 +23244,8 @@
         "digital": {
           "precio": 13.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 13.99
         }
       }
     },
@@ -22692,12 +23317,14 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -22736,7 +23363,8 @@
       "usado": null,
       "digital": {
         "precio": 15.59,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Wanderstop-3117498.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Wanderstop-3117498.html",
+        "precioNormal": 23.99
       },
       "ofertas": [
         {
@@ -22754,6 +23382,7 @@
         "tipo": "digital",
         "precio": 15.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Wanderstop-3117498.html",
+        "precioNormal": 23.99,
         "nombre": "Wanderstop",
         "consultado": "2026-12-15"
       },
@@ -22762,12 +23391,14 @@
         "nuevo": {
           "precio": 42.12,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.12
         },
         "digital": {
           "precio": 15.59,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 15.59
         }
       }
     },
@@ -22843,17 +23474,20 @@
         "nuevo": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.9
         },
         "usado": {
           "precio": 22.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 22.5
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -22938,17 +23572,20 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "usado": {
           "precio": 27.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 27.45
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -22988,7 +23625,8 @@
       "usado": null,
       "digital": {
         "precio": 22.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -23005,6 +23643,7 @@
         "tipo": "digital",
         "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html",
+        "precioNormal": 29.99,
         "nombre": "Moonlighter 2: The Endless Vault",
         "consultado": "2026-12-15"
       },
@@ -23013,12 +23652,14 @@
         "nuevo": {
           "precio": 52.9,
           "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T21:03Z"
+          "desde": "2026-12-15T21:03Z",
+          "maximo": 52.9
         },
         "digital": {
           "precio": 22.49,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 22.49
         }
       }
     },
@@ -23097,12 +23738,14 @@
         "nuevo": {
           "precio": 34.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.95
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -23182,12 +23825,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -23272,17 +23917,20 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "usado": {
           "precio": 42.45,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -23361,12 +24009,14 @@
         "nuevo": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -23445,12 +24095,14 @@
         "nuevo": {
           "precio": 34.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -23513,12 +24165,14 @@
         "nuevo": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -23582,12 +24236,14 @@
         "nuevo": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -23658,12 +24314,14 @@
         "nuevo": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 19.99
         }
       }
     },
@@ -23735,12 +24393,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -23811,12 +24471,14 @@
         "nuevo": {
           "precio": 49.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.9
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -23896,12 +24558,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -23995,17 +24659,20 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "usado": {
           "precio": 33.92,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 33.92
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -24069,12 +24736,14 @@
         "nuevo": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -24146,12 +24815,14 @@
         "nuevo": {
           "precio": 39.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -24213,7 +24884,8 @@
         "digital": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.99
         }
       }
     },
@@ -24277,12 +24949,14 @@
         "usado": {
           "precio": 47.5,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 47.5
         },
         "digital": {
           "precio": 79.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 79.99
         }
       }
     },
@@ -24358,17 +25032,20 @@
         "nuevo": {
           "precio": 71.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 71.99
         },
         "usado": {
           "precio": 51,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 51
         },
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -24433,12 +25110,14 @@
         "nuevo": {
           "precio": 36.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 36.9
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -24539,17 +25218,20 @@
         "nuevo": {
           "precio": 46.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.95
         },
         "usado": {
           "precio": 37,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 37
         },
         "digital": {
           "precio": 49.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 49.99
         }
       }
     },
@@ -24639,17 +25321,20 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "usado": {
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 24.99
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -24712,12 +25397,14 @@
         "nuevo": {
           "precio": 47.95,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 47.95
         },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.99
         }
       }
     },
@@ -24801,17 +25488,20 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "usado": {
           "precio": 37.45,
           "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.9
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -24850,7 +25540,8 @@
       "usado": null,
       "digital": {
         "precio": 34.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Harry-Potter-Collection-3186579.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Harry-Potter-Collection-3186579.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -24876,6 +25567,7 @@
         "tipo": "digital",
         "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Harry-Potter-Collection-3186579.html",
+        "precioNormal": 49.99,
         "nombre": "LEGO® Harry Potter™ Collection",
         "consultado": "2026-12-15"
       },
@@ -24884,12 +25576,14 @@
         "nuevo": {
           "precio": 29.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 29.9
         },
         "digital": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         }
       }
     },
@@ -24952,12 +25646,14 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -25021,12 +25717,14 @@
         "nuevo": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -25099,12 +25797,14 @@
         "nuevo": {
           "precio": 44.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 44.9
         },
         "digital": {
           "precio": 34.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 34.99
         }
       }
     },
@@ -25156,7 +25856,8 @@
         "digital": {
           "precio": 69.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 69.99
         }
       }
     },
@@ -25228,12 +25929,14 @@
         "nuevo": {
           "precio": 59.9,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.9
         },
         "digital": {
           "precio": 59.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 59.99
         }
       }
     },
@@ -25304,7 +26007,8 @@
         "digital": {
           "precio": 39.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         }
       }
     },
@@ -25343,7 +26047,8 @@
       "usado": null,
       "digital": {
         "precio": 46.89,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html"
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -25360,6 +26065,7 @@
         "tipo": "digital",
         "precio": 46.89,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html",
+        "precioNormal": 69.99,
         "nombre": "MY HERO ACADEMIA: All’s Justice",
         "consultado": "2026-12-15"
       },
@@ -25368,12 +26074,14 @@
         "nuevo": {
           "precio": 71.99,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 71.99
         },
         "digital": {
           "precio": 46.89,
           "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z"
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 46.89
         }
       }
     },
