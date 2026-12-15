@@ -84,7 +84,6 @@ export function Filters({ filtros, generos, conteoGeneros, onCambio, onLimpiar, 
             { valor: 'todos', texto: 'Todos' },
             { valor: 'exclusivos', texto: 'Exclusivos' },
             { valor: 'ediciones', texto: 'Switch 2 Edition' },
-            { valor: 'multiplataforma', texto: 'Multiplataforma' },
           ]}
         />
         <Segmentado<FiltroEstado>

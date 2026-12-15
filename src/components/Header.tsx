@@ -38,7 +38,7 @@ export function Header({ visibles, total, exclusivos, ediciones, multiplataforma
         >
           <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-rojo/30 bg-rojo/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider texto-acento">
             <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-rojo" />
-            Exclusivos, Switch 2 Edition y multiplataforma
+            Exclusivos, Switch 2 Edition y versiones de Switch 2
           </p>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
             Catálogo <span className="texto-acento">Nintendo Switch 2</span>

@@ -2,7 +2,7 @@
 
 **Web publicada:** https://davidgori.github.io/catalogo-switch-2/
 
-Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y los **multiplataforma** con edición física para Switch 2. Tiene búsqueda en tiempo real, filtros por tipo, formato (físico o sin edición física), género, estado y precio, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
+Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y las **versiones de Switch 2** de juegos multiplataforma con edición física. Tiene búsqueda en tiempo real, filtros por tipo (exclusivos o Switch 2 Edition), formato (físico o sin edición física), género, estado y precio, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
 
 Hecha con Vite, React, TypeScript, Tailwind CSS 4 y Motion. No tiene backend: `npm run build` genera una carpeta `dist/` lista para Netlify, Vercel o GitHub Pages.
 
@@ -24,8 +24,8 @@ npm run prices     # vuelve a consultar los precios y regenera PRECIOS.md
 
 - **Exclusivo:** solo se puede jugar en Switch 2. No sale en Switch 1, en otras consolas ni en PC.
 - **Switch 2 Edition:** un juego de Switch 1 con una edición propia mejorada para Switch 2 (pack de mejora o versión completa).
-- **Multiplataforma:** un juego nativo de Switch 2 (no es de Switch 1) que no está en la lista de exclusivos y que tiene **edición física** en tiendas españolas (caja con cartucho o Game Key Card), como *Assassin's Creed Shadows*. Estos los añade solo `npm run prices`: ver abajo.
-- **No entran:** los multiplataforma que también salen en PS5, Xbox o PC, ni los juegos de Switch 1 que solo reciben un parche gratuito sin edición propia.
+- **Juego de Switch 2:** un juego nativo de Switch 2 (no es de Switch 1) que no está en la lista de exclusivos y que tiene **edición física** en tiendas españolas (caja con cartucho o Game Key Card), como *Assassin's Creed Shadows*. Llevan el atributo `multiplataforma: true` (etiqueta azul en la tarjeta y la ficha), que no es un filtro. Estos los añade solo `npm run prices`: ver abajo.
+- **No entran:** las versiones de otras consolas sin edición física de Switch 2, ni los juegos de Switch 1 que solo reciben un parche gratuito sin edición propia.
 
 Los datos se recopilaron en diciembre de 2026 a partir de la lista de juegos de Switch 2 de la Wikipedia en inglés, las guías de Nintendo Life y la prensa especializada.
 
@@ -75,7 +75,8 @@ Todo está en `src/data/games.json`, un array con un objeto por juego:
 | Campo | Notas |
 |---|---|
 | `id` | Slug único en minúsculas y con guiones. Es la URL de la ficha: `/juego/<id>`. |
-| `tipo` | `"Exclusivo"`, `"Switch 2 Edition"` o `"Multiplataforma"`. |
+| `tipo` | `"Exclusivo"`, `"Switch 2 Edition"` o `"Juego de Switch 2"`. |
+| `multiplataforma` | `true` si también sale en otras consolas o PC (se muestra como etiqueta, no es un filtro); `false` en los exclusivos. |
 | `fisico` | `true` si tiene edición física (cartucho o Game Key Card) en tiendas españolas. Lo pone `npm run prices` cuando el juego tiene ficha de Switch 2 en GAME, Xtralife, MediaMarkt o El Corte Inglés, o un precio nuevo; una vez marcado no se quita. Con `npm run prices -- --solo-catalogo` se recalcula sin consultar precios. |
 | `nsuid` | Solo en los añadidos automáticamente: identificador del juego en la eShop. |
 | `generos` | Array en español. Usa los géneros que ya existen para que los filtros no se dispersen. Los chips se generan solos a partir del JSON. |
@@ -116,7 +117,7 @@ Antes de consultar los precios, `npm run prices` busca juegos nuevos:
 
 1. Lee de la eShop española todos los juegos nativos de Switch 2 (`system_type:nintendoswitch2`), quitando los de Switch 1 y los packs de mejora.
 2. Se queda con los que no están en el catálogo y tienen ficha de Switch 2 en GAME, Xtralife, MediaMarkt o El Corte Inglés, es decir, edición física.
-3. Los añade como `"Multiplataforma"` con el título, el editor, la fecha, los géneros y las imágenes de la eShop. La descripción es un resumen breve generado a partir de esos datos: puedes cambiarla a mano y no se vuelve a pisar.
+3. Los añade como `"Juego de Switch 2"` con `multiplataforma: true`, con el título, el editor, la fecha, los géneros y las imágenes de la eShop. La descripción es un resumen breve generado a partir de esos datos: puedes cambiarla a mano y no se vuelve a pisar.
 
 También pasa a "Disponible" cualquier juego cuya fecha de lanzamiento ya haya llegado. Para saltarse este paso: `npm run prices -- --sin-catalogo`.
 

@@ -55,7 +55,8 @@ export function PriceSection({ juego }: { juego: Juego }) {
     ...(p?.ofertas ?? []),
     ...(p?.digital ? [{ tienda: 'Nintendo eShop', tipo: 'digital' as const, precio: p.digital.precio, url: p.digital.url }] : []),
   ]
-  const minimoFila = filas.length ? Math.min(...filas.map(f => f.precio)) : null
+  const disponibles = filas.filter(f => !('agotado' in f && f.agotado))
+  const minimoFila = disponibles.length ? Math.min(...disponibles.map(f => f.precio)) : null
 
   return (
     <section aria-labelledby="titulo-precios" className="space-y-5">
@@ -134,7 +135,8 @@ export function PriceSection({ juego }: { juego: Juego }) {
             </thead>
             <tbody className="divide-y divide-zinc-200 dark:divide-zinc-800">
               {filas.map((f, i) => {
-                const mejor = f.precio === minimoFila
+                const agotado = 'agotado' in f && !!f.agotado
+                const mejor = !agotado && f.precio === minimoFila
                 const desactualizado = 'desactualizado' in f && f.desactualizado
                 const sinVerificar = 'sinVerificar' in f && f.sinVerificar
                 const nota = 'nota' in f ? f.nota : undefined
@@ -144,7 +146,7 @@ export function PriceSection({ juego }: { juego: Juego }) {
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.5 + Math.min(i, 12) * 0.05 }}
-                    className={mejor ? 'bg-rojo/5 dark:bg-rojo/10' : undefined}
+                    className={mejor ? 'bg-rojo/5 dark:bg-rojo/10' : agotado ? 'opacity-60' : undefined}
                   >
                     <th scope="row" className="px-5 py-3 font-semibold">
                       {f.tienda}
@@ -159,6 +161,7 @@ export function PriceSection({ juego }: { juego: Juego }) {
                       )}
                       {formatoEuros(f.precio)}
                       {mejor && <span className="ml-2 rounded-full bg-rojo px-1.5 py-0.5 text-[10px] font-bold uppercase text-white">Mejor</span>}
+                      {agotado && <span className="ml-2 rounded-full bg-zinc-200 px-1.5 py-0.5 text-[10px] font-bold uppercase text-zinc-700 dark:bg-zinc-700 dark:text-zinc-200">Agotado</span>}
                     </td>
                     <td className="px-5 py-3 text-right">
                       <a

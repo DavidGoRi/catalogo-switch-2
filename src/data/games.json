@@ -59,7 +59,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "mario-kart-world",
@@ -161,7 +162,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "donkey-kong-bananza",
@@ -274,7 +276,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "drag-x-drive",
@@ -335,7 +338,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "fast-fusion",
@@ -376,7 +380,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "shine-post-be-your-idol",
@@ -401,7 +406,8 @@
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "survival-kids",
@@ -470,7 +476,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "hyrule-warriors-age-of-imprisonment",
@@ -560,7 +567,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "kirby-air-riders",
@@ -656,7 +664,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "pool-room-billiard",
@@ -697,7 +706,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "tokyo-scramble",
@@ -739,7 +749,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "mario-tennis-fever",
@@ -844,7 +855,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "pokemon-pokopia",
@@ -956,7 +968,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "card-y-casino",
@@ -998,7 +1011,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "yoshi-and-the-mysterious-book",
@@ -1086,7 +1100,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "efootball-kick-off",
@@ -1127,7 +1142,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "star-fox",
@@ -1237,7 +1253,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "splatoon-raiders",
@@ -1341,7 +1358,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "orbitals",
@@ -1446,7 +1464,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "fire-emblem-fortune-s-weave",
@@ -1551,7 +1570,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "beyond-the-dark-nightwatch",
@@ -1593,7 +1613,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "nintendo-switch-sports-resort",
@@ -1679,7 +1700,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "the-legend-of-zelda-ocarina-of-time",
@@ -1773,7 +1795,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "mouse-work",
@@ -1815,7 +1838,8 @@
         }
       }
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "metroid-ravenous",
@@ -1883,7 +1907,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "kirby-and-the-world-beyond",
@@ -1960,7 +1985,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "the-duskbloods",
@@ -2020,7 +2046,8 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": false
   },
   {
     "id": "pokemon-winds-y-pokemon-waves",
@@ -2050,7 +2077,8 @@
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "xenoblade-genesis",
@@ -2075,7 +2103,8 @@
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "ninjala-2-the-uncharted-planet",
@@ -2100,7 +2129,8 @@
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "onyx-the-dark-grip",
@@ -2125,7 +2155,8 @@
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "multiplataforma": false
   },
   {
     "id": "hyrule-warriors-age-of-calamity-definitive-edition",
@@ -3511,7 +3542,8 @@
     "id": "fantasy-life-i-the-girl-who-steals-time",
     "titulo": "Fantasy Life i: The Girl Who Steals Time – Nintendo Switch 2 Edition",
     "alias": [
-      "Fantasy Life i: La pequeña ladrona del tiempo"
+      "Fantasy Life i: La pequeña ladrona del tiempo",
+      "FANTASY LIFE i: La pequeña ladrona del tiempo"
     ],
     "tipo": "Switch 2 Edition",
     "generos": [
@@ -4784,12 +4816,34 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 17.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
+        "precioMejora": 4.99
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 17.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
+        "precioMejora": 4.99,
+        "nombre": "Broken Sword - La Leyenda de los Templarios: Reforged - Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 17.99,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "Broken Sword - La Leyenda de los Templarios: Reforged"
+    ]
   },
   {
     "id": "inazuma-eleven-victory-road",
@@ -6570,12 +6624,24 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 0,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asphalt-Legends-Nintendo-Switch-2-Edition-3029189.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 0,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asphalt-Legends-Nintendo-Switch-2-Edition-3029189.html",
+        "nombre": "Asphalt Legends – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "gratuito": true
   },
   {
     "id": "subnautica",
@@ -8091,12 +8157,34 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 69.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Atelier-Yumia-La-alquimista-de-los-recuerdos-y-la-tierra-imaginada-Nintendo-Switch-2-Edition-3118092.html",
+        "precioMejora": 10
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 69.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Atelier-Yumia-La-alquimista-de-los-recuerdos-y-la-tierra-imaginada-Nintendo-Switch-2-Edition-3118092.html",
+        "precioMejora": 10,
+        "nombre": "Atelier Yumia: La alquimista de los recuerdos y la tierra imaginada – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 69.99,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "Atelier Yumia: La alquimista de los recuerdos y la tierra imaginada"
+    ]
   },
   {
     "id": "dark-auction",
@@ -8761,12 +8849,24 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 0,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Disney-Speedstorm-Nintendo-Switch-2-Edition-3140886.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 0,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Disney-Speedstorm-Nintendo-Switch-2-Edition-3140886.html",
+        "nombre": "Disney Speedstorm – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
       "minimos": {}
     },
-    "fisico": false
+    "fisico": false,
+    "gratuito": true
   },
   {
     "id": "go-go-town",
@@ -9144,12 +9244,32 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 54.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Doki-Doki-Survival-eternal-passion-Tie-break-game-Nintendo-Switch-2-Edition-3078765.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 54.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Doki-Doki-Survival-eternal-passion-Tie-break-game-Nintendo-Switch-2-Edition-3078765.html",
+        "nombre": "The Prince of Tennis Doki Doki Survival ~eternal passion! Tie break ♡ game~ Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 54.99,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "The Prince of Tennis Doki Doki Survival ~eternal passion! Tie break ♡ game~"
+    ]
   },
   {
     "id": "the-prince-of-tennis-sweet-school-festival",
@@ -9178,12 +9298,34 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 54.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html",
+        "precioMejora": 4.99
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 54.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html",
+        "precioMejora": 4.99,
+        "nombre": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~ Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 54.99,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "The Prince of Tennis Sweet School Festival ~♡-40 and more...~"
+    ]
   },
   {
     "id": "jumbo-airport-story",
@@ -10270,12 +10412,32 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 19.5,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 19.5,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html",
+        "nombre": "Moomintroll: La calidez del invierno – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 19.5,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "Moomintroll: La calidez del invierno"
+    ]
   },
   {
     "id": "party-party-time-3",
@@ -11128,12 +11290,32 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 39.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Guardianes-de-la-Noche-Kimetsu-no-Yaiba-Las-Cronicas-de-Hinokami-2-Nintendo-Switch-2-Edition-3232311.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 39.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Guardianes-de-la-Noche-Kimetsu-no-Yaiba-Las-Cronicas-de-Hinokami-2-Nintendo-Switch-2-Edition-3232311.html",
+        "nombre": "Guardianes de la Noche -Kimetsu no Yaiba- Las Crónicas de Hinokami 2 Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-15"
+      },
       "actualizado": "2026-12-15",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 39.99,
+          "fecha": "2026-12-15T20:20Z",
+          "desde": "2026-12-15T20:20Z"
+        }
+      }
     },
-    "fisico": false
+    "fisico": false,
+    "alias": [
+      "Guardianes de la Noche -Kimetsu no Yaiba- Las Crónicas de Hinokami 2"
+    ]
   },
   {
     "id": "manairons",
@@ -12709,7 +12891,7 @@
   {
     "id": "ea-sports-madden-nfl-26",
     "titulo": "EA SPORTS Madden NFL 26",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Deportes"
     ],
@@ -12746,12 +12928,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "raidou-remastered-the-mystery-of-the-soulless-army",
     "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -12815,12 +12998,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "bravely-default-flying-fairy-hd-remaster",
     "titulo": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -12877,12 +13061,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "final-fantasy-vii-remake-intergrade",
     "titulo": "FINAL FANTASY VII REMAKE INTERGRADE",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -12957,12 +13142,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "cyberpunk-2077-ultimate-edition",
     "titulo": "Cyberpunk 2077: Ultimate Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -13052,12 +13238,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "elden-ring-tarnished-edition",
     "titulo": "ELDEN RING Tarnished Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Rol"
@@ -13149,12 +13336,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "split-fiction",
     "titulo": "SPLIT FICTION",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -13236,12 +13424,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "yakuza-0-directors-cut",
     "titulo": "Yakuza 0 Director’s Cut",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -13316,12 +13505,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "street-fighter-6",
     "titulo": "Street Fighter 6",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Lucha"
     ],
@@ -13377,12 +13567,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hitman-world-of-assassination-signature-edition",
     "titulo": "HITMAN World of Assassination – Signature Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -13438,12 +13629,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hogwarts-legacy",
     "titulo": "Hogwarts Legacy",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -13533,12 +13725,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "wild-hearts-s",
     "titulo": "WILD HEARTS S",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -13639,12 +13832,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "daemon-x-machina-titanic-scion",
     "titulo": "Daemon X Machina: Titanic Scion",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -13726,12 +13920,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "wwe-2k25",
     "titulo": "WWE 2K25",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Deportes",
       "Simulación"
@@ -13769,12 +13964,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragon-quest-i-and-ii-hd-2d-remake",
     "titulo": "DRAGON QUEST I & II HD-2D Remake",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -13882,12 +14078,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "octopath-traveler-0",
     "titulo": "OCTOPATH TRAVELER 0",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -13978,12 +14175,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragon-quest-vii-reimagined",
     "titulo": "DRAGON QUEST VII Reimagined",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -14074,12 +14272,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "resident-evil-requiem",
     "titulo": "Resident Evil Requiem",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -14163,12 +14362,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-adventures-of-elliot-the-millennium-tales",
     "titulo": "The Adventures of Elliot: The Millennium Tales",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -14235,12 +14435,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "persona-3-reload",
     "titulo": "Persona 3 Reload",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -14316,12 +14517,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragon-ball-sparking-zero",
     "titulo": "DRAGON BALL: Sparking! ZERO",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Lucha"
@@ -14413,12 +14615,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "star-wars-outlaws-gold-edition",
     "titulo": "Star Wars Outlaws Gold Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -14502,12 +14705,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "cronos-the-new-dawn",
     "titulo": "Cronos: The New Dawn",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -14593,12 +14797,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "little-nightmares-iii",
     "titulo": "Little Nightmares III",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Plataformas"
@@ -14698,12 +14903,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "disgaea-7-complete",
     "titulo": "Disgaea 7 Complete",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Estrategia",
       "Rol"
@@ -14780,12 +14986,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "ea-sports-fc-26",
     "titulo": "EA SPORTS FC 26",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Deportes",
       "Simulación"
@@ -14844,12 +15051,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "farming-simulator-signature-edition",
     "titulo": "Farming Simulator: Signature Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Simulación"
     ],
@@ -14888,12 +15096,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "little-nightmares-enhanced-edition-complete-edition",
     "titulo": "Little Nightmares Enhanced Edition - Complete Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Plataformas"
@@ -14951,12 +15160,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "bob-esponja-titanes-de-las-mareas",
     "titulo": "Bob Esponja: Titanes de las mareas",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -14997,12 +15207,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "monster-hunter-stories-3-twisted-reflection",
     "titulo": "Monster Hunter Stories 3: Twisted Reflection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Rol"
@@ -15068,12 +15279,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "yakuza-kiwami-2",
     "titulo": "Yakuza Kiwami 2",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -15158,12 +15370,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "yakuza-kiwami-3-and-dark-ties",
     "titulo": "Yakuza Kiwami 3 & Dark Ties",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -15256,12 +15469,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "mortal-kombat-legacy-kollection",
     "titulo": "Mortal Kombat: Legacy Kollection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Lucha"
@@ -15345,12 +15559,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "goodnight-universe",
     "titulo": "Goodnight Universe",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -15407,12 +15622,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "marvel-cosmic-invasion",
     "titulo": "MARVEL Cosmic Invasion",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Lucha"
@@ -15505,12 +15721,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "ys-x-proud-nordics",
     "titulo": "Ys X: Proud Nordics",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -15588,12 +15805,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "assassins-creed-shadows",
     "titulo": "Assassin's Creed Shadows",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -15678,12 +15896,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "squirrel-with-a-gun",
     "titulo": "Squirrel with a Gun",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -15742,12 +15961,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "chromagun-2-dye-hard",
     "titulo": "ChromaGun 2: Dye Hard",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Estrategia",
@@ -15825,12 +16045,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-rogue-prince-of-persia",
     "titulo": "The Rogue Prince of Persia",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -15923,12 +16144,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-elder-scrolls-v-skyrim-anniversary-edition",
     "titulo": "The Elder Scrolls V: Skyrim Anniversary Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -15987,12 +16209,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "lego-batman-el-legado-del-caballero-oscuro",
     "titulo": "LEGO Batman: El Legado del Caballero Oscuro",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -16081,12 +16304,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "gear-club-unlimited-3",
     "titulo": "Gear.Club Unlimited 3",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Carreras",
       "Deportes",
@@ -16145,12 +16369,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "pragmata",
     "titulo": "PRAGMATA",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -16234,12 +16459,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dynasty-warriors-origins",
     "titulo": "DYNASTY WARRIORS: ORIGINS",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -16332,12 +16558,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-legend-of-heroes-trails-beyond-the-horizon",
     "titulo": "The Legend of Heroes: Trails beyond the Horizon",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -16421,12 +16648,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "layers-of-fear-the-final-masterpiece-edition",
     "titulo": "Layers of Fear: The Final Masterpiece Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -16491,12 +16719,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "mio-memories-in-orbit",
     "titulo": "MIO: Memories in Orbit",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -16581,12 +16810,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "reanimal",
     "titulo": "REANIMAL",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Puzles"
@@ -16680,12 +16910,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "fallout-4-anniversary-edition",
     "titulo": "Fallout 4: Anniversary Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -16744,12 +16975,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "indiana-jones-y-el-gran-circulo",
     "titulo": "Indiana Jones y el Gran Círculo",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -16826,12 +17058,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "final-fantasy-vii-rebirth",
     "titulo": "FINAL FANTASY VII REBIRTH",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -16914,12 +17147,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "digimon-story-time-stranger",
     "titulo": "Digimon Story Time Stranger",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -17011,12 +17245,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-disney-afternoon-collection",
     "titulo": "The Disney Afternoon Collection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -17100,12 +17335,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "granblue-fantasy-relink-endless-ragnarok",
     "titulo": "Granblue Fantasy: Relink - Endless Ragnarok",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -17145,12 +17381,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "wwe-2k26",
     "titulo": "WWE 2K26",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Deportes",
       "Simulación"
@@ -17236,12 +17473,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "high-on-life-2",
     "titulo": "High On Life 2",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Disparos"
     ],
@@ -17306,12 +17544,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "fatal-frame-ii-crimson-butterfly-remake",
     "titulo": "FATAL FRAME II: Crimson Butterfly REMAKE",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -17378,12 +17617,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "blue-prince",
     "titulo": "Blue Prince",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Puzles"
@@ -17476,12 +17716,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "starship-troopers-ultimate-bug-war",
     "titulo": "Starship Troopers: Ultimate Bug War!",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -17547,12 +17788,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "super-meat-boy-3d",
     "titulo": "Super Meat Boy 3D",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Plataformas"
@@ -17644,12 +17886,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "rushing-beat-x-return-of-brawl-brothers",
     "titulo": "Rushing Beat X: Return of Brawl Brothers",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -17688,12 +17931,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "truxton-extreme",
     "titulo": "Truxton Extreme",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -17751,12 +17995,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "smalland-survive-the-wilds",
     "titulo": "Smalland: Survive the Wilds",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -17815,12 +18060,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "r-type-dimensions-iii",
     "titulo": "R-Type Dimensions III",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -17887,12 +18133,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "tales-of-arise-beyond-the-dawn-edition",
     "titulo": "Tales of ARISE - Beyond the Dawn Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -17968,12 +18215,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "monopoly-star-wars-heroes-vs-villains",
     "titulo": "Monopoly: Star Wars Heroes vs. Villains",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Estrategia",
       "Party",
@@ -18058,12 +18306,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "inkonbini-one-store-many-stories",
     "titulo": "inKONBINI: One Store. Many Stories",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Puzles",
       "Rol",
@@ -18122,12 +18371,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "bandit-trap",
     "titulo": "Bandit Trap",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Estrategia"
@@ -18193,12 +18443,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "minecraft-dungeons-ii",
     "titulo": "Minecraft Dungeons II",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -18291,12 +18542,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "blueys-quest-for-the-gold-pen",
     "titulo": "Bluey's Quest For The Gold Pen",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -18379,12 +18631,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "mouse-p-i-for-hire",
     "titulo": "MOUSE: P.I. For Hire",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -18461,12 +18714,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "coffee-talk-tokyo",
     "titulo": "Coffee Talk Tokyo",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -18531,12 +18785,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva",
     "titulo": "DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -18593,12 +18848,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "snowrunner",
     "titulo": "SnowRunner",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Carreras",
       "Simulación"
@@ -18666,12 +18922,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "onimusha-way-of-the-sword",
     "titulo": "Onimusha: Way of the Sword",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -18764,12 +19021,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "lies-of-p-complete-edition",
     "titulo": "Lies of P: Complete Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -18871,12 +19129,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "devil-may-cry-5-devil-hunter-edition",
     "titulo": "Devil May Cry 5 Devil Hunter Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -18934,12 +19193,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "little-nightmares-ii-enhanced-edition",
     "titulo": "Little Nightmares II Enhanced Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Plataformas",
@@ -19006,12 +19266,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "rayman-legends-retold",
     "titulo": "Rayman Legends Retold",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Plataformas"
@@ -19096,12 +19357,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "solarpunk",
     "titulo": "Solarpunk",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Simulación"
@@ -19175,12 +19437,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragons-dogma-2-dark-arisen",
     "titulo": "Dragon's Dogma 2: Dark Arisen",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -19258,12 +19521,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "lords-of-the-fallen-ii",
     "titulo": "Lords of the Fallen II",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -19307,12 +19571,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "final-fantasy-resonance",
     "titulo": "FINAL FANTASY RESONANCE",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Rol"
@@ -19396,12 +19661,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "paw-patrol-mundo-dino",
     "titulo": "PAW Patrol: Mundo Dino",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -19459,12 +19725,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "shinobi-art-of-vengeance",
     "titulo": "SHINOBI: Art of Vengeance",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Plataformas"
@@ -19541,12 +19808,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "destroy-all-humans",
     "titulo": "Destroy All Humans!",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -19604,12 +19872,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "sonic-frontiers-definitive-edition",
     "titulo": "Sonic Frontiers - Definitive Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -19693,12 +19962,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hell-is-us",
     "titulo": "Hell is Us",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Lucha"
@@ -19782,12 +20052,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "stellar-blade-complete-edition",
     "titulo": "Stellar Blade Complete Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -19864,12 +20135,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "resident-evil-2-deluxe-edition",
     "titulo": "Resident Evil 2 Deluxe Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -19935,12 +20207,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "resident-evil-3",
     "titulo": "Resident Evil 3",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -20006,12 +20279,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "resident-evil-4-gold-edition",
     "titulo": "Resident Evil 4 Gold Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -20077,12 +20351,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "godzilla-destroy-all-monsters-melee-remastered",
     "titulo": "Godzilla: Destroy All Monsters Melee Remastered",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -20139,12 +20414,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "order-of-the-sinking-star",
     "titulo": "Order of the Sinking Star",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Puzles"
     ],
@@ -20217,12 +20493,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "tomb-raider-legacy-of-atlantis",
     "titulo": "Tomb Raider: Legacy of Atlantis",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -20288,12 +20565,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "romancing-saga-3-destinies-united",
     "titulo": "Romancing SaGa 3: Destinies United",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -20358,12 +20636,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "yu-gi-oh-tag-force-gx",
     "titulo": "Yu-Gi-Oh! TAG FORCE GX",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Estrategia",
@@ -20422,12 +20701,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "ea-sports-fc-27",
     "titulo": "EA SPORTS FC 27",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -20502,12 +20782,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hello-kitty-party-land",
     "titulo": "Hello Kitty Party Land",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Party",
       "Ritmo"
@@ -20547,12 +20828,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "blueys-happy-snaps",
     "titulo": "Bluey's Happy Snaps",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Puzles"
@@ -20610,12 +20892,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "tormented-souls-2",
     "titulo": "Tormented Souls 2",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Puzles"
@@ -20691,12 +20974,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hasbro-games-junior-collection",
     "titulo": "Hasbro Games Junior Collection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -20779,12 +21063,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "disney-epic-mickey-rebrushed",
     "titulo": "Disney Epic Mickey: Rebrushed",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -20843,12 +21128,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "destroy-all-humans-2-reprobed",
     "titulo": "Destroy All Humans! 2 - Reprobed",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -20914,12 +21200,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "village-in-the-shade",
     "titulo": "Village in the Shade",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Simulación"
     ],
@@ -21010,12 +21297,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "starsand-island",
     "titulo": "Starsand Island",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Rol",
@@ -21056,12 +21344,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "momento",
     "titulo": "Momento",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Puzles",
       "Simulación"
@@ -21101,12 +21390,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "spyro-a-realm-beyond",
     "titulo": "Spyro: A Realm Beyond",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Plataformas"
@@ -21172,12 +21462,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "wanderstop",
     "titulo": "Wanderstop",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura",
       "Simulación"
@@ -21236,12 +21527,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-walking-dead-streets-of-survival",
     "titulo": "The Walking Dead: Streets of Survival",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -21317,12 +21609,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "tales-of-eternia-remastered",
     "titulo": "Tales of Eternia Remastered",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -21406,12 +21699,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "moonlighter-2-the-endless-vault",
     "titulo": "Moonlighter 2: The Endless Vault",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -21452,12 +21746,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "hot-wheels-infinite-rush",
     "titulo": "HOT WHEELS Infinite Rush",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -21530,12 +21825,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "disgaea-mayhem",
     "titulo": "Disgaea Mayhem",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -21609,12 +21905,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "brigandine-abyss",
     "titulo": "BRIGANDINE ABYSS",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -21697,12 +21994,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "octopath-traveler-ii",
     "titulo": "OCTOPATH TRAVELER II",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -21775,12 +22073,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "octopath-traveler",
     "titulo": "Octopath Traveler",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -21853,12 +22152,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-eminence-in-shadow-phantom-echoes",
     "titulo": "The Eminence in Shadow: Phantom Echoes",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -21915,12 +22215,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "supermarket-simulator",
     "titulo": "Supermarket Simulator",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -21977,12 +22278,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "adorable-adventures",
     "titulo": "Adorable Adventures",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -22047,12 +22349,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "armatus",
     "titulo": "Armatus",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -22119,12 +22422,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "ys-viii-lacrimosa-of-dana",
     "titulo": "Ys VIII: Lacrimosa of DANA",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -22190,12 +22494,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "shrek-2-remastered",
     "titulo": "Shrek 2 Remastered",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción"
     ],
@@ -22268,12 +22573,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "it-takes-two",
     "titulo": "It Takes Two",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -22366,12 +22672,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "nicktoons-and-the-dice-of-destiny",
     "titulo": "Nicktoons & The Dice of Destiny",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -22430,12 +22737,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "marvels-guardians-of-the-galaxy-encore-edition",
     "titulo": "Marvel's Guardians of the Galaxy: Encore Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -22501,12 +22809,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "outbound",
     "titulo": "Outbound",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Simulación"
     ],
@@ -22545,12 +22854,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "nba-2k27",
     "titulo": "NBA 2K27",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Deportes"
     ],
@@ -22608,12 +22918,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "wo-long-fallen-dynasty-complete-edition",
     "titulo": "Wo Long: Fallen Dynasty Complete Edition",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -22690,12 +23001,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "remothered-red-nuns-legacy",
     "titulo": "Remothered: Red Nun's Legacy",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -22753,12 +23065,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "the-crew-motorfest",
     "titulo": "The Crew Motorfest",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Carreras"
     ],
@@ -22857,12 +23170,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "minecraft",
     "titulo": "Minecraft",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -22946,12 +23260,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "cotton-reboot",
     "titulo": "Cotton Reboot!",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Disparos"
@@ -23009,12 +23324,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "metaphor-refantazio",
     "titulo": "Metaphor: ReFantazio",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -23097,12 +23413,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "lego-harry-potter-collection",
     "titulo": "LEGO Harry Potter Collection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura"
@@ -23169,12 +23486,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "dragon-quest-monsters-el-reino-marchito",
     "titulo": "DRAGON QUEST MONSTERS: El reino marchito",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Rol"
     ],
@@ -23231,12 +23549,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "two-point-hospital-full-health-collection",
     "titulo": "Two Point Hospital: Full Health Collection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Estrategia",
       "Simulación"
@@ -23294,12 +23613,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "ratatan",
     "titulo": "Ratatan",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Ritmo",
@@ -23366,12 +23686,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "diablo-iv-age-of-hatred-collection",
     "titulo": "Diablo IV: Age of Hatred Collection",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Aventura",
@@ -23412,12 +23733,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "danganronpa-2x2",
     "titulo": "Danganronpa 2x2",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Aventura"
     ],
@@ -23482,12 +23804,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "monster-hunter-wilds",
     "titulo": "Monster Hunter Wilds",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Rol"
@@ -23527,12 +23850,13 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   },
   {
     "id": "my-hero-academia-alls-justice",
     "titulo": "MY HERO ACADEMIA: All’s Justice",
-    "tipo": "Multiplataforma",
+    "tipo": "Juego de Switch 2",
     "generos": [
       "Acción",
       "Lucha"
@@ -23590,6 +23914,7 @@
         }
       }
     },
-    "fisico": true
+    "fisico": true,
+    "multiplataforma": true
   }
 ]

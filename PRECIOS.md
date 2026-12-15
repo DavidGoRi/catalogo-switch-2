@@ -4,8 +4,8 @@
 
 - Con precio nuevo: **184** de 357
 - Con precio usado: **99**
-- Con precio digital (eShop): **323**
-- Sin ningún precio: **30**
+- Con precio digital (eShop): **331**
+- Sin ningún precio: **22**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
 En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razonables; el enlace lleva al anuncio más cercano a esa mediana.
@@ -14,17 +14,17 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 | Tienda | Estado | Notas | Ofertas guardadas |
 |---|---|---|---|
-| Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado | 1 |
-| Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
-| Carrefour | bloqueada | robots.txt no permite / | 0 |
-| CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 91 |
-| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 111 |
-| Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 27 |
-| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 287 fichas consultadas | 166 |
-| eShop Nintendo | ok | 807 fichas de Switch 2 en el catálogo de Nintendo España | 323 |
-| eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 328 búsquedas | 98 |
+| eShop Nintendo | ok | 807 fichas de Switch 2 en el catálogo de Nintendo España | 331 |
+| Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado (consulta del 2026-12-15) | 1 |
+| Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx (consulta del 2026-12-15) | 0 |
+| Carrefour | bloqueada | robots.txt no permite / (consulta del 2026-12-15) | 0 |
+| CeX | bloqueada | HTTP 403 (consulta del 2026-12-15) | 0 |
+| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas (consulta del 2026-12-15) | 91 |
+| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 112 fichas consultadas (consulta del 2026-12-15) | 111 |
+| Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas (consulta del 2026-12-15) | 27 |
+| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 287 fichas consultadas (consulta del 2026-12-15) | 166 |
+| eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env (consulta del 2026-12-15) | 0 |
+| Wallapop | ok | 328 búsquedas (consulta del 2026-12-15) | 98 |
 
 ## Enlaces por juego
 
@@ -82,7 +82,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 15,74 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html (pack de mejora: 0,99 €)
 
 ### Asphalt Legends – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 0,00 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asphalt-Legends-Nintendo-Switch-2-Edition-3029189.html
 
 ### Assassin's Creed Shadows
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200263717-assassins-creed-shadows-nintendo-switch-2/
@@ -94,7 +94,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 24,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Astral-Ascent-Nintendo-Switch-2-Edition-3217666.html
 
 ### Atelier Yumia: The Alchemist of Memories & the Envisioned Land – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Atelier-Yumia-La-alquimista-de-los-recuerdos-y-la-tierra-imaginada-Nintendo-Switch-2-Edition-3118092.html (pack de mejora: 10,00 €)
 
 ### Azure Striker Gunvolt Trilogy Enhanced – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 43,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Azure-Striker-Gunvolt-Trilogy-Enhanced-Nintendo-Switch-2-Edition-3216846.html (pack de mejora: 8,50 €)
@@ -162,7 +162,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html
 
 ### Broken Sword – Shadow of the Templars: Reforged – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 17,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html (pack de mejora: 4,99 €)
 
 ### Broken Sword II: The Smoking Mirror – Reforged – Nintendo Switch 2 Edition
 - Sin precios encontrados
@@ -279,7 +279,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Demon-Castle-Story-Nintendo-Switch-2-Edition-3064687.html (pack de mejora: 2,99 €)
 
 ### Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles 2 – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Guardianes-de-la-Noche-Kimetsu-no-Yaiba-Las-Cronicas-de-Hinokami-2-Nintendo-Switch-2-Edition-3232311.html
 
 ### Destroy All Humans!
 - ⭐ Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-destroy-all-humans-nintendo-switch-2-accion-175525238.html
@@ -326,7 +326,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disney-Epic-Mickey-Rebrushed-3169971.html
 
 ### Disney Speedstorm – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 0,00 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Disney-Speedstorm-Nintendo-Switch-2-Edition-3140886.html
 
 ### Dispatch – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A202130143-dispatch-deluxe-edition-nintendo-switch-2/
@@ -838,7 +838,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html
 
 ### Moomintroll: Winter's Warmth – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 19,50 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html
 
 ### Moonlight Peaks – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 49,99 € — https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/
@@ -1398,10 +1398,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html (pack de mejora: 9,99 €)
 
 ### The Prince of Tennis: Doki Doki Survival – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 54,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Doki-Doki-Survival-eternal-passion-Tie-break-game-Nintendo-Switch-2-Edition-3078765.html
 
 ### The Prince of Tennis: Sweet School Festival – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 54,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html (pack de mejora: 4,99 €)
 
 ### The Ramen Sensei – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Ramen-Sensei-Nintendo-Switch-2-Edition-3187762.html (pack de mejora: 2,99 €)

@@ -2,7 +2,7 @@ import { memo, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react'
 import { formatoEuros, tituloCorto, type Juego } from '../lib/games'
-import { EstadoBadge, GenreChip, TypeBadge } from './Badges'
+import { EstadoBadge, GenreChip, MultiBadge, TypeBadge } from './Badges'
 import { PricePills } from './PricePills'
 import { SmartImage } from './SmartImage'
 
@@ -59,7 +59,7 @@ function GameCardBase({ juego, prioridad }: Props) {
           onPointerMove={mover}
           onPointerEnter={entrar}
           onPointerLeave={salir}
-          aria-label={`${juego.titulo}. ${juego.tipo}${juego.estado === 'Próximamente' ? ', próximamente' : ''}${juego.precios?.nuevo ? `. Nuevo desde ${formatoEuros(juego.precios.nuevo.minimo)}` : ''}${juego.precios?.usado ? `. Usado desde ${formatoEuros(juego.precios.usado.minimo)}` : ''}. Ver ficha`}
+          aria-label={`${juego.titulo}. ${juego.tipo}${juego.multiplataforma ? ', multiplataforma' : ''}${juego.estado === 'Próximamente' ? ', próximamente' : ''}${juego.precios?.nuevo ? `. Nuevo desde ${formatoEuros(juego.precios.nuevo.minimo)}` : ''}${juego.precios?.usado ? `. Usado desde ${formatoEuros(juego.precios.usado.minimo)}` : ''}. Ver ficha`}
           className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-zinc-200/80 bg-white/80 shadow-sm backdrop-blur transition-shadow duration-300 hover:shadow-2xl hover:shadow-rojo/15 dark:border-white/10 dark:bg-zinc-900/70 dark:hover:shadow-rojo/20"
         >
           {/* Brillo en el borde: capa con borde rojo que aparece al pasar el ratón */}
@@ -86,6 +86,7 @@ function GameCardBase({ juego, prioridad }: Props) {
             />
             <div className="absolute left-3 top-3 flex flex-col items-start gap-1.5">
               <TypeBadge tipo={juego.tipo} />
+              <MultiBadge juego={juego} />
               <EstadoBadge estado={juego.estado} />
             </div>
           </motion.div>

@@ -1,6 +1,7 @@
 import datos from '../data/games.json'
 
-export type TipoJuego = 'Exclusivo' | 'Switch 2 Edition' | 'Multiplataforma'
+/** 'Juego de Switch 2': versión nativa de Switch 2 que no es exclusiva ni una Switch 2 Edition. */
+export type TipoJuego = 'Exclusivo' | 'Switch 2 Edition' | 'Juego de Switch 2'
 export type EstadoJuego = 'Disponible' | 'Próximamente'
 
 export interface Oferta {
@@ -14,6 +15,8 @@ export interface Oferta {
   desactualizado?: boolean
   /** Añadido a mano (src/data/precios-manuales.json): el script no lo comprueba. */
   sinVerificar?: boolean
+  /** La tienda lo tiene sin existencias: se muestra, pero no cuenta como mejor precio. */
+  agotado?: boolean
   consultado?: string
 }
 
@@ -56,6 +59,10 @@ export interface Juego {
   nsuid?: string
   /** Tiene edición física (cartucho o Game Key Card) en tiendas españolas. */
   fisico?: boolean
+  /** Free-to-play: el precio digital 0 € es el del juego completo. */
+  gratuito?: boolean
+  /** Sale también en otras consolas o en PC (false en los exclusivos; sin dato en algunas Switch 2 Edition). */
+  multiplataforma?: boolean
   precios?: Precios
 }
 
@@ -64,7 +71,7 @@ export const juegos = datos as Juego[]
 export const generos = [...new Set(juegos.flatMap(j => j.generos))].sort((a, b) => a.localeCompare(b, 'es'))
 
 export type Orden = 'fecha' | 'alfabetico' | 'genero' | 'precio-nuevo' | 'precio-usado' | 'bajada'
-export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones' | 'multiplataforma'
+export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones'
 export type FiltroEstado = 'todos' | 'disponible' | 'proximamente'
 export type FiltroFormato = 'todos' | 'fisico' | 'digital'
 
@@ -97,7 +104,7 @@ export const limitesPrecio = {
 const euros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' })
 const eurosEnteros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 })
 /** 69,99 € · 45 € (sin decimales si son cero). */
-export const formatoEuros = (v: number) => (Number.isInteger(v) ? eurosEnteros : euros).format(v)
+export const formatoEuros = (v: number) => (v === 0 ? 'Gratis' : (Number.isInteger(v) ? eurosEnteros : euros).format(v))
 
 /** Quita acentos y signos para comparar títulos. */
 export const normalizar = (s: string) =>
@@ -116,7 +123,6 @@ export function filtrarJuegos(lista: Juego[], f: Filtros): Juego[] {
     if (q && !normalizar(j.titulo).includes(q)) return false
     if (f.tipo === 'exclusivos' && j.tipo !== 'Exclusivo') return false
     if (f.tipo === 'ediciones' && j.tipo !== 'Switch 2 Edition') return false
-    if (f.tipo === 'multiplataforma' && j.tipo !== 'Multiplataforma') return false
     if (f.formato === 'fisico' && !j.fisico) return false
     if (f.formato === 'digital' && j.fisico) return false
     if (f.estado === 'disponible' && j.estado !== 'Disponible') return false

@@ -13,7 +13,7 @@ import { filtrarJuegos, generos, juegos } from './lib/games'
 
 const exclusivos = juegos.filter(j => j.tipo === 'Exclusivo').length
 const ediciones = juegos.filter(j => j.tipo === 'Switch 2 Edition').length
-const multiplataforma = juegos.filter(j => j.tipo === 'Multiplataforma').length
+const multiplataforma = juegos.filter(j => j.multiplataforma).length
 
 export default function App() {
   const { id } = useParams()

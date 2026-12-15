@@ -18,7 +18,7 @@ export function CountUp({ valor, className }: { valor: number; className?: strin
     const ctrl = animate(0, valor, {
       duration: 0.9,
       ease: [0.16, 1, 0.3, 1],
-      onUpdate: v => { el.textContent = formatoEuros(Math.round(v * 100) / 100) },
+      onUpdate: v => { const r = Math.round(v * 100) / 100; el.textContent = r === 0 && valor !== 0 ? '0 €' : formatoEuros(r) },
       onComplete: () => { el.textContent = formatoEuros(valor) },
     })
     return () => ctrl.stop()

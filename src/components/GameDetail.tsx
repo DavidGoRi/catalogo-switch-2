@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { textoFecha, tituloCorto, type Juego } from '../lib/games'
-import { EstadoBadge, GenreChip, TypeBadge } from './Badges'
+import { EstadoBadge, GenreChip, MultiBadge, TypeBadge } from './Badges'
 import { Gallery } from './Gallery'
 import { PriceSection } from './PriceSection'
 import { RevealTitle } from './RevealTitle'
@@ -162,6 +162,7 @@ export function GameDetail({ juego, lista }: Props) {
             <div className="space-y-6">
               <div className="flex flex-wrap items-center gap-2">
                 <TypeBadge tipo={juego.tipo} className="!text-xs" />
+                <MultiBadge juego={juego} className="!text-xs" />
                 <EstadoBadge estado={juego.estado} className="!text-xs" />
               </div>
               <p className="text-pretty text-lg leading-relaxed text-zinc-700 dark:text-zinc-300">{juego.descripcion}</p>
@@ -202,6 +203,7 @@ export function GameDetail({ juego, lista }: Props) {
                 ['Editor', juego.editor],
                 ['Lanzamiento', textoFecha(juego)],
                 ['Tipo', juego.tipo],
+                ['Multiplataforma', juego.multiplataforma === undefined ? '' : juego.multiplataforma ? 'Sí' : 'No'],
                 ['Estado', juego.estado],
               ].filter(([, v]) => v).map(([k, v]) => (
                 <div key={k} className="flex justify-between gap-4 py-3.5 text-sm">

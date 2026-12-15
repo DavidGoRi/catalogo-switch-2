@@ -2,7 +2,7 @@ import { useCallback, useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import type { FiltroEstado, FiltroFormato, FiltroTipo, Filtros, Orden } from '../lib/games'
 
-const TIPOS: FiltroTipo[] = ['todos', 'exclusivos', 'ediciones', 'multiplataforma']
+const TIPOS: FiltroTipo[] = ['todos', 'exclusivos', 'ediciones']
 const ESTADOS: FiltroEstado[] = ['todos', 'disponible', 'proximamente']
 const FORMATOS: FiltroFormato[] = ['todos', 'fisico', 'digital']
 const ORDENES: Orden[] = ['fecha', 'alfabetico', 'genero', 'precio-nuevo', 'precio-usado', 'bajada']

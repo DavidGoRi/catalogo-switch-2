@@ -165,7 +165,7 @@ async function sitemap(url) {
 
 // ---------------------------------------------------------------------------------------------
 // Coincidencia de títulos
-const norm = s => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`´]/g, '')
+const norm = s => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`´™®©]/g, '')
   .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim()
 const VACIAS = new Set('the of and a an de la el los las y en to for del le les di da du with con para por'.split(' '))
 // Palabras que pueden acompañar al título en una tienda sin que sea otro producto
@@ -272,13 +272,14 @@ FUENTES.eshop = async juegos => {
     const p = await pedir(`https://api.ec.nintendo.com/v1/price?country=ES&lang=es&ids=${ids.slice(i, i + 50).join(',')}`, { json: true })
     for (const x of p?.prices ?? []) {
       const v = Number(x.discount_price?.raw_value ?? x.regular_price?.raw_value)
-      if (v) precios[x.title_id] = { actual: v, normal: Number(x.regular_price?.raw_value) }
+      if (Number.isFinite(v)) precios[x.title_id] = { actual: v, normal: Number(x.regular_price?.raw_value) }
     }
   }
   for (const [id, doc] of Object.entries(elegidos)) {
     const j = juegos.find(x => x.id === id)
     // Prefijos de nsuid: 7001… juego base, 7007… packs (juego + expansión), 7005… paquete de mejora o DLC
-    const de = prefijo => doc.nsuid_txt.filter(n => n.startsWith(prefijo)).map(n => precios[n]?.actual).filter(v => v > 0)
+    // Precio 0: solo cuenta en los juegos gratuitos (gratuito: true); en el resto es una mejora gratis, no el juego
+    const de = prefijo => doc.nsuid_txt.filter(n => n.startsWith(prefijo)).map(n => precios[n]?.actual).filter(v => v > 0 || (v === 0 && j.gratuito))
     const base = de('7001').length ? de('7001') : de('7007')
     if (!base.length) continue
     const completo = Math.min(...base)
@@ -313,14 +314,14 @@ function fuenteSitemap({ tienda, sitemaps, filtroUrl, usadoSi }) {
         // Oferta propia y, si la tienda tiene marketplace, la más barata de cada vendedor externo
         const porVendedor = new Map()
         for (const o of ofertasDeFicha(html, tienda)) {
-          if (!o.disponible || !esElJuego(j, o.nombre + ' ' + slug(u))) continue
+          if ((!o.disponible && o.vendedor) || !esElJuego(j, o.nombre + ' ' + slug(u))) continue
           const clave = (o.vendedor ?? '') + (o.usado ? '#u' : '')
           if (!porVendedor.has(clave) || porVendedor.get(clave).precio > o.precio) porVendedor.set(clave, o)
         }
         for (const o of porVendedor.values()) {
           const usado = usadoSi?.(u) || o.usado
           const nombreTienda = o.vendedor ? `${tienda} · vendido por ${o.vendedor}` : usadoSi?.(u) ? `${tienda} (seminuevo)` : tienda
-          ;(res[j.id] ??= []).push({ tienda: nombreTienda, tipo: usado ? 'usado' : 'nuevo', precio: o.precio, url: u, nombre: o.nombre, ...(o.vendedor ? { nota: 'vendedor externo del marketplace' } : {}) })
+          ;(res[j.id] ??= []).push({ tienda: nombreTienda, tipo: usado ? 'usado' : 'nuevo', precio: o.precio, url: u, nombre: o.nombre, ...(o.vendedor ? { nota: 'vendedor externo del marketplace' } : {}), ...(o.disponible ? {} : { agotado: true }) })
         }
       }
     }
@@ -507,7 +508,7 @@ async function nuevosJuegosFisicos(catalogo) {
     for (let i = 2; ids.has(id); i++) id = `${juego.id}-${i}`
     ids.add(id); conocidos.add(clave); nsuids.add(nsuid)
     const nuevo = {
-      id, titulo, tipo: 'Multiplataforma',
+      id, titulo, tipo: 'Juego de Switch 2', multiplataforma: true,
       generos: generos.length ? generos : ['Acción'],
       descripcion: `Versión para Nintendo Switch 2${d.publisher ? ` publicada por ${d.publisher.trim()}` : ''}${generos.length ? `. Género: ${generos.join(', ').toLowerCase()}` : ''}${d.pretty_agerating_s ? `. Clasificación ${d.pretty_agerating_s}` : ''}. Tiene edición física en tiendas españolas.`,
       desarrollador: '',
@@ -608,9 +609,9 @@ for (const j of juegos) {
   // Deduplica por URL
   const vistas = new Set()
   // Una fila por ficha y vendedor; y si la misma tienda repite precio en otra ficha, solo una
-  const unicas = ofertas.filter(razonable).filter(o => { const k1 = o.url + o.tienda + o.tipo, k2 = o.tienda + o.tipo + o.precio; if (vistas.has(k1) || vistas.has(k2)) return false; vistas.add(k1); vistas.add(k2); return true })
+  const unicas = ofertas.filter(razonable).filter(o => { const k1 = o.url + o.tienda + o.tipo, k2 = o.tienda + o.tipo + o.precio + (o.agotado ? 'a' : ''); if (vistas.has(k1) || vistas.has(k2)) return false; vistas.add(k1); vistas.add(k2); return true })
   const mejor = (tipo, campo = 'precio') => {
-    const l = unicas.filter(o => o.tipo === tipo).sort((a, b) => a[campo] - b[campo] || (a.desactualizado ? 1 : -1))
+    const l = unicas.filter(o => o.tipo === tipo && !o.agotado).sort((a, b) => a[campo] - b[campo] || (a.desactualizado ? 1 : -1))
     return l[0] ?? null
   }
   const n = mejor('nuevo'), u = mejor('usado'), d = mejor('digital')
@@ -622,7 +623,7 @@ for (const j of juegos) {
     ...(d ? { digitalOferta: d } : {}),
     actualizado: unicas.length ? unicas.reduce((a, o) => (o.consultado > a ? o.consultado : a), '') || HOY : HOY,
   }
-  if (n) j.fisico = true
+  if (n || unicas.some(o => o.tipo === 'nuevo')) j.fisico = true
 }
 
 // --- Historial de precios (src/data/historial.json): un punto cada vez que cambia el mejor precio ---

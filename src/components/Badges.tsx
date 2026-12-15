@@ -1,19 +1,30 @@
 import type { EstadoJuego, TipoJuego } from '../lib/games'
 
 export function TypeBadge({ tipo, className = '' }: { tipo: TipoJuego; className?: string }) {
+  if (tipo === 'Juego de Switch 2') return null // su etiqueta es la de multiplataforma
   const exclusivo = tipo === 'Exclusivo'
-  const multi = tipo === 'Multiplataforma'
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide shadow-sm ${
         exclusivo
           ? 'bg-rojo text-white'
-          : multi
-            ? 'bg-sky-600 text-white'
-            : 'bg-white/90 text-zinc-900 ring-1 ring-zinc-900/10 dark:bg-zinc-900/90 dark:text-zinc-100 dark:ring-white/15'
+          : 'bg-white/90 text-zinc-900 ring-1 ring-zinc-900/10 dark:bg-zinc-900/90 dark:text-zinc-100 dark:ring-white/15'
       } ${className}`}
     >
       {tipo}
+    </span>
+  )
+}
+
+/** Atributo: el juego también sale en otras plataformas. */
+export function MultiBadge({ juego, className = '' }: { juego: { multiplataforma?: boolean }; className?: string }) {
+  if (!juego.multiplataforma) return null
+  return (
+    <span
+      title="También sale en otras consolas o en PC"
+      className={`inline-flex items-center gap-1 rounded-full bg-sky-600 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-white shadow-sm ${className}`}
+    >
+      Multiplataforma
     </span>
   )
 }
