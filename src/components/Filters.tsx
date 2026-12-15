@@ -1,6 +1,6 @@
 import { useId } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { limitesPrecio, type FiltroEstado, type FiltroTipo, type Filtros as TFiltros, type Orden } from '../lib/games'
+import { limitesPrecio, type FiltroEstado, type FiltroFormato, type FiltroTipo, type Filtros as TFiltros, type Orden } from '../lib/games'
 import { RangeSlider } from './RangeSlider'
 
 interface Opcion<T extends string> {
@@ -95,6 +95,16 @@ export function Filters({ filtros, generos, conteoGeneros, onCambio, onLimpiar, 
             { valor: 'todos', texto: 'Todos' },
             { valor: 'disponible', texto: 'Disponible' },
             { valor: 'proximamente', texto: 'Próximamente' },
+          ]}
+        />
+        <Segmentado<FiltroFormato>
+          etiqueta="Formato"
+          valor={filtros.formato}
+          onCambio={formato => onCambio({ formato })}
+          opciones={[
+            { valor: 'todos', texto: 'Todos' },
+            { valor: 'fisico', texto: 'Físico' },
+            { valor: 'digital', texto: 'Sin edición física' },
           ]}
         />
         <RangeSlider

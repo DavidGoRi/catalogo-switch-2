@@ -479,6 +479,9 @@ async function nuevosJuegosFisicos(catalogo) {
   }
   const slugs = [...new Set(fichasTienda)].map(u => decodeURIComponent(new URL(u).pathname).replace(/[-_/]/g, ' '))
 
+  // Edición física: el juego tiene ficha de Switch 2 en alguna tienda (se mantiene si ya lo estaba)
+  if (slugs.length) for (const j of catalogo) if (j.fisico !== true) j.fisico = slugs.some(s => esElJuego(j, s))
+
   const conocidos = new Set(catalogo.flatMap(j => [j.titulo, ...(j.alias ?? [])].map(partes)))
   const nsuids = new Set(catalogo.map(j => j.nsuid).filter(Boolean))
   const ids = new Set(catalogo.map(j => j.id))
@@ -515,6 +518,7 @@ async function nuevosJuegosFisicos(catalogo) {
       portada: d.image_url_sq_s ?? null,
       capturas: d.image_url_h16x9_s ? [d.image_url_h16x9_s] : [],
       nsuid,
+      fisico: true,
     }
     catalogo.push(nuevo); añadidos.push(titulo)
   }
@@ -526,6 +530,11 @@ async function nuevosJuegosFisicos(catalogo) {
 // ---------------------------------------------------------------------------------------------
 const juegosTodos = JSON.parse(readFileSync(RUTA_JSON, 'utf8'))
 if (!SOLO_ID && !SOLO_FUENTES && !args.includes('--sin-catalogo')) await nuevosJuegosFisicos(juegosTodos)
+if (args.includes('--solo-catalogo')) {
+  writeFileSync(RUTA_JSON, JSON.stringify(juegosTodos, null, 2) + '\n')
+  console.log('Solo catálogo: games.json actualizado sin consultar precios.')
+  process.exit(0)
+}
 const juegos = SOLO_ID ? juegosTodos.filter(j => j.id === SOLO_ID) : juegosTodos
 const fuentesActivas = Object.keys(FUENTES).filter(f => !SOLO_FUENTES || SOLO_FUENTES.includes(f))
 const NOMBRE_TIENDA = { eshop: ['eShop Nintendo'], game: ['GAME', 'GAME (seminuevo)'], xtralife: ['Xtralife'], mediamarkt: ['MediaMarkt'], elcorteingles: ['El Corte Inglés'], wallapop: ['Wallapop'], ebay: ['eBay.es'] }
@@ -613,6 +622,7 @@ for (const j of juegos) {
     ...(d ? { digitalOferta: d } : {}),
     actualizado: unicas.length ? unicas.reduce((a, o) => (o.consultado > a ? o.consultado : a), '') || HOY : HOY,
   }
+  if (n) j.fisico = true
 }
 
 writeFileSync(RUTA_JSON, JSON.stringify(juegosTodos, null, 2) + '\n')

@@ -2,7 +2,7 @@
 
 **Web publicada:** https://davidgori.github.io/catalogo-switch-2/
 
-Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y los **multiplataforma** con edición física para Switch 2. Tiene búsqueda en tiempo real, filtros por tipo, género y estado, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
+Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y los **multiplataforma** con edición física para Switch 2. Tiene búsqueda en tiempo real, filtros por tipo, formato (físico o sin edición física), género, estado y precio, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
 
 Hecha con Vite, React, TypeScript, Tailwind CSS 4 y Motion. No tiene backend: `npm run build` genera una carpeta `dist/` lista para Netlify, Vercel o GitHub Pages.
 
@@ -76,6 +76,7 @@ Todo está en `src/data/games.json`, un array con un objeto por juego:
 |---|---|
 | `id` | Slug único en minúsculas y con guiones. Es la URL de la ficha: `/juego/<id>`. |
 | `tipo` | `"Exclusivo"`, `"Switch 2 Edition"` o `"Multiplataforma"`. |
+| `fisico` | `true` si tiene edición física (cartucho o Game Key Card) en tiendas españolas. Lo pone `npm run prices` cuando el juego tiene ficha de Switch 2 en GAME, Xtralife, MediaMarkt o El Corte Inglés, o un precio nuevo; una vez marcado no se quita. Con `npm run prices -- --solo-catalogo` se recalcula sin consultar precios. |
 | `nsuid` | Solo en los añadidos automáticamente: identificador del juego en la eShop. |
 | `generos` | Array en español. Usa los géneros que ya existen para que los filtros no se dispersen. Los chips se generan solos a partir del JSON. |
 | `fechaLanzamiento` | `AAAA-MM-DD`, o `null` si aún no hay día. |

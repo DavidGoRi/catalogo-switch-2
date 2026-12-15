@@ -46,7 +46,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "mario-kart-world",
@@ -130,7 +131,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "donkey-kong-bananza",
@@ -225,7 +227,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "drag-x-drive",
@@ -273,7 +276,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "fast-fusion",
@@ -306,7 +310,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "shine-post-be-your-idol",
@@ -329,7 +334,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "survival-kids",
@@ -385,7 +391,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hyrule-warriors-age-of-imprisonment",
@@ -457,7 +464,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "kirby-air-riders",
@@ -535,7 +543,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pool-room-billiard",
@@ -568,7 +577,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "tokyo-scramble",
@@ -602,7 +612,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "mario-tennis-fever",
@@ -689,7 +700,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pokemon-pokopia",
@@ -783,7 +795,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "card-y-casino",
@@ -817,7 +830,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "yoshi-and-the-mysterious-book",
@@ -887,7 +901,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "efootball-kick-off",
@@ -920,7 +935,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "star-fox",
@@ -1012,7 +1028,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "splatoon-raiders",
@@ -1098,7 +1115,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "orbitals",
@@ -1185,7 +1203,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "fire-emblem-fortune-s-weave",
@@ -1272,7 +1291,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "beyond-the-dark-nightwatch",
@@ -1306,7 +1326,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "nintendo-switch-sports-resort",
@@ -1374,7 +1395,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-legend-of-zelda-ocarina-of-time",
@@ -1450,7 +1472,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "mouse-work",
@@ -1484,7 +1507,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "metroid-ravenous",
@@ -1539,7 +1563,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "kirby-and-the-world-beyond",
@@ -1603,7 +1628,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-duskbloods",
@@ -1650,7 +1676,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pokemon-winds-y-pokemon-waves",
@@ -1678,7 +1705,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "xenoblade-genesis",
@@ -1701,7 +1729,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "ninjala-2-the-uncharted-planet",
@@ -1724,7 +1753,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "onyx-the-dark-grip",
@@ -1747,7 +1777,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hyrule-warriors-age-of-calamity-definitive-edition",
@@ -1800,7 +1831,8 @@
         }
       ],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-legend-of-zelda-breath-of-the-wild",
@@ -1868,7 +1900,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-legend-of-zelda-tears-of-the-kingdom",
@@ -1931,7 +1964,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "kirby-and-the-forgotten-land-star-crossed-world",
@@ -2024,7 +2058,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "super-mario-party-jamboree-jamboree-tv",
@@ -2114,7 +2149,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pokemon-legends-z-a",
@@ -2200,7 +2236,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "metroid-prime-4-beyond",
@@ -2312,7 +2349,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "animal-crossing-new-horizons",
@@ -2396,7 +2434,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "super-mario-bros-wonder-meetup-in-bellabel-park",
@@ -2488,7 +2527,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pikmin-4-dandori-academy",
@@ -2573,7 +2613,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "xenoblade-chronicles-definitive-edition",
@@ -2640,7 +2681,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "xenoblade-chronicles-2",
@@ -2710,7 +2752,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "xenoblade-chronicles-x-definitive-edition",
@@ -2795,7 +2838,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "xenoblade-chronicles-3",
@@ -2857,7 +2901,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "fitness-boxing-3-your-personal-trainer",
@@ -2897,7 +2942,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "fantasy-life-i-the-girl-who-steals-time",
@@ -2927,7 +2973,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "rune-factory-guardians-of-azuma",
@@ -3010,7 +3057,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "no-man-s-sky",
@@ -3055,7 +3103,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sid-meier-s-civilization-vii",
@@ -3102,7 +3151,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "tamagotchi-plaza",
@@ -3143,7 +3193,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "romancing-saga-2-revenge-of-the-seven",
@@ -3189,7 +3240,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "shadow-labyrinth",
@@ -3234,7 +3286,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "story-of-seasons-grand-bazaar",
@@ -3323,7 +3376,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "high-on-life",
@@ -3402,7 +3456,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hollow-knight-silksong",
@@ -3481,7 +3536,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "lynked-banner-of-the-spark",
@@ -3526,7 +3582,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "kuukiyomi-4-consider-it",
@@ -3566,7 +3623,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "trails-in-the-sky-1st-chapter",
@@ -3612,7 +3670,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hades-ii",
@@ -3707,7 +3766,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "final-fantasy-tactics-the-ivalice-chronicles",
@@ -3752,7 +3812,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "ball-x-pit",
@@ -3798,7 +3859,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "yobarai-detective-miasma-breaker",
@@ -3825,7 +3887,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dave-the-diver",
@@ -3905,7 +3968,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "overcooked-2",
@@ -3952,7 +4016,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "broken-sword",
@@ -3979,7 +4044,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "inazuma-eleven-victory-road",
@@ -4022,7 +4088,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hello-kitty-island-adventure",
@@ -4069,7 +4136,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "momotaro-dentetsu-2",
@@ -4096,7 +4164,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "brotato",
@@ -4141,7 +4210,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "one-piece-pirate-warriors-4",
@@ -4185,7 +4255,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "shuten-order",
@@ -4246,7 +4317,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "red-dead-redemption",
@@ -4293,7 +4365,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "simogo-legacy-collection",
@@ -4338,7 +4411,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sonic-racing-crossworlds",
@@ -4384,7 +4458,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "storm-lancers",
@@ -4429,7 +4504,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "little-rocket-lab",
@@ -4474,7 +4550,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "divinity-original-sin-ii",
@@ -4517,7 +4594,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "teenage-mutant-ninja-turtles-splintered-fate",
@@ -4561,7 +4639,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "a-train-all-aboard-tourism",
@@ -4607,7 +4686,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "beyblade-x-evobattle",
@@ -4654,7 +4734,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "cast-n-chill",
@@ -4698,7 +4779,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "factorio",
@@ -4743,7 +4825,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "stardew-valley",
@@ -4808,7 +4891,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pritto-prisoner",
@@ -4855,7 +4939,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "overrogue",
@@ -4902,7 +4987,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sail-forth",
@@ -4946,7 +5032,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "isekai-rondo",
@@ -4992,7 +5079,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-rumble-fish-2",
@@ -5038,7 +5126,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "core-keeper",
@@ -5083,7 +5172,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dispatch",
@@ -5149,7 +5239,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "card-en-ciel",
@@ -5196,7 +5287,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "novel-rogue",
@@ -5243,7 +5335,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "4pgp",
@@ -5289,7 +5382,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hollow-knight",
@@ -5369,7 +5463,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "super-bomberman-collection",
@@ -5416,7 +5511,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "braid-anniversary-edition",
@@ -5463,7 +5559,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "asphalt-legends",
@@ -5496,7 +5593,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "subnautica",
@@ -5541,7 +5639,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "subnautica-below-zero",
@@ -5586,7 +5685,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-fox-s-way-home",
@@ -5633,7 +5733,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "minishoot-adventures",
@@ -5692,7 +5793,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "planet-of-lana-ii",
@@ -5737,7 +5839,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "cozy-grove",
@@ -5781,7 +5884,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "r-type-tactics-i-ii-cosmos",
@@ -5820,7 +5924,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "bang-bang-bandits",
@@ -5860,7 +5965,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "human-fall-flat",
@@ -5920,7 +6026,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "psyvariar-3",
@@ -5964,7 +6071,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "disney-dreamlight-valley",
@@ -6009,7 +6117,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "tales-of-the-shire-a-the-lord-of-the-rings-game",
@@ -6046,7 +6155,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "demon-castle-story",
@@ -6093,7 +6203,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dinkum",
@@ -6137,7 +6248,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "fruit-mountain-party",
@@ -6181,7 +6293,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "kingdom-s-return-time-eating-fruit-and-the-ancient-monster",
@@ -6226,7 +6339,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lorelei-and-the-laser-eyes",
@@ -6271,7 +6385,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sayonara-wild-hearts",
@@ -6315,7 +6430,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "chippy-y-noppo",
@@ -6362,7 +6478,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "our-flick-erasers-4",
@@ -6395,7 +6512,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "skyship-quest-story",
@@ -6440,7 +6558,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "blood-refreshed-supply",
@@ -6485,7 +6604,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dream-town-island",
@@ -6531,7 +6651,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lollipop-chainsaw-repop",
@@ -6577,7 +6698,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "mina-the-hollower",
@@ -6622,7 +6744,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "rollercoaster-tycoon-classic",
@@ -6669,7 +6792,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "touhou-yukkuri-mountain",
@@ -6715,7 +6839,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "isekai-villain",
@@ -6761,7 +6886,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "atelier-yumia-the-alchemist-of-memories-y-the-envisioned-land",
@@ -6787,7 +6913,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dark-auction",
@@ -6834,7 +6961,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "unrailed-2-back-on-track",
@@ -6879,7 +7007,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-drifter",
@@ -6924,7 +7053,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "citizen-sleeper",
@@ -6969,7 +7099,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "citizen-sleeper-2-starward-vector",
@@ -7027,7 +7158,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "game-dev-story",
@@ -7073,7 +7205,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "botany-manor",
@@ -7119,7 +7252,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "moonlight-peaks",
@@ -7187,7 +7321,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "gunvolt-chronicles-luminous-avenger-ix-1-2-dual-collection",
@@ -7234,7 +7369,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "starbites",
@@ -7280,7 +7416,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "cozy-grove-camp-spirit",
@@ -7324,7 +7461,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "disney-speedstorm",
@@ -7357,7 +7495,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "go-go-town",
@@ -7433,7 +7572,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "outlaws-handful-of-missions-remaster",
@@ -7470,7 +7610,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "dungeon-village-2",
@@ -7517,7 +7658,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "memory-of-memorie-a-chill-story",
@@ -7564,7 +7706,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "soma",
@@ -7609,7 +7752,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lego-party",
@@ -7653,7 +7797,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-prince-of-tennis-doki-doki-survival",
@@ -7685,7 +7830,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-prince-of-tennis-sweet-school-festival",
@@ -7717,7 +7863,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "jumbo-airport-story",
@@ -7763,7 +7910,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "blazblue-entropy-effect-x",
@@ -7803,7 +7951,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "1000xresist",
@@ -7861,7 +8010,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "another-crab-s-treasure",
@@ -7906,7 +8056,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "pipistrello-and-the-cursed-yoyo",
@@ -7951,7 +8102,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "wobbly-life",
@@ -7998,7 +8150,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "blood-dungeon",
@@ -8042,7 +8195,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lou-s-lagoon",
@@ -8087,7 +8241,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-ramen-sensei",
@@ -8133,7 +8288,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "asdivine-knot",
@@ -8179,7 +8335,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "deep-rock-galactic-survivor",
@@ -8224,7 +8381,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "woodo",
@@ -8268,7 +8426,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "absolum",
@@ -8341,7 +8500,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "another-eden-begins",
@@ -8387,7 +8547,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hololive-treasure-mountain-megapack",
@@ -8427,7 +8588,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "spirit-valor",
@@ -8473,7 +8635,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "trails-in-the-sky-2nd-chapter",
@@ -8561,7 +8724,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "twofold",
@@ -8605,7 +8769,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "moomintroll-winter-s-warmth",
@@ -8638,7 +8803,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "party-party-time-3",
@@ -8684,7 +8850,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "fountains",
@@ -8729,7 +8896,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sin-reloaded",
@@ -8773,7 +8941,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "alphadia-i-y-ii",
@@ -8819,7 +8988,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "viractal-will-you-trust-your-party",
@@ -8865,7 +9035,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "burger-bistro-story",
@@ -8911,7 +9082,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "astral-ascent",
@@ -8956,7 +9128,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "colorbound",
@@ -9003,7 +9176,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "harvest-moon-echoes-of-teradea",
@@ -9062,7 +9236,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "azure-striker-gunvolt-trilogy-enhanced",
@@ -9109,7 +9284,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "cult-of-the-lamb",
@@ -9155,7 +9331,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "darkest-dungeon-ii",
@@ -9203,7 +9380,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "hitman-absolution",
@@ -9250,7 +9428,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "reel-fishing-days-of-summer",
@@ -9295,7 +9474,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "urban-myth-dissolution-center",
@@ -9342,7 +9522,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "demon-slayer-kimetsu-no-yaiba",
@@ -9369,7 +9550,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "manairons",
@@ -9414,7 +9596,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "shelterra-the-skyworld",
@@ -9460,7 +9643,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "a-little-to-the-left",
@@ -9504,7 +9688,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-slormancer",
@@ -9562,7 +9747,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "just-dance-decades-of-hits",
@@ -9614,7 +9800,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "rooftops-y-alleys-the-parkour-game",
@@ -9659,7 +9846,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "prinny-party-going-overboard",
@@ -9703,7 +9891,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "herdling",
@@ -9747,7 +9936,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "station-manager",
@@ -9793,7 +9983,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "alphadia-iii",
@@ -9837,7 +10028,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "reverie-in-the-moonlight",
@@ -9877,7 +10069,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "ravenswatch",
@@ -9924,7 +10117,8 @@
         }
       ],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "alphadia-f",
@@ -9957,7 +10151,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "sugardew-island",
@@ -10001,7 +10196,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "thief-the-dark-project-remastered",
@@ -10075,7 +10271,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "minami-lane",
@@ -10108,7 +10305,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lake",
@@ -10142,7 +10340,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "rhythm-doctor",
@@ -10174,7 +10373,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "terranigma",
@@ -10240,7 +10440,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "broken-sword-ii-the-smoking-mirror",
@@ -10267,7 +10468,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "everything-is-crab",
@@ -10301,7 +10503,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "rain-world",
@@ -10335,7 +10538,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "bubble-bobble-4-friends-the-baron-is-back-stardrop-mountain",
@@ -10376,7 +10580,8 @@
         }
       ],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wandering-sword",
@@ -10409,7 +10614,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "croc-legend-of-the-gobbos",
@@ -10441,7 +10647,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "croc-2-kingdom-of-the-gobbos",
@@ -10473,7 +10680,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "wild-n-chill",
@@ -10505,7 +10713,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "floor-plan-slap-out-of-it",
@@ -10537,7 +10746,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "lost-and-found-co",
@@ -10569,7 +10779,8 @@
       "digital": null,
       "ofertas": [],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "culdcept-begins",
@@ -10645,7 +10856,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "system-shock-2-25th-anniversary-remaster",
@@ -10691,7 +10903,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "the-exit-8",
@@ -10737,7 +10950,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": false
   },
   {
     "id": "ea-sports-madden-nfl-26",
@@ -10771,7 +10985,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "raidou-remastered-the-mystery-of-the-soulless-army",
@@ -10827,7 +11042,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "bravely-default-flying-fairy-hd-remaster",
@@ -10876,7 +11092,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "final-fantasy-vii-remake-intergrade",
@@ -10938,7 +11155,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "cyberpunk-2077-ultimate-edition",
@@ -11015,7 +11233,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "elden-ring-tarnished-edition",
@@ -11094,7 +11313,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "split-fiction",
@@ -11163,7 +11383,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "yakuza-0-directors-cut",
@@ -11225,7 +11446,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "street-fighter-6",
@@ -11273,7 +11495,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hitman-world-of-assassination-signature-edition",
@@ -11321,7 +11544,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hogwarts-legacy",
@@ -11398,7 +11622,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wild-hearts-s",
@@ -11486,7 +11711,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "daemon-x-machina-titanic-scion",
@@ -11555,7 +11781,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wwe-2k25",
@@ -11590,7 +11817,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragon-quest-i-and-ii-hd-2d-remake",
@@ -11685,7 +11913,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "octopath-traveler-0",
@@ -11763,7 +11992,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragon-quest-vii-reimagined",
@@ -11841,7 +12071,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "resident-evil-requiem",
@@ -11912,7 +12143,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-adventures-of-elliot-the-millennium-tales",
@@ -11971,7 +12203,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "persona-3-reload",
@@ -12034,7 +12267,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragon-ball-sparking-zero",
@@ -12113,7 +12347,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "star-wars-outlaws-gold-edition",
@@ -12184,7 +12419,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "cronos-the-new-dawn",
@@ -12257,7 +12493,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "little-nightmares-iii",
@@ -12344,7 +12581,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "disgaea-7-complete",
@@ -12408,7 +12646,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "ea-sports-fc-26",
@@ -12459,7 +12698,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "farming-simulator-signature-edition",
@@ -12495,7 +12735,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "little-nightmares-enhanced-edition-complete-edition",
@@ -12545,7 +12786,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "bob-esponja-titanes-de-las-mareas",
@@ -12583,7 +12825,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "monster-hunter-stories-3-twisted-reflection",
@@ -12641,7 +12884,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "yakuza-kiwami-2",
@@ -12713,7 +12957,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "yakuza-kiwami-3-and-dark-ties",
@@ -12793,7 +13038,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "mortal-kombat-legacy-kollection",
@@ -12864,7 +13110,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "goodnight-universe",
@@ -12913,7 +13160,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "marvel-cosmic-invasion",
@@ -12993,7 +13241,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "ys-x-proud-nordics",
@@ -13058,7 +13307,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "assassins-creed-shadows",
@@ -13130,7 +13380,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "squirrel-with-a-gun",
@@ -13181,7 +13432,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "chromagun-2-dye-hard",
@@ -13246,7 +13498,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-rogue-prince-of-persia",
@@ -13326,7 +13579,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-elder-scrolls-v-skyrim-anniversary-edition",
@@ -13377,7 +13631,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "lego-batman-el-legado-del-caballero-oscuro",
@@ -13458,7 +13713,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "gear-club-unlimited-3",
@@ -13509,7 +13765,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "pragmata",
@@ -13580,7 +13837,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dynasty-warriors-origins",
@@ -13660,7 +13918,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-legend-of-heroes-trails-beyond-the-horizon",
@@ -13731,7 +13990,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "layers-of-fear-the-final-masterpiece-edition",
@@ -13788,7 +14048,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "mio-memories-in-orbit",
@@ -13860,7 +14121,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "reanimal",
@@ -13941,7 +14203,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "fallout-4-anniversary-edition",
@@ -13992,7 +14255,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "indiana-jones-y-el-gran-circulo",
@@ -14056,7 +14320,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "final-fantasy-vii-rebirth",
@@ -14126,7 +14391,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "digimon-story-time-stranger",
@@ -14205,7 +14471,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-disney-afternoon-collection",
@@ -14281,7 +14548,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "granblue-fantasy-relink-endless-ragnarok",
@@ -14318,7 +14586,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wwe-2k26",
@@ -14391,7 +14660,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "high-on-life-2",
@@ -14448,7 +14718,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "fatal-frame-ii-crimson-butterfly-remake",
@@ -14507,7 +14778,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "blue-prince",
@@ -14587,7 +14859,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "starship-troopers-ultimate-bug-war",
@@ -14645,7 +14918,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "super-meat-boy-3d",
@@ -14724,7 +14998,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "rushing-beat-x-return-of-brawl-brothers",
@@ -14760,7 +15035,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "truxton-extreme",
@@ -14810,7 +15086,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "smalland-survive-the-wilds",
@@ -14861,7 +15138,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "r-type-dimensions-iii",
@@ -14920,7 +15198,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "tales-of-arise-beyond-the-dawn-edition",
@@ -14983,7 +15262,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "monopoly-star-wars-heroes-vs-villains",
@@ -15055,7 +15335,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "inkonbini-one-store-many-stories",
@@ -15106,7 +15387,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "bandit-trap",
@@ -15164,7 +15446,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "minecraft-dungeons-ii",
@@ -15244,7 +15527,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "blueys-quest-for-the-gold-pen",
@@ -15314,7 +15598,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "mouse-p-i-for-hire",
@@ -15378,7 +15663,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "coffee-talk-tokyo",
@@ -15435,7 +15721,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva",
@@ -15484,7 +15771,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "snowrunner",
@@ -15544,7 +15832,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "onimusha-way-of-the-sword",
@@ -15624,7 +15913,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "lies-of-p-complete-edition",
@@ -15713,7 +16003,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "devil-may-cry-5-devil-hunter-edition",
@@ -15763,7 +16054,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "little-nightmares-ii-enhanced-edition",
@@ -15822,7 +16114,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "rayman-legends-retold",
@@ -15894,7 +16187,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "solarpunk",
@@ -15960,7 +16254,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragons-dogma-2-dark-arisen",
@@ -16025,7 +16320,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "lords-of-the-fallen-ii",
@@ -16066,7 +16362,8 @@
         }
       ],
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "final-fantasy-resonance",
@@ -16137,7 +16434,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "paw-patrol-mundo-dino",
@@ -16187,7 +16485,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "shinobi-art-of-vengeance",
@@ -16251,7 +16550,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "destroy-all-humans",
@@ -16301,7 +16601,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "sonic-frontiers-definitive-edition",
@@ -16372,7 +16673,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hell-is-us",
@@ -16443,7 +16745,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "stellar-blade-complete-edition",
@@ -16507,7 +16810,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "resident-evil-2-deluxe-edition",
@@ -16565,7 +16869,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "resident-evil-3",
@@ -16623,7 +16928,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "resident-evil-4-gold-edition",
@@ -16681,7 +16987,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "godzilla-destroy-all-monsters-melee-remastered",
@@ -16730,7 +17037,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "order-of-the-sinking-star",
@@ -16795,7 +17103,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "tomb-raider-legacy-of-atlantis",
@@ -16853,7 +17162,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "romancing-saga-3-destinies-united",
@@ -16910,7 +17220,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "yu-gi-oh-tag-force-gx",
@@ -16961,7 +17272,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "ea-sports-fc-27",
@@ -17023,7 +17335,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hello-kitty-party-land",
@@ -17060,7 +17373,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "blueys-happy-snaps",
@@ -17110,7 +17424,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "tormented-souls-2",
@@ -17173,7 +17488,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hasbro-games-junior-collection",
@@ -17243,7 +17559,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "disney-epic-mickey-rebrushed",
@@ -17294,7 +17611,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "destroy-all-humans-2-reprobed",
@@ -17352,7 +17670,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "village-in-the-shade",
@@ -17430,7 +17749,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "starsand-island",
@@ -17468,7 +17788,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "momento",
@@ -17505,7 +17826,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "spyro-a-realm-beyond",
@@ -17563,7 +17885,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wanderstop",
@@ -17614,7 +17937,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-walking-dead-streets-of-survival",
@@ -17677,7 +18001,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "tales-of-eternia-remastered",
@@ -17748,7 +18073,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "moonlighter-2-the-endless-vault",
@@ -17786,7 +18112,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "hot-wheels-infinite-rush",
@@ -17851,7 +18178,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "disgaea-mayhem",
@@ -17917,7 +18245,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "brigandine-abyss",
@@ -17987,7 +18316,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "octopath-traveler-ii",
@@ -18052,7 +18382,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "octopath-traveler",
@@ -18117,7 +18448,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-eminence-in-shadow-phantom-echoes",
@@ -18166,7 +18498,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "supermarket-simulator",
@@ -18215,7 +18548,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "adorable-adventures",
@@ -18272,7 +18606,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "armatus",
@@ -18331,7 +18666,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "ys-viii-lacrimosa-of-dana",
@@ -18389,7 +18725,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "shrek-2-remastered",
@@ -18454,7 +18791,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "it-takes-two",
@@ -18534,7 +18872,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "nicktoons-and-the-dice-of-destiny",
@@ -18585,7 +18924,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "marvels-guardians-of-the-galaxy-encore-edition",
@@ -18643,7 +18983,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "outbound",
@@ -18679,7 +19020,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "nba-2k27",
@@ -18729,7 +19071,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "wo-long-fallen-dynasty-complete-edition",
@@ -18793,7 +19136,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "remothered-red-nuns-legacy",
@@ -18843,7 +19187,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "the-crew-motorfest",
@@ -18929,7 +19274,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "minecraft",
@@ -19000,7 +19346,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "cotton-reboot",
@@ -19050,7 +19397,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "metaphor-refantazio",
@@ -19120,7 +19468,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "lego-harry-potter-collection",
@@ -19179,7 +19528,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "dragon-quest-monsters-el-reino-marchito",
@@ -19228,7 +19578,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "two-point-hospital-full-health-collection",
@@ -19278,7 +19629,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "ratatan",
@@ -19337,7 +19689,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "diablo-iv-age-of-hatred-collection",
@@ -19375,7 +19728,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "danganronpa-2x2",
@@ -19432,7 +19786,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "monster-hunter-wilds",
@@ -19469,7 +19824,8 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   },
   {
     "id": "my-hero-academia-alls-justice",
@@ -19519,6 +19875,7 @@
         "consultado": "2026-12-15"
       },
       "actualizado": "2026-12-15"
-    }
+    },
+    "fisico": true
   }
 ]

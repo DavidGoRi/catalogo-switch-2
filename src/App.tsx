@@ -34,7 +34,7 @@ export default function App() {
 
   const seleccionado = id ? juegos.find(j => j.id === id) : undefined
   // En un enlace directo a un juego que no pasa los filtros, se navega por el catálogo completo
-  const listaNav = seleccionado && !visibles.some(j => j.id === seleccionado.id) ? filtrarJuegos(juegos, { ...filtros, q: '', tipo: 'todos', estado: 'todos', generos: [], pmin: null, pmax: null }) : visibles
+  const listaNav = seleccionado && !visibles.some(j => j.id === seleccionado.id) ? filtrarJuegos(juegos, { ...filtros, q: '', tipo: 'todos', estado: 'todos', formato: 'todos', generos: [], pmin: null, pmax: null }) : visibles
 
   return (
     <LayoutGroup>

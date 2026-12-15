@@ -50,6 +50,8 @@ export interface Juego {
   mejoras?: string[]
   /** Identificador del juego en la eShop (los añadidos automáticamente lo llevan). */
   nsuid?: string
+  /** Tiene edición física (cartucho o Game Key Card) en tiendas españolas. */
+  fisico?: boolean
   precios?: Precios
 }
 
@@ -60,11 +62,13 @@ export const generos = [...new Set(juegos.flatMap(j => j.generos))].sort((a, b) 
 export type Orden = 'fecha' | 'alfabetico' | 'genero' | 'precio-nuevo' | 'precio-usado'
 export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones' | 'multiplataforma'
 export type FiltroEstado = 'todos' | 'disponible' | 'proximamente'
+export type FiltroFormato = 'todos' | 'fisico' | 'digital'
 
 export interface Filtros {
   q: string
   tipo: FiltroTipo
   estado: FiltroEstado
+  formato: FiltroFormato
   generos: string[]
   orden: Orden
   /** Rango de precio (el más bajo de nuevo, usado o digital). null = sin límite. */
@@ -109,6 +113,8 @@ export function filtrarJuegos(lista: Juego[], f: Filtros): Juego[] {
     if (f.tipo === 'exclusivos' && j.tipo !== 'Exclusivo') return false
     if (f.tipo === 'ediciones' && j.tipo !== 'Switch 2 Edition') return false
     if (f.tipo === 'multiplataforma' && j.tipo !== 'Multiplataforma') return false
+    if (f.formato === 'fisico' && !j.fisico) return false
+    if (f.formato === 'digital' && j.fisico) return false
     if (f.estado === 'disponible' && j.estado !== 'Disponible') return false
     if (f.estado === 'proximamente' && j.estado !== 'Próximamente') return false
     if (f.generos.length && !f.generos.every(g => j.generos.includes(g))) return false

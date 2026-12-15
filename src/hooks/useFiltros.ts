@@ -1,16 +1,17 @@
 import { useCallback, useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import type { FiltroEstado, FiltroTipo, Filtros, Orden } from '../lib/games'
+import type { FiltroEstado, FiltroFormato, FiltroTipo, Filtros, Orden } from '../lib/games'
 
 const TIPOS: FiltroTipo[] = ['todos', 'exclusivos', 'ediciones', 'multiplataforma']
 const ESTADOS: FiltroEstado[] = ['todos', 'disponible', 'proximamente']
+const FORMATOS: FiltroFormato[] = ['todos', 'fisico', 'digital']
 const ORDENES: Orden[] = ['fecha', 'alfabetico', 'genero', 'precio-nuevo', 'precio-usado']
 const numero = (v: string | null) => (v !== null && v !== '' && Number.isFinite(Number(v)) ? Number(v) : null)
 
 const valido = <T extends string>(v: string | null, lista: T[], def: T): T =>
   v && (lista as string[]).includes(v) ? (v as T) : def
 
-/** Los filtros viven en la URL (?q=&tipo=&genero=&estado=&orden=&pmin=&pmax=) para poder compartirlos y volver atrás. */
+/** Los filtros viven en la URL (?q=&tipo=&genero=&estado=&formato=&orden=&pmin=&pmax=) para poder compartirlos y volver atrás. */
 export function useFiltros() {
   const [params, setParams] = useSearchParams()
 
@@ -19,6 +20,7 @@ export function useFiltros() {
       q: params.get('q') ?? '',
       tipo: valido(params.get('tipo'), TIPOS, 'todos'),
       estado: valido(params.get('estado'), ESTADOS, 'todos'),
+      formato: valido(params.get('formato'), FORMATOS, 'todos'),
       generos: params.getAll('genero'),
       orden: valido(params.get('orden'), ORDENES, 'fecha'),
       pmin: numero(params.get('pmin')),
@@ -58,7 +60,7 @@ export function useFiltros() {
   const limpiar = useCallback(() => setParams(new URLSearchParams(), { replace: true }), [setParams])
 
   const activos =
-    (filtros.q ? 1 : 0) + (filtros.tipo !== 'todos' ? 1 : 0) + (filtros.estado !== 'todos' ? 1 : 0) + filtros.generos.length +
+    (filtros.q ? 1 : 0) + (filtros.tipo !== 'todos' ? 1 : 0) + (filtros.estado !== 'todos' ? 1 : 0) + (filtros.formato !== 'todos' ? 1 : 0) + filtros.generos.length +
     (filtros.pmin !== null || filtros.pmax !== null ? 1 : 0)
 
   return { filtros, cambiar, limpiar, activos }
