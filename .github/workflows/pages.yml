@@ -40,6 +40,12 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+      - name: Avisar de chollos nuevos en Telegram (opcional)
+        # Compara el feed nuevo con el publicado; sin los secretos no hace nada
+        run: node scripts/avisar-telegram.js
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

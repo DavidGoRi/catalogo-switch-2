@@ -4,7 +4,7 @@
   "description": "Catálogo de exclusivos y Nintendo Switch 2 Edition",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/spa-fallback.js",
+    "build": "tsc -b && vite build && node scripts/post-build.js",
     "preview": "vite preview",
     "fetch-images": "node scripts/fetch-images.js",
     "prices": "node scripts/update-prices.js",
