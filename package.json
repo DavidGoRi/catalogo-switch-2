@@ -8,7 +8,9 @@
     "preview": "vite preview",
     "fetch-images": "node scripts/fetch-images.js",
     "prices": "node scripts/update-prices.js",
-    "manual": "node scripts/precio-manual.js"
+    "manual": "node scripts/precio-manual.js",
+    "test": "playwright test",
+    "iconos": "node scripts/iconos.js"
   },
   "license": "MIT",
   "type": "module",
@@ -20,6 +22,7 @@
     "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

@@ -1,8 +1,10 @@
 # Catálogo Nintendo Switch 2
 
+[![Pruebas y publicación](https://github.com/DavidGoRi/catalogo-switch-2/actions/workflows/pages.yml/badge.svg)](https://github.com/DavidGoRi/catalogo-switch-2/actions/workflows/pages.yml)
+
 **Web publicada:** https://davidgori.github.io/catalogo-switch-2/
 
-Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y las **versiones de Switch 2** de juegos multiplataforma con edición física. Tiene búsqueda en tiempo real, filtros por tipo (exclusivos o Switch 2 Edition), formato (físico o sin edición física), género, estado y precio, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
+Web estática con los juegos de Nintendo Switch 2: los **exclusivos**, las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1) y las **versiones de Switch 2** de juegos multiplataforma con edición física. Tiene búsqueda en tiempo real, filtros por tipo (exclusivos o Switch 2 Edition), formato (físico o sin edición física), género, estado y precio, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda. La portada destaca los **chollos** (bajadas, ofertas de la eShop y mínimos históricos), hay un **feed RSS** para recibirlos como avisos, cada juego tiene su **vista previa al compartir** el enlace y la web se puede **instalar en el móvil** y abrir sin conexión.
 
 Hecha con Vite, React, TypeScript, Tailwind CSS 4 y Motion. No tiene backend: `npm run build` genera una carpeta `dist/` lista para Netlify, Vercel o GitHub Pages.
 
@@ -45,11 +47,20 @@ src/
     SmartImage, Placeholder ← skeleton, fade-in y sustituto si no hay imagen
     PriceSection         ← precios de la ficha: mejores precios y tabla de tiendas
     PricePills, RangeSlider, CountUp ← píldoras de la tarjeta, filtro de precio y cifras animadas
-    ThemeToggle, AnimatedBackground, RevealTitle, Header, Badges
+    Chollos              ← fila de chollos de la portada (solo sin filtros)
+    PriceHistory         ← gráfica del historial de precios
+    ThemeToggle, AnimatedBackground, RevealTitle, Header, Badges, UltimaActualizacion
+public/
+  manifest.webmanifest, sw.js, icons/ ← web instalable y modo sin conexión
 scripts/
   fetch-images.js        ← rellena portada y capturas en games.json
   update-prices.js       ← rellena "precios" en games.json y genera PRECIOS.md
-  spa-fallback.js        ← copia index.html a 404.html al compilar (GitHub Pages)
+  precio-manual.js       ← npm run manual: precios puestos a mano (Amazon…)
+  post-build.js          ← tras compilar: 404.html, páginas para compartir y feed.xml
+  avisar-telegram.js     ← opcional: chollos nuevos a un canal de Telegram
+  actualizar-local.ps1   ← actualización de precios desde el PC (tarea programada)
+  iconos.js              ← genera los iconos PNG desde public/favicon.svg
+tests/catalogo.spec.ts   ← pruebas de Playwright (npm test)
 ```
 
 ## Añadir o editar juegos
@@ -105,7 +116,7 @@ npm run fetch-images -- --force         # vuelve a buscarlas todas
 npm run fetch-images -- --id star-fox   # un solo juego
 ```
 
-El script prueba, por orden, IGDB, RAWG, Steam y Wikipedia. Steam y Wikipedia no necesitan clave, pero Steam solo tiene los juegos que también salen en PC, y Wikipedia solo suele dar la carátula. Por eso los exclusivos de Nintendo se quedan sin capturas si no configuras IGDB o RAWG. Al terminar, el script muestra qué juegos siguen sin portada.
+El script prueba, por orden, IGDB, RAWG, Steam, Wikipedia y la **eShop de Nintendo**. Las tres últimas no necesitan clave. De Steam solo acepta fichas de tipo "juego" (nunca DLC, libros de arte ni bandas sonoras). La eShop da la portada y, de la ficha oficial del juego, su galería de capturas (solo las carpetas de galería, no los decorados de la página), con una pausa de 1,5 s entre fichas; así también los exclusivos de Nintendo tienen capturas sin configurar IGDB ni RAWG. Al terminar, el script muestra qué juegos siguen sin portada.
 
 Si un juego no tiene imagen o la URL falla, la web enseña un placeholder con el título. Nunca muestra una imagen rota.
 
@@ -179,7 +190,7 @@ El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se
 
 Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403. Por eso hay también una actualización desde tu PC (abajo); un precio conservado solo lleva ⚠️ si es de otro día.
 
-**Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: `git pull`, consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Si tienes cambios sin subir en el repositorio, no hace nada; si choca con una actualización de GitHub Actions, descarta la suya y lo intenta en la hora siguiente. Deja un resumen en `.cache/actualizar-local.log`.
+**Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Trabaja en una **copia aparte** del repositorio (un `git worktree` en `%LOCALAPPDATA%\CatalogoSwitch2\copia-precios`, que crea la primera vez), nunca en tu carpeta: puedes seguir editando el proyecto mientras se ejecuta, que no tocará tus cambios. Si al subir choca con otra actualización, la reintenta una vez encima y, si aun así hay conflicto, la descarta hasta la hora siguiente. Deja un resumen en `.cache/actualizar-local.log`.
 
 La lanza cada hora (en el minuto 47, para no coincidir con GitHub en el 17) la tarea programada de Windows `CatalogoSwitch2-precios`, solo con tu sesión iniciada y sin abrir ventanas:
 
@@ -198,7 +209,25 @@ Cada consulta añade a `src/data/historial.json` un punto por juego y tipo (nuev
 - `precios.minimos`: el precio más bajo registrado de cada tipo y su fecha. La ficha muestra una gráfica escalonada (con tabla) y avisa si el juego está en su mínimo.
 - `precios.bajada`: si en los últimos 7 días el mejor precio nuevo o digital ha bajado al menos un 5 % (y 1 €) respecto a un precio que duró 6 horas o más. La tarjeta lleva la etiqueta "Bajada −X %" y se puede ordenar por "Mayor bajada de precio". El usado no cuenta porque es una mediana de anuncios y varía mucho.
 
-El historial se descarga aparte (unos 6 kB comprimidos) solo al abrir una ficha. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
+El historial se descarga aparte (unos 6 kB comprimidos) solo al abrir una ficha.
+
+### Chollos y avisos
+
+La portada (sin filtros) muestra una fila **Chollos ahora**, de mayor a menor descuento, con tres tipos:
+
+- **Bajada reciente**: `precios.bajada` (ver arriba).
+- **Oferta eShop**: la eShop tiene el juego rebajado. Se guarda el precio normal en `precios.digital.precioNormal`, y la ficha lo indica en la tabla.
+- **Mínimo histórico**: el precio actual (nuevo o digital) es el más bajo registrado y antes estuvo al menos un 5 % (y 1 €) más caro (`precios.minimos[tipo].maximo`).
+
+Los mismos chollos se publican en **`feed.xml`** (RSS), enlazado en la cabecera. Se puede seguir con cualquier lector de RSS o con un bot de Telegram que lea feeds. Cada entrada cambia de identificador si baja otra vez el precio, así que el lector la muestra como nueva.
+
+**Avisos en un canal de Telegram (opcional, gratis):**
+
+1. En Telegram, abre @BotFather, envía `/newbot` y guarda el token que te da.
+2. Crea un canal, añade el bot como administrador y anota su nombre (`@mi_canal`).
+3. En GitHub, en *Settings → Secrets and variables → Actions*, crea los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` (el `@mi_canal`).
+
+En cada publicación, `scripts/avisar-telegram.js` compara el feed nuevo con el que está en línea y envía solo los chollos que no estaban (máximo 10 por vez). Sin los secretos no hace nada. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
 
 ## Despliegue
 
@@ -211,9 +240,33 @@ El historial se descarga aparte (unos 6 kB comprimidos) solo al abrir una ficha.
   $env:BASE_PATH="/<repo>/"; npm run build  # PowerShell
   ```
 
-  Publica la carpeta `dist` (por ejemplo, con la acción `actions/deploy-pages`). El build crea `dist/404.html` para que las fichas funcionen al recargar.
+  Publica la carpeta `dist` (por ejemplo, con la acción `actions/deploy-pages`). Tras compilar, `scripts/post-build.js` crea `dist/404.html` para que las fichas funcionen al recargar, una página `dist/juego/<id>/index.html` por juego y `dist/feed.xml`. Los enlaces absolutos del feed y de Open Graph usan `SITE_URL` (por defecto, la web publicada).
 
-  Este repositorio ya lo hace solo con `.github/workflows/pages.yml`: compila y publica en cada push a `main` y después de cada actualización de precios.
+  Este repositorio ya lo hace solo con `.github/workflows/pages.yml`: compila, **pasa las pruebas** y publica en cada push a `main` y después de cada actualización de precios. Si una prueba falla, no se publica (la web anterior sigue en línea) y el informe queda como artefacto de la ejecución.
+
+### Vista previa al compartir
+
+Cada juego tiene su propia página estática con su título, una descripción con el precio y su portada en las etiquetas Open Graph. Al pegar un enlace `…/juego/<id>` en WhatsApp, Telegram, Discord o X se ve su tarjeta. La página carga la misma web, así que funciona igual.
+
+### Web instalable y sin conexión
+
+`public/manifest.webmanifest` y `public/sw.js` permiten instalarla ("Añadir a pantalla de inicio" en el móvil o el icono de instalar en Chrome/Edge). El *service worker* (solo en la versión publicada):
+
+- páginas: primero la red y, sin conexión, la última copia;
+- código y datos (`/assets/`, con hash en el nombre): desde la caché;
+- portadas y capturas: la copia guardada y se renueva por detrás (máximo 400).
+
+Sin conexión se ve el catálogo con los últimos precios descargados. Si cambias `sw.js` de forma que la caché antigua ya no sirva, sube `VERSION`. Los iconos se generan con `npm run iconos` desde `public/favicon.svg`.
+
+## Pruebas
+
+`tests/catalogo.spec.ts` comprueba con Playwright la web compilada en escritorio y en móvil: portada, filtros (sin "Multiplataforma"), búsqueda, ficha con historial y cierre con Esc, "Gratis", etiqueta multiplataforma, tema claro/oscuro, Open Graph, feed RSS, manifiesto e iconos.
+
+```powershell
+npx playwright install chromium   # la primera vez
+npm run build
+npm test
+```
 
 ## Accesibilidad y animaciones
 

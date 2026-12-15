@@ -5,6 +5,11 @@ import { MotionConfig } from 'motion/react'
 import App from './App'
 import './index.css'
 
+// Web instalable: el service worker guarda la web para abrirla sin conexión (solo en la versión publicada)
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {}))
+}
+
 // Si GitHub Pages sirvió 404.html, la ruta original llega intacta y React Router la resuelve.
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
