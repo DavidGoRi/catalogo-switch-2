@@ -55,7 +55,7 @@ function elegir(buscado, lista, campo = 'name') {
   const a = norm(buscado)
   if (!a || !lista?.length) return null
   return lista.find(x => norm(x[campo]) === a)
-    ?? lista.find(x => { const b = norm(x[campo]); return b.startsWith(a + ' ') && !/\b(2|ii|3|iii|4|dlc|soundtrack|demo)\b/.test(b.slice(a.length)) })
+    ?? lista.find(x => { const b = norm(x[campo]); return b.startsWith(a + ' ') && !/\b(2|ii|3|iii|4|dlc|soundtrack|demo|art ?book|artbook|book|coloring|wallpaper|ost|dungeons|legends|earth|story mode)\b/.test(b.slice(a.length)) })
     ?? null
 }
 
@@ -113,7 +113,7 @@ async function steam(titulo) {
   if (!item) return null
   const det = await json(`https://store.steampowered.com/api/appdetails?appids=${item.id}&l=spanish`)
   const app = det?.[item.id]?.data
-  if (!app) return null
+  if (!app || app.type !== 'game') return null // fuera DLC, libros de arte, fondos y bandas sonoras
   const vertical = `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${item.id}/library_600x900.jpg`
   const portada = (await existe(vertical)) ? vertical : app.header_image || null
   const caps = (app.screenshots || []).slice(0, 6).map(s => s.path_full)
