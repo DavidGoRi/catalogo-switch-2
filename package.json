@@ -7,7 +7,8 @@
     "build": "tsc -b && vite build && node scripts/spa-fallback.js",
     "preview": "vite preview",
     "fetch-images": "node scripts/fetch-images.js",
-    "prices": "node scripts/update-prices.js"
+    "prices": "node scripts/update-prices.js",
+    "manual": "node scripts/precio-manual.js"
   },
   "license": "MIT",
   "type": "module",

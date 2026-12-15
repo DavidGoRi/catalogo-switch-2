@@ -150,9 +150,21 @@ Cada juego tiene un objeto `precios` con el mercado español en euros:
 | Amazon.es, Fnac, Carrefour, CeX | No se consultan: prohíben el acceso automatizado o lo bloquean (Cloudflare). El script lo deja anotado. Sus precios se pueden añadir a mano (ver abajo) |
 | idealo, Chollometro, PcComponentes, Worten, Toys R Us | Revisados y descartados: bloquean los agentes automáticos o de IA en `robots.txt`, devuelven 403 o no tienen fichas de Switch 2 en sus sitemaps |
 
-En las tiendas con *marketplace* (MediaMarkt), además del precio de la propia tienda se guarda la oferta más barata de cada vendedor externo, con su nombre ("MediaMarkt · vendido por …"), porque a veces es la más barata. Las ofertas agotadas no se guardan.
+En las tiendas con *marketplace* (MediaMarkt), además del precio de la propia tienda se guarda la oferta más barata de cada vendedor externo, con su nombre ("MediaMarkt · vendido por …"), porque a veces es la más barata. Si la propia tienda tiene el juego agotado, la oferta se guarda con `agotado: true`: aparece atenuada con la etiqueta "Agotado", sirve para saber que existe la edición física y no cuenta como mejor precio, mínimo ni bajada.
 
-**Precios a mano (Amazon y otras tiendas que no se pueden consultar):** añádelos a `src/data/precios-manuales.json` con el enlace de la ficha que has visto:
+Los juegos gratuitos (`"gratuito": true`, como Asphalt Legends o Disney Speedstorm) muestran "Gratis" en el precio digital. En el resto, un precio de 0 € en la eShop es una mejora gratuita y se ignora. Para encontrar en la eShop los juegos cuyo nombre en España es distinto, `alias` incluye el título español (por ejemplo, "Guardianes de la Noche -Kimetsu no Yaiba-").
+
+**Precios a mano (Amazon y otras tiendas que no se pueden consultar):** usa el enlace de la ficha que has visto en el navegador (nunca uno inventado o reconstruido):
+
+```powershell
+npm run manual -- "https://www.amazon.es/…/dp/B0F2N91DQ8" 56,12        # deduce el juego por el título de la URL
+npm run manual -- "https://www.amazon.es/dp/B0XXXXXXXX" 26.99 assassins-creed-shadows
+npm run manual -- "<url>" 18 <id> --usado --nota "segunda mano, Amazon Warehouse"
+npm run manual -- --lista             # qué hay y cuántos días le quedan
+npm run manual -- --quitar <id>
+```
+
+En Amazon quita del enlace el rastreo (`ref=`, `sr=`…) y deja `/dp/<ASIN>`. Si vuelves a poner el mismo juego, tienda y tipo, se actualiza en vez de duplicarse. Se marca como verificado (sin ⚠️) salvo que pases `--sin-verificar`: hazlo solo si es la edición física estándar y la vende la propia tienda. El archivo que escribe es `src/data/precios-manuales.json`:
 
 ```json
 [{ "juego": "donkey-kong-bananza", "tienda": "Amazon.es", "tipo": "nuevo", "precio": 56.12,
