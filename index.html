@@ -17,5 +17,10 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- kofi-float: botón flotante de donaciones -->
+    <a id="kofi-float" href="https://ko-fi.com/davidgmri" target="_blank" rel="noopener" translate="no" title="Apoya mi trabajo con una donación en Ko-fi"><span aria-hidden="true">☕</span> <span class="kofi-t">Donar en Ko-fi</span></a>
+    <script>(function(){var a=document.getElementById("kofi-float");if(!a)return;var t=a.querySelector(".kofi-t"),h=document.documentElement;var T={es:["Donar en Ko-fi","Apoya mi trabajo con una donación en Ko-fi"],en:["Donate on Ko-fi","Support my work with a donation on Ko-fi"],fr:["Faire un don sur Ko-fi","Soutenez mon travail avec un don sur Ko-fi"],de:["Auf Ko-fi spenden","Unterstütze meine Arbeit mit einer Spende auf Ko-fi"],pt:["Doar no Ko-fi","Apoie o meu trabalho com uma doação no Ko-fi"]};function f(){var x=T[(h.lang||"es").slice(0,2).toLowerCase()]||T.es;t.textContent=x[0];a.title=x[1]}f();new MutationObserver(f).observe(h,{attributes:true,attributeFilter:["lang"]})})();</script>
+    <style>#kofi-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;background:#D6302D;color:#fff!important;font:600 14px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none!important;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .15s,background .15s}#kofi-float:hover,#kofi-float:focus-visible{background:#e84a47;transform:translateY(-2px)}#kofi-float:focus-visible{outline:2px solid #fff;outline-offset:2px}@media print{#kofi-float{display:none!important}}</style>
+    <!-- /kofi-float -->
   </body>
 </html>
