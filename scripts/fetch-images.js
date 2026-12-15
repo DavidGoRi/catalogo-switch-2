@@ -7,6 +7,7 @@
  *   2. RAWG  (VITE_RAWG_KEY en .env)                         → imagen + capturas
  *   3. Steam (sin clave)                                     → carátula vertical + capturas
  *   4. Wikipedia (sin clave)                                 → carátula de la ficha del artículo
+ *   5. eShop de Nintendo (sin clave)                         → portada + galería de capturas de la ficha oficial
  *
  * Uso:
  *   npm run fetch-images                  # solo juegos sin imagen
@@ -243,6 +244,41 @@ if (faltan.length) {
     if (!j.portada && r.portada) { j.portada = r.portada; usadas.push('portada') }
     if (j.capturas.length < 3 && r.capturas.length > j.capturas.length) { j.capturas = r.capturas; usadas.push(`${r.capturas.length} capturas`) }
     if (usadas.length) console.log(`  ✔ ${j.titulo} → Wikipedia (${r.pagina}): ${usadas.join(', ')}`)
+  }
+  guardar()
+}
+
+// Fase 3: eShop de Nintendo (ficha oficial) para lo que siga faltando.
+// La búsqueda da la portada; la página del juego, su galería de capturas.
+const sinNada = elegidos.filter(j => !j.portada || j.capturas.length < 3)
+if (sinNada.length) {
+  console.log(`eShop: ${sinNada.length} juegos…`)
+  const q = new URLSearchParams({ q: '*', fq: 'type:GAME AND system_type:nintendoswitch2', wt: 'json', rows: '3000', fl: 'title,url,nsuid_txt,image_url_sq_s' })
+  const docs = (await json('https://searching.nintendo-europe.com/es/select?' + q))?.response?.docs ?? []
+  const limpio = t => norm(t.replace(/[™®©]/g, '').replace(/\s*[–-]?\s*Nintendo Switch 2 Edition.*$/i, ''))
+  for (const j of sinNada) {
+    const nombres = [tituloBase(j), ...(j.alias ?? [])].map(limpio)
+    const doc = docs.find(d => j.nsuid && d.nsuid_txt?.includes(j.nsuid)) ?? docs.find(d => nombres.includes(limpio(d.title)))
+    if (!doc) continue
+    const usadas = []
+    if (!j.portada && doc.image_url_sq_s) { j.portada = doc.image_url_sq_s; usadas.push('portada') }
+    if (j.capturas.length < 3) {
+      await esperar(1500)
+      try {
+        const r = await fetch('https://www.nintendo.com' + doc.url, { headers: { 'User-Agent': UA } })
+        const html = r.ok ? await r.text() : ''
+        // Formato 1: miniaturas de la galería (w_225); se guarda la misma imagen a tamaño completo, que también enlaza la página
+        const ids = [...new Set([...html.matchAll(/assets\.nintendo\.eu\/image\/private\/f_auto,q_auto,w_225\/([a-z0-9]+)/g)].map(m => m[1]))]
+        let caps = ids.filter(id => html.includes(`assets.nintendo.eu/image/private/f_auto,q_auto/${id}`))
+          .map(id => `https://assets.nintendo.eu/image/private/f_auto,q_auto/${id}`)
+        // Formato 2 (fichas de Switch 2 Edition): media/images/assets/<sección>/<juego>/<carpeta>/<captura>.png|jpg
+        if (!caps.length) caps = [...new Set([...html.matchAll(/https:\/\/www\.nintendo\.com\/eu\/media\/images\/assets\/[^/"' ]+\/[^/"' ]+\/[^/"' ]+\/[^/"' ]+\.(?:png|jpg)/g)].map(m => m[0]))]
+          .filter(u => /\/(nswitch[^/]*|gallery|screenshots?)\/[^/]+$/i.test(u) && !/_TM_Standard|_image\d+w|16x9|packshot|logo|icon|boxart|key_?art/i.test(u.split('/').pop()))
+        caps = caps.slice(0, 8)
+        if (caps.length > j.capturas.length) { j.capturas = caps; usadas.push(`${caps.length} capturas`) }
+      } catch (e) { console.warn(`  eShop ${j.id}: ${e.message}`) }
+    }
+    if (usadas.length) console.log(`  ✔ ${j.titulo} → eShop (${doc.title}): ${usadas.join(', ')}`)
   }
   guardar()
 }

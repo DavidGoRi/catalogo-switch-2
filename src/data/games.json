@@ -14,7 +14,11 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/9/91/Nintendo_Switch_2_Welcome_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/2/27/Nintendo_Switch_2_Welcome_Tour_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/welcometour/nswitch2_nintendoswitch2welcometour/NintendoSwitch2WelcomeTour_ESes_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/welcometour/nswitch2_nintendoswitch2welcometour/NintendoSwitch2WelcomeTour_ESes_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/welcometour/nswitch2_nintendoswitch2welcometour/NintendoSwitch2WelcomeTour_ESes_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/welcometour/nswitch2_nintendoswitch2welcometour/NintendoSwitch2WelcomeTour_ESes_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/welcometour/nswitch2_nintendoswitch2welcometour/NintendoSwitch2WelcomeTour_ESes_05.jpg"
     ],
     "precios": {
       "nuevo": {
@@ -76,7 +80,16 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/nswitch2_mariokartworld/MarioKartWorld_08.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 79.99,
@@ -180,7 +193,14 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/1/1d/Donkey_Kong_Bananza_Screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_01.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_02.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_04.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_05.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_06.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_07.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/gallery/DonkeyKongBananza_08.png"
     ],
     "precios": {
       "nuevo": {
@@ -363,7 +383,14 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/0/03/FAST_Fusion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/nswitch2_fastfusion/FastFusion_06.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -432,7 +459,14 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/8/86/Survival_Kids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/nswitch2_survivalkids/SurvivalKids_06.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 32.57,
@@ -505,7 +539,16 @@
     "fechaLanzamiento": "2025-11-06",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/8/82/HyruleWarriors-AgeOfImprisonment-KeyArt.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_1.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_2.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_3.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_4.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_5.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_6.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/Hyrule_Warriors_Age_of_Imprisonment_7.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/nswitch2_hyrulewarriorsageofimpr/HyruleWarriorsAoI_08.png"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 69.99,
@@ -594,7 +637,14 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/b/bc/AirRidersKey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/8/83/KirbyAirRidersScreenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_03.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_26.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_02.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_07.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_10.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_11.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_12.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/nswitch2_kirbyairriders/NSwitch2_KirbyAirRiders_19.png"
     ],
     "precios": {
       "nuevo": {
@@ -688,8 +738,15 @@
     "editor": "D3 Publisher",
     "fechaLanzamiento": "2026-01-22",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/1x1_PoolRoomBilliard_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/poolroombilliard/nswitch2_poolroombilliard/PoolRoomBilliard_06.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -731,8 +788,15 @@
     "editor": "Binary Haze Interactive",
     "fechaLanzamiento": "2026-02-11",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/1x1_TokyoScramble_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tokyoscramble/nswitch2_tokyoscramble/TokyoScramble_06.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -881,7 +945,16 @@
     "fechaLanzamiento": "2026-03-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PkmnPokopia_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_10.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_11.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_31.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_32_ES.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_28.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PokmonPokopia_ExpansionPass_29.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/nswitch2_pokemonpokopia/PkmnPokopia_01.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 69.99,
@@ -1002,8 +1075,15 @@
     "editor": "D3 Publisher",
     "fechaLanzamiento": "2026-04-23",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/1x1_CardCasino_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cardcasino/nswitch2_cardcasino/CardCasino_06.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -1133,8 +1213,15 @@
     "editor": "Konami",
     "fechaLanzamiento": "2026-06-03",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/1x1_EfootballKickOff_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/nswitch2_efootballkickoff/EfootballKickOff_06.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": {
@@ -1196,7 +1283,16 @@
     "fechaLanzamiento": "2026-06-25",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/0/03/StarFox2026Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_12.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_14.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_17.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_19.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_20.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starfox/nswitch2_starfox/StarFox_08.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 49.99,
@@ -1414,7 +1510,9 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/1/1b/Orbitals_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/e/ef/OrbitalsGameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/orbitals/nswitch2_orbitals/ORB_Release_Date_Trailer_Screenshot_017.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/orbitals/nswitch2_orbitals/ORB_Release_Date_Trailer_Screenshot_041.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/orbitals/nswitch2_orbitals/ORB_Release_Date_Trailer_Screenshot_020.jpg"
     ],
     "precios": {
       "nuevo": {
@@ -1519,7 +1617,14 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/a/af/Fire_Emblem_Fortune%27s_Weave_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/a/a0/Fire_Emblem_Fortune%27s_Weave_gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_08.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_11.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/nswitch2_fireemblemfortunesweave/FireEmblem_FortunesWeave_scrn_12.jpg"
     ],
     "precios": {
       "nuevo": {
@@ -1623,8 +1728,15 @@
     "editor": "Atlantis Studio",
     "fechaLanzamiento": "2026-10-22",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/h6chshrntwblxxm11mrw",
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/yi6p5s5ndecngtr2vicf",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/b2mzvhzbnve8xb0kvp6a",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/bt5bw5nf8pkz1byrdlmg",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/kldbclnz3fbgh1wygjme",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/yi7xmofgarlhwvmjbpss",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/igo3ueip7uzjr1rqrif7"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -1667,7 +1779,16 @@
     "fechaLanzamiento": "2026-10-22",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_Switch_Sports_Resort_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_More_gallerystrip.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/nswitch2_nintendoswitchsportsresort/NintendoSwitchSportsResort_scrn_07.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 49.99,
@@ -1754,7 +1875,16 @@
     "fechaLanzamiento": "2026-11-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_55.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_19.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_36.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_48.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_47.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_53.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldaocarinaoftime/nswitch2_thelegendofzeldaocarinaoftime_1/TheLegendOfZeldaOcarinaOfTime_54.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 59.99,
@@ -1849,7 +1979,14 @@
     "fechaLanzamiento": "2026-12-07",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/7/7e/Mouse_Work.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/bsb72qs5bb2yw76x8upw",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/rsjzgwv3jofyewr7p4mj",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/l74otw3ghgqet8crlssg",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/eprh6oxa9aackohtxrxh",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/jkvnnay55ljuzncdyvr9",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/sm3myo2yppbjlkvosvjo"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -1892,7 +2029,16 @@
     "fechaLanzamiento": "2027-01-28",
     "estado": "Próximamente",
     "portada": "https://upload.wikimedia.org/wikipedia/en/9/93/MetroidRavenous.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_08.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_09.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroidravenous/nswitch2_metroidravenous/MetroidRavenous_03.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 69.9,
@@ -1962,7 +2108,14 @@
     "fechaLanzamiento": "2027-03-04",
     "estado": "Próximamente",
     "portada": "https://upload.wikimedia.org/wikipedia/en/6/6a/Kirby_and_the_World_Beyond_banner.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/nswitch2_kirbyandtheworldbeyond/KirbyAndTheWorldBeyond_06.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 79.9,
@@ -2039,7 +2192,14 @@
     "fechaLanzamiento": null,
     "estado": "Próximamente",
     "portada": "https://upload.wikimedia.org/wikipedia/en/b/b4/The_Duskbloods_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/nswitch2_theduskbloods/The_Duskbloods_20261211_06.jpg"
+    ],
     "precios": {
       "nuevo": {
         "minimo": 69.99,
@@ -2104,7 +2264,7 @@
     "editor": "Nintendo, The Pokémon Company",
     "fechaLanzamiento": null,
     "estado": "Próximamente",
-    "portada": null,
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonwindswaves/1x1_NSwitch2_PokemonWinds_ES_es_image500w.jpg",
     "capturas": [],
     "precios": {
       "nuevo": null,
@@ -2130,8 +2290,17 @@
     "editor": "Nintendo",
     "fechaLanzamiento": null,
     "estado": "Próximamente",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/1x1_NSwitch2_XenobladeGenesis_LogoAndBG_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/nswitch2_xenobladegenesis/XenobladeGenesis_08.jpg"
+    ],
     "precios": {
       "nuevo": null,
       "usado": null,
@@ -2212,7 +2381,9 @@
     "estado": "Próximamente",
     "portada": "https://upload.wikimedia.org/wikipedia/en/e/e1/Hyrule_Warriors_Age_Of_Calamity.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/8/85/Age_of_Calamity_screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofcalamitydefinitiveedition/nswitch2_hyrulewarriorsageofcalamitydefinitiveedition/HyruleWarriorsAgeOfCalamityDefEd_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofcalamitydefinitiveedition/nswitch2_hyrulewarriorsageofcalamitydefinitiveedition/HyruleWarriorsAgeOfCalamityDefEd_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofcalamitydefinitiveedition/nswitch2_hyrulewarriorsageofcalamitydefinitiveedition/HyruleWarriorsAgeOfCalamityDefEd_05.jpg"
     ],
     "mejoras": [
       "Gráficos mejorados y tasa de imágenes más alta",
@@ -2270,7 +2441,15 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_01.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_02.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_03.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_04.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_05.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_07.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldabreathofthewild_nintendoswitch2edition/nswitch2_thelegendofzeldabreathofthewild_nintendoswitch2edition/TheLegendOfZeldaBreathOfTheWild_NintendoSwitch2Edition_08.png"
+    ],
     "mejoras": [
       "Mayor resolución y 60 imágenes por segundo",
       "Compatibilidad con HDR",
@@ -2356,7 +2535,16 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_01.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_02.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_03.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_04.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_05.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_06.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_07.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelegendofzeldatearsofthekingdomnintendoswitch2edition/nswitch2_thelegendofzeldatearsofthekingdomnintendoswitch2edition/TheLegendOfZeldaTearsOfTheKingdomNintendoSwitch2Edition_08.png"
+    ],
     "mejoras": [
       "Mayor resolución y 60 imágenes por segundo",
       "Compatibilidad con HDR",
@@ -2551,7 +2739,16 @@
     "fechaLanzamiento": "2025-07-24",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/3/3a/Super_Mario_Party_Jamboree_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_09.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_10.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_11.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_12.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_13.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_14.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/nswitch2_supermariopartyjamboreeplusjamboreetv/NSwitch2_SuperMarioPartyJamboree_NS2EditionJamboreeTV_02.jpg"
+    ],
     "mejoras": [
       "Jamboree TV: minijuegos con ratón, cámara y micrófono",
       "Nuevos modos para grupos"
@@ -2673,7 +2870,13 @@
     "fechaLanzamiento": "2025-10-16",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/2/2d/Pokemon_Legends_Z-A_Key_Art_Logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_05.jpg"
+    ],
     "mejoras": [
       "Mayor resolución",
       "60 imágenes por segundo"
@@ -2775,7 +2978,14 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/4/48/Metroid_Prime_4_Beyond_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/9/93/Prime4Gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/metroid_prime_4_nintendo_switch_2_edition/nswitch2_metroidprime4beyondnintendoswitch2edition/MetroidPrime4BeyondNintendoSwitch2Edition_08.jpg"
     ],
     "mejoras": [
       "Hasta 4K a 60 imágenes por segundo o 120 imágenes por segundo a 1080p",
@@ -3026,7 +3236,14 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/a/a3/Mariowonder.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/8/80/SMB_wonder_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_03.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_26.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_27.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_28.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_29.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_30.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_04.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/nswitch2_supermariobroswonderns2edbellabelpark/SMBWNS2AndMIBP_05.png"
     ],
     "mejoras": [
       "Nuevo contenido: Meetup in Bellabel Park",
@@ -3130,7 +3347,16 @@
     "fechaLanzamiento": "2026-11-12",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/4/4d/Pikmin_icon_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/Pikmin4NS2EditionDandoriAcademy_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/Pikmin4NS2EditionDandoriAcademy_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/Pikmin4NS2EditionDandoriAcademy_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/Pikmin4NS2EditionDandoriAcademy_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/NS2_Pikmin4NS2EditionDA_scrn_10.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/NS2_Pikmin4NS2EditionDA_scrn_09.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/NS2_Pikmin4NS2EditionDA_scrn_08.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pikmin4nintendoswitch2editiondandoriacademy/nswitch2_pikmin4nintendoswitch2editiondandoriacademy/NS2_Pikmin4NS2EditionDA_scrn_07.jpg"
+    ],
     "mejoras": [
       "Nuevo contenido: Dandori Academy",
       "Mejoras técnicas para Switch 2"
@@ -3324,7 +3550,16 @@
     "fechaLanzamiento": "2026-07-30",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/4/4a/Xenoblade_Chronicles_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_07.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/nswitch2_xenobladechronicles2nintendoswitch2edition/XenobladeChronicles2NintendoSwitch2Edition_08.jpg"
+    ],
     "mejoras": [
       "Mayor resolución",
       "Tasa de imágenes más alta y estable"
@@ -3408,7 +3643,13 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/7/7f/Xenoblade_Chronicles_X_-_Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/d/df/Xenoblade_X_screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_06.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/nswitch2_xenobladechroniclesxdefinitiveeditionns2e_en/XenobladeChroniclesXDefinitiveEditionNS2E_EN_07.jpg"
     ],
     "mejoras": [
       "Mayor resolución",
@@ -3519,7 +3760,13 @@
     "fechaLanzamiento": "2026-12-03",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/nswitch2_xenobladechronicles3_ns2edition/XenobladeChronicles3_NS2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/nswitch2_xenobladechronicles3_ns2edition/XenobladeChronicles3_NS2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/nswitch2_xenobladechronicles3_ns2edition/XenobladeChronicles3_NS2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/nswitch2_xenobladechronicles3_ns2edition/XenobladeChronicles3_NS2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/nswitch2_xenobladechronicles3_ns2edition/XenobladeChronicles3_NS2Edition_05.jpg"
+    ],
     "mejoras": [
       "Nuevo modo de juego",
       "Nuevo personaje",
@@ -3593,8 +3840,15 @@
     "editor": "Nintendo",
     "fechaLanzamiento": "2026-07-16",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/1x1_NSwitch2_FitnessBoxing3NS2E_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_Advanced.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_BoostUp.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_CameraMode_01.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_CameraMode_02.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_GameShare_01.png",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/nswitch2_fitnessboxing3ns2e/FitnessBoxing3NS2E_GameShare_02.png"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -3884,7 +4138,12 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/8/8b/Tamagotchi_Plaza_-_Key_Art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/f/f5/Tamagotchi_Plaza_gameplay_screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/tamagotchiplazanintendoswitch2edition/nswitch2_tamagotchiplazanintendoswitch2edition/TamagotchiPlazaNintendoSwitch2Edition_06.jpg"
     ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
@@ -4393,8 +4652,15 @@
     "editor": "G-Mode",
     "fechaLanzamiento": "2025-09-18",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/1x1_Kuukiyomi4ConsiderItNintendoSwitch2Edition_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/nswitch2_kuukiyomi4consideritnintendoswitch2edition/Kuukiyomi4ConsiderItNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -4897,7 +5163,7 @@
     "editor": "Revolution Software",
     "fechaLanzamiento": "2025-11-12",
     "estado": "Disponible",
-    "portada": null,
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/brokenswordshadowofthetemplarsreforgedns2e/1x1_BrokenSwordShadowOfTheTemplarsReforgedNS2E_ESes_image500w.jpg",
     "capturas": [],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
@@ -4952,7 +5218,14 @@
     "fechaLanzamiento": "2025-11-13",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/a/a5/Inazuma_Eleven_Victory_Road_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/nswitch2_inazumaelevenvictoryroadns2e/InazumaElevenVictoryRoadNS2E_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -5545,7 +5818,11 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/4/48/Divinity_Original_Sin_2_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/c/c6/Divinity_Original_Sin_2_gameplay_screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/nswitch2_divinityoriginalsin2ns2e/DivinityOriginalSin2NS2E_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/nswitch2_divinityoriginalsin2ns2e/DivinityOriginalSin2NS2E_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/nswitch2_divinityoriginalsin2ns2e/DivinityOriginalSin2NS2E_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/nswitch2_divinityoriginalsin2ns2e/DivinityOriginalSin2NS2E_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/nswitch2_divinityoriginalsin2ns2e/DivinityOriginalSin2NS2E_05.jpg"
     ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
@@ -5593,7 +5870,12 @@
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/e/ed/Teenage_Mutant_Ninja_Turtles%2C_Splintered_Fate_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/2/2c/TMNT_Splintered_Fate_screenshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/teenagemutantninjaturtlessplinteredfatens2e/nswitch2_teenagemutantninjaturtlessplinteredfatens2e/TeenageMutantNinjaTurtlesSplinteredFateNS2E_06.jpg"
     ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
@@ -7091,8 +7373,15 @@
     "editor": "Granzella",
     "fechaLanzamiento": "2026-03-12",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/1x1_RTypeTacticsIIICosmosNintendoSwitch2Edition_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/rtypetacticsiiicosmosnintendoswitch2edition/nswitch2_rtypetacticsiiicosmosnintendoswitch2edition/RTypeTacticsIIICosmosNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -7139,8 +7428,15 @@
     "editor": "Nippon Columbia",
     "fechaLanzamiento": "2026-03-19",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/1x1_BangBangBanditsNintendoSwitch2Edition_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/bangbangbanditsnintendoswitch2edition/nswitch2_bangbangbanditsnintendoswitch2edition/BangBangBanditsNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -8256,7 +8552,14 @@
     "fechaLanzamiento": "2026-06-09",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/1/1c/Atelier_Yumia_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/atelieryumiathealchemistofmemoriestheenvisionedlandns2e/nswitch2_atelieryumiathealchemistofmemoriestheenvisionedlandns2e/AtelierYumiaTheAlchemistOfMemoriesTheEnvisionedLandNS2E_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -9095,7 +9398,14 @@
     "fechaLanzamiento": "2026-07-16",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/1/18/OutlawsLucasArtsBoxCover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/outlawshandfulofmissionsremasternintendoswitch2edition/nswitch_outlawshandfulofmissionsremasternintendoswitch2edition/OutlawsHandfulOfMissionsRemasterNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -9519,8 +9829,14 @@
     "editor": "Astrolabe Games",
     "fechaLanzamiento": "2026-08-13",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/1x1_BlazblueEntropyEffectXNintendoSwitch2Edition_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/nswitch2_blazblueentropyeffectxnintendoswitch2edition/BlazblueEntropyEffectXNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/nswitch2_blazblueentropyeffectxnintendoswitch2edition/BlazblueEntropyEffectXNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/nswitch2_blazblueentropyeffectxnintendoswitch2edition/BlazblueEntropyEffectXNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/nswitch2_blazblueentropyeffectxnintendoswitch2edition/BlazblueEntropyEffectXNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/blazblueentropyeffectxnintendoswitch2edition/nswitch2_blazblueentropyeffectxnintendoswitch2edition/BlazblueEntropyEffectXNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -10271,8 +10587,15 @@
     "editor": "CCMC",
     "fechaLanzamiento": "2026-09-17",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qswhn5zalkqvurxxgbht",
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/nhav8c9pmhooo6egbtsu",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/g8vr1dn646n3fsu5uoue",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/cpt50iogzg5bahbwvplu",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/s2pc1zohyqz7i8mihvkh",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/nrcvfn6dp0f9xzu8ehhw",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/yra57qgeqnall9dsae4r"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -10531,7 +10854,14 @@
     "fechaLanzamiento": "2026-09-18",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/e/e3/Moomintroll_Winter%27s_Warmth_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/pjm0posdzjyxx0uhftwz",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/cis6hhtqjaebjldglxdo",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/ovg0qp2fmxpqjph8mwtb",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/litddehqk0gngltldjti",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/w2un39zczdg6hr6hynf2",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/c0rntwlfy1p9dskwxr2d"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -11409,7 +11739,13 @@
     "fechaLanzamiento": "2026-10-29",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/4/40/Demon_Slayer_Kimetsu_no_Yaiba_%E2%80%93_The_Hinokami_Chronicles_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/nswitch_demonslayerkimetsunoyaibathehinokamichronicles2/DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/nswitch_demonslayerkimetsunoyaibathehinokamichronicles2/DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/nswitch_demonslayerkimetsunoyaibathehinokamichronicles2/DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/nswitch_demonslayerkimetsunoyaibathehinokamichronicles2/DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/nswitch_demonslayerkimetsunoyaibathehinokamichronicles2/DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_05.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -11688,7 +12024,14 @@
     "fechaLanzamiento": "2026-11-10",
     "estado": "Disponible",
     "portada": "https://upload.wikimedia.org/wikipedia/en/a/aa/Just_Dance_Decades_of_Hits_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/nswitch2_justdancedecadesofhitsnintendoswitch2edition/JustDanceDecadesOfHitsNintendoSwitch2Edition_06.jpg"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -12015,8 +12358,15 @@
     "editor": "Room6",
     "fechaLanzamiento": "2026-11-19",
     "estado": "Disponible",
-    "portada": null,
-    "capturas": [],
+    "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oovfpdo7amimmljoqfum",
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/zkwhsmrvtwe8xy0ijgkn",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/cbkruafgzwiijnqlhvog",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/q4v84cwphvfaerxevbfv",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/m6lvb6fodpnyum6dhpc9",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/lqg7jpiqjrhvfjenzjro",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/vgqr5v7qthinvfa9pq9o"
+    ],
     "mejoras": [
       "Versión nativa para Nintendo Switch 2",
       "Mejoras técnicas de resolución y rendimiento"
@@ -13329,7 +13679,11 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/1x1_NSwitch2_Cyberpunk2077UE_image500w.jpg",
     "capturas": [
-      "https://upload.wikimedia.org/wikipedia/en/8/88/Cyberpunk_2077_gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/nswitch2_cyberpunk2077ultimateedition/Cyberpunk2077UltimateEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/nswitch2_cyberpunk2077ultimateedition/Cyberpunk2077UltimateEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/nswitch2_cyberpunk2077ultimateedition/Cyberpunk2077UltimateEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/nswitch2_cyberpunk2077ultimateedition/Cyberpunk2077UltimateEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/nswitch2_cyberpunk2077ultimateedition/Cyberpunk2077UltimateEdition_05.jpg"
     ],
     "nsuid": "70010000095548",
     "precios": {
@@ -13428,7 +13782,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/1x1_NSwitch2_EldenRing_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/16x9_EldenRingTarnishedEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/nswitch2_eldenringtarnishededition/EldenRingTarnishedEdition_06.jpg"
     ],
     "nsuid": "70010000097553",
     "precios": {
@@ -13786,7 +14145,14 @@
     "fechaLanzamiento": "2025-06-05",
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/1x1_NSwitch2_HitmanWolrdOfAssass_image500w.jpg",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/nswitch2_hitmanworldofassassinationsignatureedition_1/HitmanWorldOfAssassinationSignatureEdition_06.jpg"
+    ],
     "nsuid": "70010000095781",
     "precios": {
       "nuevo": {
@@ -13962,7 +14328,14 @@
     "fechaLanzamiento": "2025-07-25",
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/1x1_WildHeartsS_image500w.jpg",
-    "capturas": [],
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/nswitch2_wildheartss/WildHeartsS_06.jpg"
+    ],
     "nsuid": "70010000097420",
     "precios": {
       "nuevo": {
@@ -14904,7 +15277,10 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/1x1_StarWarsOutlawsGoldEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/16x9_StarWarsOutlawsGoldEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/nswitch2_starwarsoutlawsgoldedition/StarWarsOutlawsGoldEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/nswitch2_starwarsoutlawsgoldedition/StarWarsOutlawsGoldEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/nswitch2_starwarsoutlawsgoldedition/StarWarsOutlawsGoldEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/starwarsoutlawsgoldedition/nswitch2_starwarsoutlawsgoldedition/StarWarsOutlawsGoldEdition_04.jpg"
     ],
     "nsuid": "70010000095791",
     "precios": {
@@ -15211,7 +15587,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/1x1_Disgaea7Complete_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/16x9_Disgaea7Complete_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/nswitch2_disgaea7complete/Disgaea7Complete_06.jpg"
     ],
     "nsuid": "70010000098920",
     "precios": {
@@ -15381,7 +15762,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/1x1_FarmingSimulatorSignatureEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/16x9_FarmingSimulatorSignatureEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/nswitch2_farmingsimulatorsignatureedition/FarmingSimulatorSignatureEdition_06.jpg"
     ],
     "nsuid": "70010000099921",
     "precios": {
@@ -15447,7 +15833,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/1x1_LittleNightmaresEnhancedEditionCompleteEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/16x9_LittleNightmaresEnhancedEditionCompleteEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresenhancededitioncompleteedition/nswitch2_littlenightmaresenhancededitioncompleteedition/LittleNightmaresEnhancedEditionCompleteEdition_06.jpg"
     ],
     "nsuid": "70010000095786",
     "precios": {
@@ -16578,7 +16969,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/1x1_TheElderScrollsVSkyrimAnniversaryEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/16x9_TheElderScrollsVSkyrimAnniversaryEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/nswitch2_theelderscrollsvskyrimanniversaryedition/TheElderScrollsVSkyrimAnniversaryEdition_06.jpg"
     ],
     "nsuid": "70010000103194",
     "precios": {
@@ -17405,7 +17801,10 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/1x1_Fallout4AnniversaryEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/16x9_Fallout4AnniversaryEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/nswitch2_fallout4anniversaryedition/Fallout4AnniversaryEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/nswitch2_fallout4anniversaryedition/Fallout4AnniversaryEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/nswitch2_fallout4anniversaryedition/Fallout4AnniversaryEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/nswitch2_fallout4anniversaryedition/Fallout4AnniversaryEdition_06.jpg"
     ],
     "nsuid": "70010000101068",
     "precios": {
@@ -17866,7 +18265,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/1x1_GranblueFantasyRelinkEndlessRagnarok_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/16x9_GranblueFantasyRelinkEndlessRagnarok_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_ESes_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/nswitch2_granbluefantasyrelinkendlessragnarok/GranblueFantasyRelinkEndlessRagnarok_06.jpg"
     ],
     "nsuid": "70010000112255",
     "precios": {
@@ -18712,7 +19116,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/1x1_TalesOfAriseBeyondTheDawnEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/16x9_TalesOfAriseBeyondTheDawnEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesofarisebeyondthedawnedition/nswitch2_talesofarisebeyondthedawnedition/TalesOfAriseBeyondTheDawnEdition_06.jpg"
     ],
     "nsuid": "70010000111759",
     "precios": {
@@ -19396,7 +19805,10 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/1x1_DragonQuestXiSEchoesOfAnElusiveAgeDE_ES_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/16x9_DragonQuestXiSEchoesOfAnElusiveAgeDE_ES_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/nswitch2_dragonquestxisechoesofanelusiveagede/DragonQuestXiSEchoesOfAnElusiveAgeDE_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/nswitch2_dragonquestxisechoesofanelusiveagede/DragonQuestXiSEchoesOfAnElusiveAgeDE_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/nswitch2_dragonquestxisechoesofanelusiveagede/DragonQuestXiSEchoesOfAnElusiveAgeDE_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/nswitch2_dragonquestxisechoesofanelusiveagede/DragonQuestXiSEchoesOfAnElusiveAgeDE_04.jpg"
     ],
     "nsuid": "70010000097771",
     "precios": {
@@ -19651,7 +20063,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/1x1_LiesOfPCompleteEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/16x9_LiesOfPCompleteEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/nswitch2_liesofpcompleteedition/LiesOfPCompleteEdition_06.jpg"
     ],
     "nsuid": "70010000103578",
     "precios": {
@@ -19757,7 +20174,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/1x1_DevilMayCry5DevilHunterEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/16x9_DevilMayCry5DevilHunterEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/nswitch2_devilmaycry5devilhunteredition/DevilMayCry5DevilHunterEdition_06.jpg"
     ],
     "nsuid": "70010000124777",
     "precios": {
@@ -19822,7 +20244,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/1x1_LittleNightmaresIIEnhancedEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/16x9_LittleNightmaresIIEnhancedEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/littlenightmaresiienhancededition/nswitch2_littlenightmaresiienhancededition/LittleNightmaresIIEnhancedEdition_06.jpg"
     ],
     "nsuid": "70010000120611",
     "precios": {
@@ -20077,7 +20504,10 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/1x1_DragonsDogma2DarkArisen_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/16x9_DragonsDogma2DarkArisen_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/nswitch2_dragonsdogma2darkarisen/DragonsDogma2DarkArisen_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/nswitch2_dragonsdogma2darkarisen/DragonsDogma2DarkArisen_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/nswitch2_dragonsdogma2darkarisen/DragonsDogma2DarkArisen_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/nswitch2_dragonsdogma2darkarisen/DragonsDogma2DarkArisen_06_ES.jpg"
     ],
     "nsuid": "70010000118032",
     "precios": {
@@ -20762,7 +21192,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/1x1_StellarBladeCompleteEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/16x9_StellarBladeCompleteEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/stellarbladecompleteedition/nswitch2_stellarbladecompleteedition/StellarBladeCompleteEdition_06.jpg"
     ],
     "nsuid": "70010000123389",
     "precios": {
@@ -20845,7 +21280,11 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/1x1_ResidentEvil2DeluxeEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/16x9_ResidentEvil2DeluxeEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/nswitch2_residentevil2deluxeedition/ResidentEvil2DeluxeEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/nswitch2_residentevil2deluxeedition/ResidentEvil2DeluxeEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/nswitch2_residentevil2deluxeedition/ResidentEvil2DeluxeEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/nswitch2_residentevil2deluxeedition/ResidentEvil2DeluxeEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil2deluxeedition/nswitch2_residentevil2deluxeedition/ResidentEvil2DeluxeEdition_06.jpg"
     ],
     "nsuid": "70010000114443",
     "precios": {
@@ -20996,7 +21435,10 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/1x1_ResidentEvil4GoldEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/16x9_ResidentEvil4GoldEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/nswitch2_residentevil4goldedition/ResidentEvil4GoldEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/nswitch2_residentevil4goldedition/ResidentEvil4GoldEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/nswitch2_residentevil4goldedition/ResidentEvil4GoldEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/residentevil4goldedition/nswitch2_residentevil4goldedition/ResidentEvil4GoldEdition_06.jpg"
     ],
     "nsuid": "70010000122498",
     "precios": {
@@ -21536,7 +21978,12 @@
     "estado": "Disponible",
     "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rxvnwbdxlwjo5sjwjmzu",
     "capturas": [
-      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qgfpsfnmbd51u3qwwdou"
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/hnfn4kmddw21izkq6wwm",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/be5lwxnsg3vjggzml7qf",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/as2nb4qggjn7wi95g5fh",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/tb7flagtg3vemdpklvhf",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/hoefjwxnxtmzlom8fslz",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/e8l90euiezlnpywbfibw"
     ],
     "nsuid": "70010000118152",
     "precios": {
@@ -21913,7 +22360,12 @@
     "estado": "Disponible",
     "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/osicaj9vwyy20yprsuqj",
     "capturas": [
-      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wt2v4yq1tg6xcbjiwddz"
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/bjns2nzc4yqn3qn5cq9d",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/eujpwoazubwasua96q6g",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/pebatgda0791jcg9mwpc",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/l7zeh7khwsytzs4bmsav",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/hxcqs07wphtwirr4t1ch",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/c5h7mjrwg0egjzu4uea8"
     ],
     "nsuid": "70010000114728",
     "precios": {
@@ -23386,7 +23838,12 @@
     "estado": "Disponible",
     "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/n5uu1ebyybcctrdnpovq",
     "capturas": [
-      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pbtmsxaavzwcxbzaetdm"
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/n66tyl95drgeik59h6zi",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/pt8wifmyvghkhzzn4y1e",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/ksmvui7jjcsq57ygykw0",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/upkp5qcthoqbiymtiefj",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/nwgmh9rmmgetfum9vd8w",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/dieal7108mh3b0xedu6h"
     ],
     "nsuid": "70010000101622",
     "precios": {
@@ -23639,7 +24096,12 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/1x1_MarvelsGuardiansOfTheGalaxyEncoreEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/16x9_MarvelsGuardiansOfTheGalaxyEncoreEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_05.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/marvelsguardiansofthegalaxyencoreedition/nswitch2_marvelsguardiansofthegalaxyencoreedition/MarvelsGuardiansOfTheGalaxyEncoreEdition_06.jpg"
     ],
     "nsuid": "70010000119218",
     "precios": {
@@ -23842,7 +24304,11 @@
     "estado": "Disponible",
     "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/1x1_WoLongFallenDynastyCompleteEdition_image500w.jpg",
     "capturas": [
-      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/16x9_WoLongFallenDynastyCompleteEdition_image500w.jpg"
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/nswitch2_wolongfallendynastycompleteedition/WoLongFallenDynastyCompleteEdition_01.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/nswitch2_wolongfallendynastycompleteedition/WoLongFallenDynastyCompleteEdition_02.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/nswitch2_wolongfallendynastycompleteedition/WoLongFallenDynastyCompleteEdition_03.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/nswitch2_wolongfallendynastycompleteedition/WoLongFallenDynastyCompleteEdition_04.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/nswitch2_wolongfallendynastycompleteedition/WoLongFallenDynastyCompleteEdition_05.jpg"
     ],
     "nsuid": "70010000129264",
     "precios": {
@@ -24513,7 +24979,12 @@
     "estado": "Disponible",
     "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dds5gshg6mvprxyykpjx",
     "capturas": [
-      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lixs1kgtwdwofuzkw30w"
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/w8lhau0h0sppe866walz",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/cpy8pbxnevhzi8dd09rs",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/n2bxxaotuf61gbl90vhd",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/a0wv4s903ibjcighxbzw",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/i1w1kfavskjqbhcaql1l",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/pxl16klthxeevlkszgcf"
     ],
     "nsuid": "70010000125001",
     "precios": {
@@ -24656,7 +25127,12 @@
     "estado": "Disponible",
     "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zne8g74zy0mg5wtdwulo",
     "capturas": [
-      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/g0c8hovypvhodxhgjnei"
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/qcoxbnzkkhk369anerso",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/zqr3eb1gboichw4edegy",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/piqnpjtd2k214v7o2w17",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/da8bfnl72j06iev923og",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/yubnlqkkoeqpcw1ioefu",
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto/chibmn2jwpesxflafuwa"
     ],
     "nsuid": "70010000104365",
     "precios": {
