@@ -203,7 +203,7 @@ export function GameDetail({ juego, lista }: Props) {
                 ['Lanzamiento', textoFecha(juego)],
                 ['Tipo', juego.tipo],
                 ['Estado', juego.estado],
-              ].map(([k, v]) => (
+              ].filter(([, v]) => v).map(([k, v]) => (
                 <div key={k} className="flex justify-between gap-4 py-3.5 text-sm">
                   <dt className="text-zinc-500 dark:text-zinc-400">{k}</dt>
                   <dd className="text-right font-medium">{v}</dd>

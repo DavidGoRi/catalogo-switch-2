@@ -12,6 +12,8 @@ import { useTema } from './hooks/useTema'
 import { filtrarJuegos, generos, juegos } from './lib/games'
 
 const exclusivos = juegos.filter(j => j.tipo === 'Exclusivo').length
+const ediciones = juegos.filter(j => j.tipo === 'Switch 2 Edition').length
+const multiplataforma = juegos.filter(j => j.tipo === 'Multiplataforma').length
 
 export default function App() {
   const { id } = useParams()
@@ -45,7 +47,8 @@ export default function App() {
           visibles={visibles.length}
           total={juegos.length}
           exclusivos={exclusivos}
-          ediciones={juegos.length - exclusivos}
+          ediciones={ediciones}
+          multiplataforma={multiplataforma}
           tema={tema}
           alternarTema={alternar}
         />

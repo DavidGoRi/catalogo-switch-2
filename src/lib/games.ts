@@ -1,6 +1,6 @@
 import datos from '../data/games.json'
 
-export type TipoJuego = 'Exclusivo' | 'Switch 2 Edition'
+export type TipoJuego = 'Exclusivo' | 'Switch 2 Edition' | 'Multiplataforma'
 export type EstadoJuego = 'Disponible' | 'Próximamente'
 
 export interface Oferta {
@@ -48,6 +48,8 @@ export interface Juego {
   portada: string | null
   capturas: string[]
   mejoras?: string[]
+  /** Identificador del juego en la eShop (los añadidos automáticamente lo llevan). */
+  nsuid?: string
   precios?: Precios
 }
 
@@ -56,7 +58,7 @@ export const juegos = datos as Juego[]
 export const generos = [...new Set(juegos.flatMap(j => j.generos))].sort((a, b) => a.localeCompare(b, 'es'))
 
 export type Orden = 'fecha' | 'alfabetico' | 'genero' | 'precio-nuevo' | 'precio-usado'
-export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones'
+export type FiltroTipo = 'todos' | 'exclusivos' | 'ediciones' | 'multiplataforma'
 export type FiltroEstado = 'todos' | 'disponible' | 'proximamente'
 
 export interface Filtros {
@@ -106,6 +108,7 @@ export function filtrarJuegos(lista: Juego[], f: Filtros): Juego[] {
     if (q && !normalizar(j.titulo).includes(q)) return false
     if (f.tipo === 'exclusivos' && j.tipo !== 'Exclusivo') return false
     if (f.tipo === 'ediciones' && j.tipo !== 'Switch 2 Edition') return false
+    if (f.tipo === 'multiplataforma' && j.tipo !== 'Multiplataforma') return false
     if (f.estado === 'disponible' && j.estado !== 'Disponible') return false
     if (f.estado === 'proximamente' && j.estado !== 'Próximamente') return false
     if (f.generos.length && !f.generos.every(g => j.generos.includes(g))) return false

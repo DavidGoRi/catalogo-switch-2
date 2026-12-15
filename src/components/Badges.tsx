@@ -2,15 +2,18 @@ import type { EstadoJuego, TipoJuego } from '../lib/games'
 
 export function TypeBadge({ tipo, className = '' }: { tipo: TipoJuego; className?: string }) {
   const exclusivo = tipo === 'Exclusivo'
+  const multi = tipo === 'Multiplataforma'
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide shadow-sm ${
         exclusivo
           ? 'bg-rojo text-white'
-          : 'bg-white/90 text-zinc-900 ring-1 ring-zinc-900/10 dark:bg-zinc-900/90 dark:text-zinc-100 dark:ring-white/15'
+          : multi
+            ? 'bg-sky-600 text-white'
+            : 'bg-white/90 text-zinc-900 ring-1 ring-zinc-900/10 dark:bg-zinc-900/90 dark:text-zinc-100 dark:ring-white/15'
       } ${className}`}
     >
-      {exclusivo ? 'Exclusivo' : 'Switch 2 Edition'}
+      {tipo}
     </span>
   )
 }

@@ -262,7 +262,7 @@ FUENTES.eshop = async juegos => {
   anotar(tienda, 'ok', `${docs.length} fichas de Switch 2 en el catálogo de Nintendo España`)
   const elegidos = {}
   for (const j of juegos) {
-    const doc = docs.find(x => x.nsuid_txt?.length && esElJuego(j, x.title + ' switch 2') &&
+    const doc = (j.nsuid && docs.find(x => x.nsuid_txt?.includes(j.nsuid))) || docs.find(x => x.nsuid_txt?.length && esElJuego(j, x.title + ' switch 2') &&
       (j.tipo === 'Switch 2 Edition') === /switch 2 edition|definitive edition/.test(norm(x.title)))
     if (doc) elegidos[j.id] = doc
   }
@@ -329,12 +329,13 @@ function fuenteSitemap({ tienda, sitemaps, filtroUrl, usadoSi }) {
   }
 }
 
-FUENTES.game = fuenteSitemap({
+const SITEMAP_GAME = {
   tienda: 'GAME',
   sitemaps: async () => ['https://www.game.es/sitemap/sitemap_productos.xml'],
   filtroUrl: u => /switch-?2/i.test(u),
   usadoSi: u => /seminuevo/i.test(u),
-})
+}
+FUENTES.game = fuenteSitemap(SITEMAP_GAME)
 // GAME nombra muchas fichas seminuevas sin "switch 2" en la URL: se añaden las que coinciden con el título
 const fuenteGameBase = FUENTES.game
 FUENTES.game = async juegos => {
@@ -353,23 +354,26 @@ FUENTES.game = async juegos => {
   return res
 }
 
-FUENTES.xtralife = fuenteSitemap({
+const SITEMAP_XTRALIFE = {
   tienda: 'Xtralife',
   sitemaps: async () => [1, 2, 3, 4, 5, 6].map(i => `https://static.xtralife.com/sitemapproducts-${i}.xml`),
   filtroUrl: u => /switch-?2/i.test(u),
-})
+}
+FUENTES.xtralife = fuenteSitemap(SITEMAP_XTRALIFE)
 
-FUENTES.mediamarkt = fuenteSitemap({
+const SITEMAP_MEDIAMARKT = {
   tienda: 'MediaMarkt',
   sitemaps: async () => (await sitemap('https://www.mediamarkt.es/sitemaps/sitemap-index.xml')).filter(u => /productdetailspages/.test(u)),
   filtroUrl: u => /_(juego-)?nintendo-switch-2-/i.test(u),
-})
+}
+FUENTES.mediamarkt = fuenteSitemap(SITEMAP_MEDIAMARKT)
 
-FUENTES.elcorteingles = fuenteSitemap({
+const SITEMAP_ECI = {
   tienda: 'El Corte Inglés',
   sitemaps: async () => ['https://www.elcorteingles.es/sgfm/statics-front/front-msh3-eci-es/contents/sitemap-variants/videojuegos_products.xml.gz'],
   filtroUrl: u => /nintendo-switch-2/i.test(u),
-})
+}
+FUENTES.elcorteingles = fuenteSitemap(SITEMAP_ECI)
 
 /** Mediana de los anuncios razonables (descarta extremos). */
 function medianaRazonable(anuncios, referencia) {
@@ -446,7 +450,82 @@ async function sondas() {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Catálogo: añade los juegos nativos de Switch 2 con edición física que aún no están
+const GENEROS_ESHOP = {
+  'Acción': 'Acción', 'Aventura': 'Aventura', 'Arcade': 'Acción', 'Estrategia': 'Estrategia', 'Tablero': 'Cartas y tablero',
+  'Rol (RPG)': 'Rol', 'Disparos (Shooter)': 'Disparos', 'Plataformas': 'Plataformas', 'Lucha': 'Lucha', 'Deportes': 'Deportes',
+  'Carreras': 'Carreras', 'Simulación': 'Simulación', 'Puzle': 'Puzles', 'Fiesta': 'Party', 'Música': 'Ritmo',
+}
+const limpiarTitulo = t => t.replace(/[®™©]/g, '').replace(/[\s\u3000]+/g, ' ').replace(/\s+Edición Estándar$/i, '').trim()
+const slugId = t => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const partes = t => fichas(partesNombre(t).base.replace(/\b(nintendo )?(switch 2|switch2)\b/gi, ' ')).join(' ')
+
+async function nuevosJuegosFisicos(catalogo) {
+  let docs
+  try {
+    const d = await pedir('https://searching.nintendo-europe.com/es/select?' + new URLSearchParams({
+      q: '*', fq: 'type:GAME AND system_type:nintendoswitch2', wt: 'json', rows: '3000',
+      fl: 'title,nsuid_txt,playable_on_txt,publisher,pretty_game_categories_txt,dates_released_dts,pretty_date_s,image_url_sq_s,image_url_h16x9_s,pretty_agerating_s',
+    }), { json: true })
+    docs = d?.response?.docs ?? []
+  } catch (e) { console.log('[catálogo] no se pudo leer la eShop:', e.message); return }
+
+  // Fichas de Switch 2 en las tiendas físicas (las mismas que se usan para los precios)
+  const fichasTienda = []
+  for (const cfg of [SITEMAP_GAME, SITEMAP_XTRALIFE, SITEMAP_MEDIAMARKT, SITEMAP_ECI]) {
+    try {
+      for (const s of await cfg.sitemaps()) fichasTienda.push(...(await sitemap(s)).filter(cfg.filtroUrl).filter(u => !cfg.usadoSi?.(u)))
+    } catch (e) { console.log(`[catálogo] ${cfg.tienda}: ${e.message}`) }
+  }
+  const slugs = [...new Set(fichasTienda)].map(u => decodeURIComponent(new URL(u).pathname).replace(/[-_/]/g, ' '))
+
+  const conocidos = new Set(catalogo.flatMap(j => [j.titulo, ...(j.alias ?? [])].map(partes)))
+  const nsuids = new Set(catalogo.map(j => j.nsuid).filter(Boolean))
+  const ids = new Set(catalogo.map(j => j.id))
+  const añadidos = []
+  for (const d of docs) {
+    const nsuid = (d.nsuid_txt ?? []).find(n => n.startsWith('7001'))
+    if (!nsuid || nsuids.has(nsuid)) continue
+    if ((d.playable_on_txt ?? []).includes('HAC')) continue // juego de Switch 1 (o su Switch 2 Edition)
+    const titulo = limpiarTitulo(d.title)
+    if (/\b(upgrade|mejora|switch 2 edition)\b/i.test(titulo)) continue
+    const clave = partes(titulo)
+    if (!clave || conocidos.has(clave)) continue
+    const juego = { id: slugId(titulo), titulo }
+    if (catalogo.some(j => esElJuego(j, titulo + ' switch 2'))) continue
+    // Solo los que tienen edición física: alguna tienda tiene ficha del juego en Switch 2
+    if (!slugs.some(s => esElJuego(juego, s))) continue
+
+    const fecha = d.dates_released_dts?.[0]?.slice(0, 10)
+    const soloAño = /^\d{4}$/.test(d.pretty_date_s ?? '')
+    const fechaValida = fecha && !soloAño && !fecha.startsWith('2099') ? fecha : null
+    const generos = [...new Set((d.pretty_game_categories_txt ?? []).map(g => GENEROS_ESHOP[g]).filter(Boolean))].slice(0, 3)
+    let id = juego.id
+    for (let i = 2; ids.has(id); i++) id = `${juego.id}-${i}`
+    ids.add(id); conocidos.add(clave); nsuids.add(nsuid)
+    const nuevo = {
+      id, titulo, tipo: 'Multiplataforma',
+      generos: generos.length ? generos : ['Acción'],
+      descripcion: `Versión para Nintendo Switch 2${d.publisher ? ` publicada por ${d.publisher.trim()}` : ''}${generos.length ? `. Género: ${generos.join(', ').toLowerCase()}` : ''}${d.pretty_agerating_s ? `. Clasificación ${d.pretty_agerating_s}` : ''}. Tiene edición física en tiendas españolas.`,
+      desarrollador: '',
+      editor: d.publisher?.trim() ?? '',
+      fechaLanzamiento: fechaValida,
+      ...(fechaValida ? {} : { ventanaLanzamiento: soloAño ? d.pretty_date_s : 'Por anunciar' }),
+      estado: fechaValida && fechaValida <= HOY ? 'Disponible' : 'Próximamente',
+      portada: d.image_url_sq_s ?? null,
+      capturas: d.image_url_h16x9_s ? [d.image_url_h16x9_s] : [],
+      nsuid,
+    }
+    catalogo.push(nuevo); añadidos.push(titulo)
+  }
+  // Los que estaban como "Próximamente" y ya han salido
+  for (const j of catalogo) if (j.estado === 'Próximamente' && j.fechaLanzamiento && j.fechaLanzamiento <= HOY) j.estado = 'Disponible'
+  console.log(`[catálogo] ${añadidos.length} juegos físicos de Switch 2 añadidos${añadidos.length ? ': ' + añadidos.join(', ') : ''}\n`)
+}
+
+// ---------------------------------------------------------------------------------------------
 const juegosTodos = JSON.parse(readFileSync(RUTA_JSON, 'utf8'))
+if (!SOLO_ID && !SOLO_FUENTES && !args.includes('--sin-catalogo')) await nuevosJuegosFisicos(juegosTodos)
 const juegos = SOLO_ID ? juegosTodos.filter(j => j.id === SOLO_ID) : juegosTodos
 const fuentesActivas = Object.keys(FUENTES).filter(f => !SOLO_FUENTES || SOLO_FUENTES.includes(f))
 const NOMBRE_TIENDA = { eshop: ['eShop Nintendo'], game: ['GAME', 'GAME (seminuevo)'], xtralife: ['Xtralife'], mediamarkt: ['MediaMarkt'], elcorteingles: ['El Corte Inglés'], wallapop: ['Wallapop'], ebay: ['eBay.es'] }
@@ -519,7 +598,8 @@ for (const j of juegos) {
   for (const o of ofertas.filter(o => !razonable(o))) console.log(`[descartado] ${j.id}: ${o.tienda} ${o.precio} € (${o.url})`)
   // Deduplica por URL
   const vistas = new Set()
-  const unicas = ofertas.filter(razonable).filter(o => !vistas.has(o.url + o.tienda + o.tipo) && vistas.add(o.url + o.tienda + o.tipo))
+  // Una fila por ficha y vendedor; y si la misma tienda repite precio en otra ficha, solo una
+  const unicas = ofertas.filter(razonable).filter(o => { const k1 = o.url + o.tienda + o.tipo, k2 = o.tienda + o.tipo + o.precio; if (vistas.has(k1) || vistas.has(k2)) return false; vistas.add(k1); vistas.add(k2); return true })
   const mejor = (tipo, campo = 'precio') => {
     const l = unicas.filter(o => o.tipo === tipo).sort((a, b) => a[campo] - b[campo] || (a.desactualizado ? 1 : -1))
     return l[0] ?? null

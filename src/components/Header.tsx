@@ -21,11 +21,12 @@ interface Props {
   total: number
   exclusivos: number
   ediciones: number
+  multiplataforma: number
   tema: Tema
   alternarTema: () => void
 }
 
-export function Header({ visibles, total, exclusivos, ediciones, tema, alternarTema }: Props) {
+export function Header({ visibles, total, exclusivos, ediciones, multiplataforma, tema, alternarTema }: Props) {
   return (
     <header className="flex flex-col gap-6 pt-8 sm:pt-12">
       <div className="flex items-start justify-between gap-4">
@@ -36,7 +37,7 @@ export function Header({ visibles, total, exclusivos, ediciones, tema, alternarT
         >
           <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-rojo/30 bg-rojo/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider texto-acento">
             <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-rojo" />
-            Exclusivos y Switch 2 Edition
+            Exclusivos, Switch 2 Edition y multiplataforma
           </p>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
             Catálogo <span className="texto-acento">Nintendo Switch 2</span>
@@ -54,7 +55,7 @@ export function Header({ visibles, total, exclusivos, ediciones, tema, alternarT
         <strong className="text-zinc-900 dark:text-white">
           <Contador valor={visibles} />
         </strong>{' '}
-        {visibles === total ? 'juegos' : `de ${total} juegos`} · {exclusivos} exclusivos y {ediciones} ediciones Switch 2 Edition en el catálogo
+        {visibles === total ? 'juegos' : `de ${total} juegos`} · {exclusivos} exclusivos, {ediciones} Switch 2 Edition y {multiplataforma} multiplataforma en el catálogo
       </motion.p>
     </header>
   )
