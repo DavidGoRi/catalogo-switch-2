@@ -189,9 +189,9 @@
         "url": "https://www.amazon.es/Donkey-Kong-Bananza-Switch-2/dp/B0F2N91DQ8/ref=gamingstoreuk-deals?sr=1-9-967ec381-7c59-47b0-b66a-4be2a4ef940d"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 54.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1334751487"
+        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1327021075"
       },
       "digital": {
         "precio": 69.99,
@@ -213,6 +213,15 @@
           "precio": 69.99,
           "url": "https://www.game.es/donkey-kong-bananza-switch-2/259550",
           "nombre": "Donkey Kong Bananza - Switch 2",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847",
+          "nombre": "Donkey Kong Bananza Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -242,10 +251,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1334751487",
+          "precio": 54.5,
+          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1327021075",
           "anuncios": 18,
-          "nota": "mediana de 18 anuncios; enlace al más cercano (55 €)",
+          "nota": "mediana de 18 anuncios; enlace al más cercano (54 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -265,8 +274,8 @@
           "desde": "2026-12-15T19:05Z"
         },
         "usado": {
-          "precio": 55,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 54.5,
+          "fecha": "2026-12-15T21:03Z",
           "desde": "2026-12-15T19:05Z"
         },
         "digital": {
@@ -594,7 +603,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38.9,
+        "minimo": 39.4,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
       },
@@ -630,10 +639,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38.9,
+          "precio": 39.4,
           "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (38.9 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (38.9 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -898,6 +907,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 74.9,
@@ -1038,9 +1056,9 @@
         "url": "https://www.game.es/yoshi-and-the-mysterious-book-switch-2/263747"
       },
       "usado": {
-        "minimo": 50,
+        "minimo": 50.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-nintendo-switch-2-1331993587"
+        "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-nintendo-switch-2-1330229681"
       },
       "digital": {
         "precio": 59.99,
@@ -1066,10 +1084,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 50,
-          "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-nintendo-switch-2-1331993587",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
+          "precio": 50.45,
+          "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-nintendo-switch-2-1330229681",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (50.9 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -1119,12 +1137,26 @@
     "capturas": [],
     "precios": {
       "nuevo": null,
-      "usado": null,
+      "usado": {
+        "minimo": 32.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/efootball-kick-off-para-nintendo-switch-2-1335052677"
+      },
       "digital": {
         "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/eFootball-Kick-Off--3060035.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 32.5,
+          "url": "https://es.wallapop.com/item/efootball-kick-off-para-nintendo-switch-2-1335052677",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (30 €)",
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -1135,6 +1167,11 @@
       },
       "actualizado": "2026-12-15",
       "minimos": {
+        "usado": {
+          "precio": 32.5,
+          "fecha": "2026-12-15T21:03Z",
+          "desde": "2026-12-15T21:03Z"
+        },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:05Z",
@@ -1538,8 +1575,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1332946789",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -1725,9 +1762,9 @@
         "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627"
       },
       "usado": {
-        "minimo": 57,
+        "minimo": 59.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334126973"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334734821"
       },
       "digital": {
         "precio": 59.99,
@@ -1761,10 +1798,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334126973",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (57 €)",
+          "precio": 59.95,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334734821",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (59.95 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -2270,8 +2307,8 @@
           "tipo": "usado",
           "precio": 60,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1329917901",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (60 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -2453,6 +2490,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME (seminuevo)",
+          "tipo": "usado",
+          "precio": 54.99,
+          "url": "https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-seminuevo-nintendo-switch-2/253560",
+          "nombre": "Kirby y la Tierra Olvidada - NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 63,
@@ -2527,6 +2573,15 @@
         "precioMejora": 19.99
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/super-mario-party-jamboree-nsw2-edition-nintendo-switch-2/243848",
+          "nombre": "Super Mario Party Jamboree - NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "Xtralife",
           "tipo": "nuevo",
@@ -2632,7 +2687,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1334375843"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335049567"
       },
       "digital": {
         "precio": 69.99,
@@ -2668,7 +2723,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1334375843",
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335049567",
           "anuncios": 20,
           "nota": "mediana de 20 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-15"
@@ -2761,6 +2816,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/metroid-prime-4-beyond-nintendo-switch-2/251056",
+          "nombre": "Metroid Prime 4 Beyond Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 59.99,
@@ -2771,18 +2835,17 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 62.9,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html",
-          "nombre": "Nintendo Switch 2 Metroid Prime 4: Beyond",
+          "precio": 59.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
+          "nombre": "Nintendo Switch 2 Metroid Prime 4 Beyond",
           "consultado": "2026-12-15"
         },
         {
-          "tienda": "MediaMarkt · vendido por MS2 Digital",
+          "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 70.27,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
-          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 METROID PRIME 4: BEYOND-NINTENDO SWITCH, Acción",
-          "nota": "vendedor externo del marketplace",
+          "precio": 62.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html",
+          "nombre": "Nintendo Switch 2 Metroid Prime 4: Beyond",
           "consultado": "2026-12-15"
         },
         {
@@ -2886,6 +2949,15 @@
           "precio": 59.95,
           "url": "https://www.xtralife.com/producto/animal-crossing-new-horizons-switch-2-edition/107626",
           "nombre": "Animal Crossing New Horizons - Switch 2 Edition",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/animal-crossing-new-horizons-nsw2-edition-nintendo-switch-2/253264",
+          "nombre": "Animal Crossing New Horizons NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -3181,6 +3253,15 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/xenoblade-chronicles-definitive-edition-nsw2-edition-nintendo-switch-2/268610",
+          "nombre": "Xenoblade Chronicles Definitive Edition - NSW2 Edition",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt · vendido por Bricoymas",
           "tipo": "nuevo",
           "precio": 82.61,
@@ -3350,6 +3431,15 @@
         "precioMejora": 4.99
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/xenoblade-chronicles-x-definitive-edition-nsw2-edition-nintendo-switch-2/268608",
+          "nombre": "Xenoblade Chronicles X Definitive Edition NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -5300,7 +5390,17 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sonic-Racing-CrossWorlds-Nintendo-Switch-2-Edition-2979727.html",
         "precioMejora": 1
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-sonic-racing-crossworlds-nintendo-switch-2-edition-1618506.html",
+          "nombre": "Nintendo Switch 2 Sonic Racing CrossWorlds (Nintendo Switch 2 Edition)",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -7114,6 +7214,15 @@
       },
       "ofertas": [
         {
+          "tienda": "Xtralife",
+          "tipo": "nuevo",
+          "precio": 36.95,
+          "url": "https://www.xtralife.com/producto/human-fall-flat-nintendo-switch-2-edition/112419",
+          "nombre": "Human Fall Flat – Nintendo Switch 2 Edition",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 39.99,
@@ -8437,6 +8546,15 @@
       },
       "ofertas": [
         {
+          "tienda": "Xtralife",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.xtralife.com/producto/citizen-sleeper-2-starward-vector-nintendo-switch-2-edition/112472",
+          "nombre": "Citizen Sleeper 2: Starward Vector - Nintendo Switch 2 Edition",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 49.99,
@@ -8615,6 +8733,15 @@
         "precioMejora": 5
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 44.99,
+          "url": "https://www.game.es/moonlight-peaks-nintendo-switch-2-edition/268607",
+          "nombre": "Moonlight Peaks Nintendo Switch 2 Edition",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -10020,6 +10147,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/absolum-nintendo-switch-2/260175",
+          "nombre": "Absolum Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
@@ -11950,6 +12086,15 @@
       "digital": null,
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-ravenswatch-1676926.html",
+          "nombre": "Nintendo Switch 2 Ravenswatch",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 49.9,
@@ -12979,6 +13124,15 @@
           "url": "https://www.xtralife.com/producto/raidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition/104021",
           "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
           "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
+          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
         }
       ],
       "digitalOferta": {
@@ -13124,8 +13278,8 @@
           "tipo": "usado",
           "precio": 32,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1327699378",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (32 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (32 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -13293,6 +13447,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ELDEN-RING-Tarnished-Edition-2791969.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/270332",
+          "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -13717,6 +13880,15 @@
           "precio": 39.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200045045-hogwarts-legacy-nintendo-switch-2/",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/245485",
+          "nombre": "Hogwarts Legacy Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -14280,7 +14452,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1331572579"
+        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1335048580"
       },
       "digital": {
         "precio": 69.99,
@@ -14315,9 +14487,9 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1331572579",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (40 €)",
+          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1335048580",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -14833,9 +15005,9 @@
     "nsuid": "70010000100073",
     "precios": {
       "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200048337-cronos-the-new-dawn-nintendo-switch-2/"
+        "minimo": 27.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-cronos-the-new-dawn-terror-161453398.html"
       },
       "usado": {
         "minimo": 30,
@@ -14848,6 +15020,14 @@
       },
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 27.9,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-cronos-the-new-dawn-terror-161453398.html",
+          "nombre": "Nintendo Switch 2 Cronos: The New Dawn (Game Key Card)",
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 49.9,
@@ -14856,21 +15036,12 @@
           "consultado": "2026-12-15"
         },
         {
-          "tienda": "MediaMarkt · vendido por Todoconsolas",
-          "tipo": "nuevo",
-          "precio": 59.12,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-cronos-the-new-dawn-terror-161453398.html",
-          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 CRONOS: THE NEW DAWN, Terror",
-          "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-15"
-        },
-        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-1333810281",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -14885,8 +15056,8 @@
       "actualizado": "2026-12-15",
       "minimos": {
         "nuevo": {
-          "precio": 49.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.9,
+          "fecha": "2026-12-15T21:03Z",
           "desde": "2026-12-15T19:28Z"
         },
         "usado": {
@@ -14977,6 +15148,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME (seminuevo)",
+          "tipo": "usado",
+          "precio": 24.99,
+          "url": "https://www.game.es/little-nightmares-iii-seminuevo-nintendo-switch-2/257941",
+          "nombre": "Little Nightmares III Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 24.99,
@@ -15050,6 +15230,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237",
+          "nombre": "Disgaea 7 Complete Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
@@ -15134,12 +15323,21 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617",
+          "nombre": "EA Sports FC 26 Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 21,
-          "nota": "mediana de 21 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -15193,7 +15391,26 @@
         "precio": 59.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Farming-Simulator-Signature-Edition-2933918.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "Xtralife",
+          "tipo": "nuevo",
+          "precio": 46.95,
+          "url": "https://www.xtralife.com/producto/farming-simulator-signature-edition-switch-2/104561",
+          "nombre": "Farming Simulator: Signature Edition - Switch 2 ",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/farming-simulator-signature-edition-nintendo-switch-2/246816",
+          "nombre": "Farming Simulator: Signature Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -15309,7 +15526,17 @@
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bob-Esponja-Titanes-de-las-mareas-2949435.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 24.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bob-esponja-titanes-de-las-mareas-1604538.html",
+          "nombre": "Nintendo Switch 2 Bob Esponja: Titanes de las mareas (Game Key Card)",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -15364,6 +15591,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 54.99,
+          "url": "https://www.game.es/monster-hunter-stories-3-twisted-reflection-nintendo-switch-2/261802",
+          "nombre": "Monster Hunter Stories 3 Twisted Reflection Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -15451,6 +15687,15 @@
           "precio": 29.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200072088-yakuza-kiwami-2-nintendo-switch-2/",
           "nombre": "Yakuza Kiwami 2 Nintendo Switch 2",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/yakuza-kiwami-2-nintendo-switch-2/252036",
+          "nombre": "Yakuza Kiwami 2 Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -16427,11 +16672,29 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 54.99,
+          "url": "https://www.game.es/lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-nintendo-switch-2/268606",
+          "nombre": "LEGO Batman El Legado del Caballero Oscuro Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 55.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-1616778.html",
           "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/254993",
+          "nombre": "LEGO Batman El Legado del Caballero Oscuro Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -16598,6 +16861,15 @@
           "precio": 54.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200278416-pragmata-nintendo-switch-2/",
           "nombre": "Pragmata Nintendo Switch 2",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/pragmata-nintendo-switch-2/255059",
+          "nombre": "Pragmata Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -17317,6 +17589,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
+          "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 61.99,
@@ -17402,6 +17683,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Digimon-Story-Time-Stranger-3016718.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 54.99,
+          "url": "https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/268609",
+          "nombre": "Digimon Story: Time Stranger Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -17890,13 +18180,21 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/blue-prince-nintendo-switch-2-1334716676"
+        "url": "https://es.wallapop.com/item/blue-prince-nintendo-switch-2-1333272071"
       },
       "digital": {
         "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Blue-Prince-3037699.html"
       },
       "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blue-prince-ns2-aventura-179667242.html",
+          "nombre": "Nintendo Switch 2 Blue Prince",
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -17914,19 +18212,10 @@
           "consultado": "2026-12-15"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
-          "tipo": "nuevo",
-          "precio": 65.65,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blue-prince-ns2-aventura-179667242.html",
-          "nombre": "Juego Nintendo Switch 2  - Blue Prince NS2, Aventura",
-          "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-15"
-        },
-        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/blue-prince-nintendo-switch-2-1334716676",
+          "url": "https://es.wallapop.com/item/blue-prince-nintendo-switch-2-1333272071",
           "anuncios": 4,
           "nota": "mediana de 4 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-15"
@@ -19192,6 +19481,15 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/snowrunner-nintendo-switch-2/257989",
+          "nombre": "Snowrunner Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
           "precio": 44.98,
@@ -20105,6 +20403,24 @@
       },
       "ofertas": [
         {
+          "tienda": "Xtralife",
+          "tipo": "nuevo",
+          "precio": 42.95,
+          "url": "https://www.xtralife.com/producto/shinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-switch-2/112125",
+          "nombre": "Shinobi: Art of Vengeance Edición Deluxe Edición Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 44.99,
+          "url": "https://www.game.es/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/263742",
+          "nombre": "Shinobi Art of Vengeance Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
           "precio": 52.1,
@@ -20189,6 +20505,15 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/destroy-all-humans-nintendo-switch-2/259876",
+          "nombre": "Destroy All Humans! Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 39.99,
@@ -20268,6 +20593,15 @@
           "precio": 49.9,
           "url": "https://www.elcorteingles.es/videojuegos/A201953115-sonic-frontiers-definitive-edition-nintendo-switch-2/",
           "nombre": "Sonic Frontiers Definitive Edition Nintendo Switch 2",
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/sonic-frontiers-definitive-edition-nintendo-switch-2/264028",
+          "nombre": "Sonic Frontiers Definitive Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-15"
         },
         {
@@ -20754,6 +21088,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html"
       },
       "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 44.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2-accion-179667810.html",
+          "nombre": "Nintendo Switch 2 Godzilla: Destroy All Monsters Melee Remastered",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -21512,6 +21855,15 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/disney-epic-mickey-rebrushed-nintendo-switch-2/261235",
+          "nombre": "Disney Epic Mickey Rebrushed Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
           "precio": 48.5,
@@ -22176,13 +22528,26 @@
     ],
     "nsuid": "70010000118042",
     "precios": {
-      "nuevo": null,
+      "nuevo": {
+        "minimo": 52.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-moonlighter-2-the-endless-vault-1678557.html"
+      },
       "usado": null,
       "digital": {
         "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 52.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-moonlighter-2-the-endless-vault-1678557.html",
+          "nombre": "Nintendo Switch 2 Moonlighter 2: The Endless Vault",
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -22193,6 +22558,11 @@
       },
       "actualizado": "2026-12-15",
       "minimos": {
+        "nuevo": {
+          "precio": 52.9,
+          "fecha": "2026-12-15T21:03Z",
+          "desde": "2026-12-15T21:03Z"
+        },
         "digital": {
           "precio": 22.49,
           "fecha": "2026-12-15T19:28Z",
@@ -23357,7 +23727,17 @@
         "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/outbound-nintendo-switch-2/255045",
+          "nombre": "Outbound Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -23762,6 +24142,15 @@
           "consultado": "2026-12-15"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/minecraft-edicion-nintendo-switch-2/266289",
+          "nombre": "Minecraft Edición Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 24.99,
@@ -23898,7 +24287,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A203941248-metaphor-refantazio-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 39.9,
+        "minimo": 37.45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/metaphor-refantazio-nintendo-switch-2-1323274144"
       },
@@ -23926,10 +24315,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.9,
+          "precio": 37.45,
           "url": "https://es.wallapop.com/item/metaphor-refantazio-nintendo-switch-2-1323274144",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-15"
         }
       ],
@@ -23949,8 +24338,8 @@
           "desde": "2026-12-15T19:28Z"
         },
         "usado": {
-          "precio": 39.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 37.45,
+          "fecha": "2026-12-15T21:03Z",
           "desde": "2026-12-15T19:28Z"
         },
         "digital": {
@@ -24406,7 +24795,26 @@
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-monster-hunter-wilds-1678119.html",
+          "nombre": "Nintendo Switch 2 Monster Hunter Wilds",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
+          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-15"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
