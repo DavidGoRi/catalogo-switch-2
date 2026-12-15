@@ -6,7 +6,8 @@ import meta from '../data/meta.json'
  * correcta del workflow (VITE_PRECIOS_COMPROBADOS); si no, la que guardó el script en meta.json.
  */
 const candidatas = [import.meta.env.VITE_PRECIOS_COMPROBADOS, meta.comprobado].filter(Boolean).map(t => new Date(t as string))
-const comprobado = candidatas.filter(d => !Number.isNaN(d.getTime())).sort((a, b) => b.getTime() - a.getTime())[0] ?? null
+// Se ignoran horas futuras (reloj mal puesto)
+const comprobado = candidatas.filter(d => !Number.isNaN(d.getTime()) && d.getTime() < Date.now() + 5 * 60000).sort((a, b) => b.getTime() - a.getTime())[0] ?? null
 
 const relativo = new Intl.RelativeTimeFormat('es', { numeric: 'auto' })
 function hace(d: Date, ahora: number) {
