@@ -2,6 +2,7 @@
 # Hace falta porque MediaMarkt y Wallapop bloquean (403) a los servidores de GitHub Actions.
 # Lo lanza cada hora la tarea programada "CatalogoSwitch2-precios" (ver README, "Actualización desde tu PC").
 $ErrorActionPreference = 'Continue'
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8  # para leer bien la salida de node (tildes, "·")
 $raiz = Split-Path -Parent $PSScriptRoot
 Set-Location $raiz
 New-Item -ItemType Directory -Force (Join-Path $raiz '.cache') | Out-Null
