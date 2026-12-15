@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-rojo: #e60012;
+  --color-rojo-claro: #ff4d5e;
+  --color-rojo-oscuro: #b8000e;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-gutter: stable;
+  }
+  body {
+    @apply min-h-dvh bg-zinc-50 font-sans text-zinc-900 antialiased dark:bg-[#09090c] dark:text-zinc-100;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-rojo;
+  }
+  ::selection {
+    @apply bg-rojo text-white;
+  }
+}
+
+@utility texto-acento {
+  @apply text-rojo-oscuro dark:text-rojo-claro;
+}
+
+@utility sin-barra {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Brillo de los skeletons: solo transform */
+@keyframes brillo {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+.skeleton-brillo {
+  animation: brillo 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-brillo { animation: none; }
+  html { scroll-behavior: auto; }
+}

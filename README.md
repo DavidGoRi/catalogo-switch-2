@@ -1,0 +1,173 @@
+# Catálogo Nintendo Switch 2
+
+**Web publicada:** https://davidgori.github.io/catalogo-switch-2/
+
+Web estática con los juegos **exclusivos** de Nintendo Switch 2 y las **Nintendo Switch 2 Edition** (versiones mejoradas de juegos de Switch 1). Tiene búsqueda en tiempo real, filtros por tipo, género y estado, y una ficha animada para cada juego con sus **precios en España**: nuevo, segunda mano y digital, con enlace a cada tienda.
+
+Hecha con Vite, React, TypeScript, Tailwind CSS 4 y Motion. No tiene backend: `npm run build` genera una carpeta `dist/` lista para Netlify, Vercel o GitHub Pages.
+
+> Proyecto no oficial y sin relación con Nintendo. No usa logotipos de Nintendo. Las carátulas y capturas pertenecen a sus propietarios.
+
+## Instalación
+
+Necesitas Node.js 20 o superior.
+
+```bash
+npm install
+npm run dev        # servidor de desarrollo en http://localhost:5173
+npm run build      # compila a dist/ (comprueba también los tipos)
+npm run preview    # sirve dist/ para revisarla
+npm run prices     # vuelve a consultar los precios y regenera PRECIOS.md
+```
+
+## Qué juegos entran
+
+- **Exclusivo:** solo se puede jugar en Switch 2. No sale en Switch 1, en otras consolas ni en PC.
+- **Switch 2 Edition:** un juego de Switch 1 con una edición propia mejorada para Switch 2 (pack de mejora o versión completa).
+- **No entran:** los multiplataforma que también salen en PS5, Xbox o PC, ni los juegos de Switch 1 que solo reciben un parche gratuito sin edición propia.
+
+Los datos se recopilaron en diciembre de 2026 a partir de la lista de juegos de Switch 2 de la Wikipedia en inglés, las guías de Nintendo Life y la prensa especializada.
+
+## Estructura
+
+```
+src/
+  data/games.json        ← todos los datos del catálogo
+  lib/games.ts           ← tipos, filtrado, orden y formato de fechas
+  hooks/useFiltros.ts    ← filtros guardados en la URL (?q=&tipo=&genero=&estado=&orden=&pmin=&pmax=)
+  hooks/useTema.ts       ← modo oscuro/claro (oscuro por defecto)
+  components/
+    GameGrid, GameCard   ← rejilla y tarjetas (inclinación 3D, brillo, layout animations)
+    Filters, SearchBar   ← filtros y buscador (tecla "/" para enfocarlo)
+    GameDetail           ← ficha a pantalla completa en /juego/:id
+    Gallery, Lightbox    ← carrusel de capturas y visor
+    SmartImage, Placeholder ← skeleton, fade-in y sustituto si no hay imagen
+    PriceSection         ← precios de la ficha: mejores precios y tabla de tiendas
+    PricePills, RangeSlider, CountUp ← píldoras de la tarjeta, filtro de precio y cifras animadas
+    ThemeToggle, AnimatedBackground, RevealTitle, Header, Badges
+scripts/
+  fetch-images.js        ← rellena portada y capturas en games.json
+  update-prices.js       ← rellena "precios" en games.json y genera PRECIOS.md
+  spa-fallback.js        ← copia index.html a 404.html al compilar (GitHub Pages)
+```
+
+## Añadir o editar juegos
+
+Todo está en `src/data/games.json`, un array con un objeto por juego:
+
+```json
+{
+  "id": "mario-kart-world",
+  "titulo": "Mario Kart World",
+  "tipo": "Exclusivo",
+  "generos": ["Carreras", "Party"],
+  "descripcion": "Dos a cuatro frases con tus palabras.",
+  "desarrollador": "Nintendo EPD",
+  "editor": "Nintendo",
+  "fechaLanzamiento": "2025-06-05",
+  "estado": "Disponible",
+  "portada": null,
+  "capturas": []
+}
+```
+
+| Campo | Notas |
+|---|---|
+| `id` | Slug único en minúsculas y con guiones. Es la URL de la ficha: `/juego/<id>`. |
+| `tipo` | `"Exclusivo"` o `"Switch 2 Edition"`. |
+| `generos` | Array en español. Usa los géneros que ya existen para que los filtros no se dispersen. Los chips se generan solos a partir del JSON. |
+| `fechaLanzamiento` | `AAAA-MM-DD`, o `null` si aún no hay día. |
+| `ventanaLanzamiento` | Opcional. Texto si solo hay año o trimestre: `"2027"`, `"2.º trimestre de 2027"`. |
+| `estado` | `"Disponible"` o `"Próximamente"`. Cámbialo cuando salga el juego. |
+| `portada`, `capturas` | URL de imágenes. Déjalos en `null` y `[]` y ejecuta el script de imágenes. |
+| `mejoras` | Solo en las Switch 2 Edition: lista de lo que añade la edición. |
+| `alias` | Opcional. Nombres con los que se vende en España ("Leyendas Pokémon: Z-A"), para que el script de precios encuentre el juego. |
+| `precios` | Lo rellena `npm run prices`; no hace falta tocarlo. Ver [Precios](#precios). |
+
+Después de editar, `npm run dev` recarga la página sola.
+
+## Actualizar las imágenes
+
+La web no llama a ninguna API: lee las URL guardadas en el JSON. Para rellenarlas:
+
+1. Copia `.env.example` a `.env`. Opcionalmente, añade claves gratuitas:
+   - **IGDB** (la mejor fuente: carátulas y capturas de casi todos los juegos de Nintendo): crea una aplicación en <https://dev.twitch.tv/console/apps> y pon `IGDB_CLIENT_ID` e `IGDB_CLIENT_SECRET`.
+   - **RAWG**: pide una clave en <https://rawg.io/apidocs> y ponla en `VITE_RAWG_KEY`.
+2. Ejecuta:
+
+```bash
+npm run fetch-images                    # solo juegos sin portada o con menos de 3 capturas
+npm run fetch-images -- --force         # vuelve a buscarlas todas
+npm run fetch-images -- --id star-fox   # un solo juego
+```
+
+El script prueba, por orden, IGDB, RAWG, Steam y Wikipedia. Steam y Wikipedia no necesitan clave, pero Steam solo tiene los juegos que también salen en PC, y Wikipedia solo suele dar la carátula. Por eso los exclusivos de Nintendo se quedan sin capturas si no configuras IGDB o RAWG. Al terminar, el script muestra qué juegos siguen sin portada.
+
+Si un juego no tiene imagen o la URL falla, la web enseña un placeholder con el título. Nunca muestra una imagen rota.
+
+## Precios
+
+Cada juego tiene un objeto `precios` con el mercado español en euros:
+
+```json
+"precios": {
+  "nuevo":   { "minimo": 79.99, "tienda": "Xtralife", "url": "https://…" },
+  "usado":   { "minimo": 65, "tienda": "Wallapop", "url": "https://…" },
+  "digital": { "precio": 79.99, "url": "https://…", "precioMejora": 9.99 },
+  "ofertas": [{ "tienda": "GAME", "tipo": "nuevo", "precio": 79.99, "url": "https://…" }],
+  "actualizado": "2026-12-15"
+}
+```
+
+- **Nuevo:** el precio más bajo de la edición física estándar de Switch 2. Se descartan ediciones coleccionista, packs con consola y accesorios.
+- **Usado:** la **mediana** de los anuncios razonables (entre el 30 % y el 130 % del precio nuevo), no el más barato. El enlace lleva al anuncio más cercano a esa mediana.
+- **Digital:** precio del juego en la eShop española. En las Switch 2 Edition, `precioMejora` es el paquete de mejora para quien ya tiene el juego de Switch 1.
+- Si no hay datos, el campo vale `null` y la web muestra "Sin datos" (o "Próximamente" si el juego no ha salido).
+
+`npm run prices` consulta otra vez todas las fuentes, actualiza el JSON y regenera `PRECIOS.md`, la lista completa de enlaces por juego. Opciones: `-- --id mario-kart-world` (un juego) y `-- --solo eshop,game` (algunas fuentes).
+
+| Fuente | Cómo se consulta |
+|---|---|
+| Nintendo eShop | API pública de búsqueda de Nintendo Europa y API oficial de precios |
+| GAME (y seminuevos), Xtralife, MediaMarkt, El Corte Inglés | Sus buscadores están prohibidos en `robots.txt`, así que el script busca las fichas en los sitemaps que publican y lee el precio estructurado (schema.org) de cada ficha |
+| Wallapop | API pública de búsqueda (anuncios de España) |
+| eBay.es | eBay Browse API. Necesita `EBAY_CLIENT_ID` y `EBAY_CLIENT_SECRET` en `.env` (<https://developer.ebay.com/my/keys>); sin ellas se omite |
+| Amazon.es, Fnac, Carrefour, CeX | No se consultan: prohíben el acceso automatizado o lo bloquean (Cloudflare). El script lo deja anotado. Sus precios se pueden añadir a mano (ver abajo) |
+| idealo, Chollometro, PcComponentes, Worten, Toys R Us | Revisados y descartados: bloquean los agentes automáticos o de IA en `robots.txt`, devuelven 403 o no tienen fichas de Switch 2 en sus sitemaps |
+
+En las tiendas con *marketplace* (MediaMarkt), además del precio de la propia tienda se guarda la oferta más barata de cada vendedor externo, con su nombre ("MediaMarkt · vendido por …"), porque a veces es la más barata. Las ofertas agotadas no se guardan.
+
+**Precios a mano (Amazon y otras tiendas que no se pueden consultar):** añádelos a `src/data/precios-manuales.json` con el enlace de la ficha que has visto:
+
+```json
+[{ "juego": "donkey-kong-bananza", "tienda": "Amazon.es", "tipo": "nuevo", "precio": 56.12,
+   "url": "https://www.amazon.es/…/dp/B0F2N91DQ8", "fecha": "2026-12-15", "nota": "precio visto por el usuario" }]
+```
+
+Entran en la comparación como cualquier otra oferta. Llevan ⚠️ salvo que añadas `"verificado": true` (por ejemplo, si lo has comprobado con una captura: edición física y vendido por la propia tienda). En cualquier caso, como el script no puede volver a comprobarlos, pasan a desactualizados a los 7 días y se ignoran a los 30. Ejecuta `npm run prices -- --solo eshop` para aplicarlos sin consultar otra vez todas las tiendas. La forma oficial de tener Amazon automático es su Product Advertising API, que exige una cuenta de afiliado de Amazon con ventas.
+
+El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se identifica con un User-Agent propio y no intenta saltarse captchas ni bloqueos. Si una tienda falla, conserva sus últimos precios y los marca como desactualizados (⚠️ en la web y en `PRECIOS.md`). Los sitemaps se guardan 20 horas en `.cache/`.
+
+**Actualización diaria (opcional):** `.github/workflows/prices.yml` ejecuta el script cada día en GitHub Actions y sube `games.json` y `PRECIOS.md` si cambian. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
+
+## Despliegue
+
+- **Netlify:** comando `npm run build`, carpeta `dist`. El archivo `public/_redirects` hace que las rutas `/juego/...` funcionen al recargar.
+- **Vercel:** se detecta como proyecto Vite. `vercel.json` incluye la reescritura de rutas.
+- **GitHub Pages:** si se publica en `https://usuario.github.io/<repo>/`, compila con la ruta base:
+
+  ```bash
+  BASE_PATH=/<repo>/ npm run build          # bash
+  $env:BASE_PATH="/<repo>/"; npm run build  # PowerShell
+  ```
+
+  Publica la carpeta `dist` (por ejemplo, con la acción `actions/deploy-pages`). El build crea `dist/404.html` para que las fichas funcionen al recargar.
+
+  Este repositorio ya lo hace solo con `.github/workflows/pages.yml`: compila y publica en cada push a `main` y después de cada actualización diaria de precios.
+
+## Accesibilidad y animaciones
+
+- Se puede usar entero con el teclado. Atajos: `/` enfoca el buscador; en la ficha, `←`/`→` cambian de juego y `Esc` la cierra; en el visor, las flechas pasan de captura.
+- Todas las imágenes tienen texto alternativo y el contraste cumple WCAG AA en los dos temas.
+- Las animaciones solo usan `transform` y `opacity`. Las imágenes se cargan de forma diferida (`loading="lazy"`).
+- Si el sistema tiene activado **reducir movimiento** (`prefers-reduced-motion`), se quitan la inclinación, el fondo animado, el escalonado y el título letra a letra.
