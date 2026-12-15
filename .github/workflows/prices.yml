@@ -1,10 +1,11 @@
-# Actualiza los precios una vez al día y sube games.json y PRECIOS.md si han cambiado.
+# Actualiza los precios cada hora y sube games.json y PRECIOS.md si han cambiado.
+# Después, pages.yml vuelve a publicar la web con la hora de esta consulta.
 # Opcional: para eBay, añade EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en Settings → Secrets and variables → Actions.
 name: Actualizar precios
 
 on:
   schedule:
-    - cron: '17 5 * * *' # cada día a las 05:17 UTC
+    - cron: '17 * * * *' # cada hora, en el minuto 17
   workflow_dispatch:
 
 permissions:
@@ -32,6 +33,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add src/data/games.json PRECIOS.md
-          git diff --cached --quiet || git commit -m "Precios actualizados $(date -u +%F)"
+          # Solo se sube algo si han cambiado los juegos o los precios (la hora sola no genera commit)
+          if git diff --quiet -- src/data/games.json PRECIOS.md; then echo "Sin cambios"; exit 0; fi
+          git add src/data/games.json PRECIOS.md src/data/meta.json
+          git commit -m "Precios actualizados $(date -u '+%F %H:%M') UTC"
+          git pull --rebase
           git push

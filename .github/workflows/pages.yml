@@ -1,5 +1,5 @@
 # Compila la web y la publica en GitHub Pages en cada push a main
-# y después de cada actualización diaria de precios.
+# y después de cada actualización de precios (cada hora).
 name: Publicar en GitHub Pages
 
 on:
@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -31,6 +32,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Hora de la última consulta de precios
+        run: echo "VITE_PRECIOS_COMPROBADOS=$(gh run list -R ${{ github.repository }} -w prices.yml -s success -L 1 --json updatedAt -q '.[0].updatedAt')" >> "$GITHUB_ENV"
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Compilar
         run: npm run build
         env:

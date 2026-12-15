@@ -162,7 +162,9 @@ Entran en la comparación como cualquier otra oferta. Llevan ⚠️ salvo que a�
 
 El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se identifica con un User-Agent propio y no intenta saltarse captchas ni bloqueos. Si una tienda falla, conserva sus últimos precios y los marca como desactualizados (⚠️ en la web y en `PRECIOS.md`). Los sitemaps se guardan 20 horas en `.cache/`.
 
-**Actualización diaria (opcional):** `.github/workflows/prices.yml` ejecuta el script cada día en GitHub Actions y sube `games.json` y `PRECIOS.md` si cambian. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
+**Actualización cada hora:** `.github/workflows/prices.yml` ejecuta el script cada hora (minuto 17) en GitHub Actions y sube `games.json` y `PRECIOS.md` solo si cambian. Cada ejecución completa guarda su hora en `src/data/meta.json`, y al publicar, `pages.yml` toma la hora de la última ejecución correcta, así que la cabecera de la web muestra cuándo se comprobaron los precios ("hace 12 minutos"). El punto se pone ámbar si la última comprobación tiene más de 3 horas.
+
+Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403: sus precios solo se renuevan cuando el script se ejecuta desde tu PC, y mientras tanto se muestran los últimos conocidos con ⚠️. Para incluir eBay, añade las dos claves como *secrets* del repositorio.
 
 ## Despliegue
 
@@ -177,7 +179,7 @@ El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se
 
   Publica la carpeta `dist` (por ejemplo, con la acción `actions/deploy-pages`). El build crea `dist/404.html` para que las fichas funcionen al recargar.
 
-  Este repositorio ya lo hace solo con `.github/workflows/pages.yml`: compila y publica en cada push a `main` y después de cada actualización diaria de precios.
+  Este repositorio ya lo hace solo con `.github/workflows/pages.yml`: compila y publica en cada push a `main` y después de cada actualización de precios.
 
 ## Accesibilidad y animaciones
 
@@ -202,4 +204,4 @@ Más proyectos en [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## Aviso
 
-Proyecto personal sin ánimo de lucro y no oficial. Nintendo Switch 2 y los nombres e imágenes de los juegos pertenecen a sus propietarios. Los precios son orientativos: se consultan una vez al día y cada uno enlaza a la tienda de donde sale.
+Proyecto personal sin ánimo de lucro y no oficial. Nintendo Switch 2 y los nombres e imágenes de los juegos pertenecen a sus propietarios. Los precios son orientativos: se comprueban cada hora y cada uno enlaza a la tienda de donde sale.

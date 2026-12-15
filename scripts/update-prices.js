@@ -626,6 +626,8 @@ for (const j of juegos) {
 }
 
 writeFileSync(RUTA_JSON, JSON.stringify(juegosTodos, null, 2) + '\n')
+// Hora de la última consulta completa (la web la muestra en la cabecera)
+if (!SOLO_ID && !SOLO_FUENTES) writeFileSync(join(raiz, 'src/data/meta.json'), JSON.stringify({ comprobado: new Date().toISOString() }, null, 2) + '\n')
 // En una consulta parcial (--solo/--id) se conserva el estado de las tiendas no consultadas
 for (const [t, e] of Object.entries(estadoPrevio)) if (!estadoTiendas[t]) estadoTiendas[t] = { ...e, nota: (e.nota ?? '') + (e.fecha ? ` (consulta del ${e.fecha})` : '') }
 // Recuento real de ofertas guardadas por tienda

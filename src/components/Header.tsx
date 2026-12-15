@@ -2,6 +2,7 @@ import { animate, motion, useMotionValue, useReducedMotion, useTransform } from 
 import { useEffect } from 'react'
 import type { Tema } from '../hooks/useTema'
 import { ThemeToggle } from './ThemeToggle'
+import { UltimaActualizacion } from './UltimaActualizacion'
 
 /** Número que cuenta hasta su valor al cambiar (solo cambia el texto, sin reflujo de layout costoso). */
 function Contador({ valor }: { valor: number }) {
@@ -57,6 +58,7 @@ export function Header({ visibles, total, exclusivos, ediciones, multiplataforma
         </strong>{' '}
         {visibles === total ? 'juegos' : `de ${total} juegos`} · {exclusivos} exclusivos, {ediciones} Switch 2 Edition y {multiplataforma} multiplataforma en el catálogo
       </motion.p>
+      <UltimaActualizacion />
     </header>
   )
 }
