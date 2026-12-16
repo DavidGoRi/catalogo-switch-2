@@ -4068,7 +4068,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 29.95,
+        "minimo": 46.95,
         "tienda": "Xtralife",
         "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699"
       },
@@ -4086,7 +4086,7 @@
         {
           "tienda": "Xtralife",
           "tipo": "nuevo",
-          "precio": 29.95,
+          "precio": 46.95,
           "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699",
           "nombre": "Rune Factory: Guardians of Azuma",
           "consultado": "2026-12-16"
@@ -4139,13 +4139,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 46.95,
-        "ahora": 29.95,
-        "pct": 36,
-        "fecha": "2026-12-16T09:04Z"
       }
     },
     "fisico": true
@@ -26295,13 +26288,26 @@
     "nsuid": "70010000103530",
     "fisico": true,
     "precios": {
-      "nuevo": null,
+      "nuevo": {
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/"
+      },
       "usado": null,
       "digital": {
         "precio": 54.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/",
+          "nombre": "The Elder Scrolls IV: Oblivion Remastered Nintendo Switch 2",
+          "consultado": "2026-12-16"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -26312,6 +26318,12 @@
       },
       "actualizado": "2026-12-16",
       "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-16T09:04Z",
+          "desde": "2026-12-16T09:04Z",
+          "maximo": 59.9
+        },
         "digital": {
           "precio": 54.99,
           "fecha": "2026-12-16T09:04Z",
