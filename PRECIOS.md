@@ -2,10 +2,10 @@
 
 Última consulta: 2026-12-16. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **185** de 359
+- Con precio nuevo: **184** de 359
 - Con precio usado: **106**
 - Con precio digital (eShop): **334**
-- Sin ningún precio: **21**
+- Sin ningún precio: **22**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
 En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razonables; el enlace lleva al anuncio más cercano a esa mediana.
@@ -15,16 +15,16 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Tienda | Estado | Notas | Ofertas guardadas |
 |---|---|---|---|
 | Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado | 1 |
-| Fnac | bloqueada | HTTP 403 | 0 |
+| Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 113 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
-| El Corte Inglés | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 112 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 334 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 329 búsquedas | 105 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 105 |
 
 ## Enlaces por juego
 
@@ -1071,7 +1071,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html
 
 ### Ravenswatch – Nintendo Switch 2 Edition
-- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/
+- Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/
 - Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-ravenswatch-1676926.html
 
 ### Rayman Legends Retold

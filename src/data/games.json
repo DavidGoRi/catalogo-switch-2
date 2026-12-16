@@ -12788,11 +12788,7 @@
       "Mejoras técnicas de resolución y rendimiento"
     ],
     "precios": {
-      "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": null,
       "ofertas": [
@@ -12802,6 +12798,7 @@
           "precio": 49.9,
           "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/",
           "nombre": "Ravenswatch Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-16"
         },
         {
@@ -12815,14 +12812,7 @@
         }
       ],
       "actualizado": "2026-12-16",
-      "minimos": {
-        "nuevo": {
-          "precio": 49.9,
-          "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 49.9
-        }
-      }
+      "minimos": {}
     },
     "fisico": true
   },
