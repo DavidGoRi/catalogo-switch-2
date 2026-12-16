@@ -256,6 +256,15 @@
           "consultado": "2026-12-16"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847",
+          "nombre": "Donkey Kong Bananza Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-16"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 69.99,
