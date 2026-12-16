@@ -22,7 +22,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 113 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
-| eShop Nintendo | ok | 811 fichas de Switch 2 en el catálogo de Nintendo España | 333 |
+| eShop Nintendo | ok | 813 fichas de Switch 2 en el catálogo de Nintendo España | 333 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 103 |
 
@@ -1342,8 +1342,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Supermarket-Simulator-3227145.html
 
 ### Survival Kids
-- Nuevo — GAME — 29,99 € — https://www.game.es/survival-kids-nintendo-switch-2/250349
-- ⭐ Nuevo — MediaMarkt · vendido por Bricoymas — 32,57 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html (vendedor externo del marketplace)
+- ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/survival-kids-nintendo-switch-2/250349
+- Nuevo — MediaMarkt · vendido por Bricoymas — 32,57 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html (vendedor externo del marketplace)
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Survival-Kids-2807680.html
 
 ### System Shock 2: 25th Anniversary Remaster – Nintendo Switch 2 Edition

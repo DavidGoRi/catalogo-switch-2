@@ -487,9 +487,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 32.57,
-        "tienda": "MediaMarkt · vendido por Bricoymas",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
+        "minimo": 29.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/survival-kids-nintendo-switch-2/250349"
       },
       "usado": null,
       "digital": {
@@ -503,7 +503,6 @@
           "precio": 29.99,
           "url": "https://www.game.es/survival-kids-nintendo-switch-2/250349",
           "nombre": "Survival Kids Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-16"
         },
         {
