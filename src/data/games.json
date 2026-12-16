@@ -6854,28 +6854,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 27.99,
+        "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Card-en-Ciel-Nintendo-Switch-2-Edition-3015354.html",
-        "precioMejora": 4.99
+        "precioMejora": 2.49,
+        "precioNormal": 27.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 27.99,
+        "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Card-en-Ciel-Nintendo-Switch-2-Edition-3015354.html",
-        "precioMejora": 4.99,
+        "precioMejora": 2.49,
+        "precioNormal": 27.99,
         "nombre": "Card-en-Ciel Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-16"
       },
       "actualizado": "2026-12-16",
       "minimos": {
         "digital": {
-          "precio": 27.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 13.99,
+          "fecha": "2026-12-16T14:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 27.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 27.99,
+        "ahora": 13.99,
+        "pct": 50,
+        "fecha": "2026-12-16T14:14Z"
       }
     },
     "fisico": false
@@ -8129,26 +8138,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 12.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Kingdom-s-Return-Time-Eating-Fruit-and-the-Ancient-Monster-Nintendo-Switch-2-Edition-3079948.html"
+        "precio": 9.09,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Kingdom-s-Return-Time-Eating-Fruit-and-the-Ancient-Monster-Nintendo-Switch-2-Edition-3079948.html",
+        "precioNormal": 12.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 12.99,
+        "precio": 9.09,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Kingdom-s-Return-Time-Eating-Fruit-and-the-Ancient-Monster-Nintendo-Switch-2-Edition-3079948.html",
+        "precioNormal": 12.99,
         "nombre": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-16"
       },
       "actualizado": "2026-12-16",
       "minimos": {
         "digital": {
-          "precio": 12.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 9.09,
+          "fecha": "2026-12-16T14:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 12.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 12.99,
+        "ahora": 9.09,
+        "pct": 30,
+        "fecha": "2026-12-16T14:14Z"
       }
     },
     "fisico": false
@@ -9387,28 +9405,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Gunvolt-Chronicles-Luminous-Avenger-iX-1-2-Dual-Collection-Nintendo-Switch-2-Edition-3128065.html",
-        "precioMejora": 4
+        "precioMejora": 3,
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Gunvolt-Chronicles-Luminous-Avenger-iX-1-2-Dual-Collection-Nintendo-Switch-2-Edition-3128065.html",
-        "precioMejora": 4,
+        "precioMejora": 3,
+        "precioNormal": 29.99,
         "nombre": "Gunvolt Chronicles: Luminous Avenger iX 1+2 Dual Collection Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-16"
       },
       "actualizado": "2026-12-16",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 22.49,
+          "fecha": "2026-12-16T14:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 22.49,
+        "pct": 25,
+        "fecha": "2026-12-16T14:14Z"
       }
     },
     "fisico": false
@@ -10366,28 +10393,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Wobbly-Life-Nintendo-Switch-2-Edition-3154550.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Wobbly-Life-Nintendo-Switch-2-Edition-3154550.html",
         "precioMejora": 4.99,
+        "precioNormal": 29.99,
         "nombre": "Wobbly Life - Nintendo Switch™  2 Edition",
         "consultado": "2026-12-16"
       },
       "actualizado": "2026-12-16",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 22.49,
+          "fecha": "2026-12-16T14:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 22.49,
+        "pct": 25,
+        "fecha": "2026-12-16T14:14Z"
       }
     },
     "fisico": false
@@ -11758,28 +11794,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 43.49,
+        "precio": 31.29,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Azure-Striker-Gunvolt-Trilogy-Enhanced-Nintendo-Switch-2-Edition-3216846.html",
-        "precioMejora": 8.5
+        "precioMejora": 6.8,
+        "precioNormal": 43.49
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 43.49,
+        "precio": 31.29,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Azure-Striker-Gunvolt-Trilogy-Enhanced-Nintendo-Switch-2-Edition-3216846.html",
-        "precioMejora": 8.5,
+        "precioMejora": 6.8,
+        "precioNormal": 43.49,
         "nombre": "Azure Striker Gunvolt Trilogy Enhanced Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-16"
       },
       "actualizado": "2026-12-16",
       "minimos": {
         "digital": {
-          "precio": 43.49,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 31.29,
+          "fecha": "2026-12-16T14:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 43.49
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 43.49,
+        "ahora": 31.29,
+        "pct": 28,
+        "fecha": "2026-12-16T14:14Z"
       }
     },
     "fisico": false
@@ -13023,10 +13068,28 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 4.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 4.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html",
+        "nombre": "Minami Lane - Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-16"
+      },
       "actualizado": "2026-12-16",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 4.99,
+          "fecha": "2026-12-16T14:14Z",
+          "desde": "2026-12-16T14:14Z",
+          "maximo": 4.99
+        }
+      }
     },
     "fisico": false
   },
@@ -17391,9 +17454,9 @@
     "nsuid": "70010000100338",
     "precios": {
       "nuevo": {
-        "minimo": 19.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/"
+        "minimo": 24.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824"
       },
       "usado": {
         "minimo": 19.95,
@@ -17411,6 +17474,7 @@
           "precio": 19.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/",
           "nombre": "The Rogue Prince of Persia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-16"
         },
         {
@@ -17468,13 +17532,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 30.32,
-        "ahora": 19.9,
-        "pct": 34,
-        "fecha": "2026-12-16T09:04Z"
       }
     },
     "fisico": true,
@@ -26355,13 +26412,26 @@
     "nsuid": "70010000103530",
     "fisico": true,
     "precios": {
-      "nuevo": null,
+      "nuevo": {
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/"
+      },
       "usado": null,
       "digital": {
         "precio": 54.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/",
+          "nombre": "The Elder Scrolls IV: Oblivion Remastered Nintendo Switch 2",
+          "consultado": "2026-12-16"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -26372,6 +26442,12 @@
       },
       "actualizado": "2026-12-16",
       "minimos": {
+        "nuevo": {
+          "precio": 59.9,
+          "fecha": "2026-12-16T09:04Z",
+          "desde": "2026-12-16T09:04Z",
+          "maximo": 59.9
+        },
         "digital": {
           "precio": 54.99,
           "fecha": "2026-12-16T09:04Z",
