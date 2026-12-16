@@ -99,7 +99,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
-        "minimo": 67.45,
+        "minimo": 65,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870"
       },
@@ -143,10 +143,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67.45,
+          "precio": 65,
           "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -251,8 +251,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/donkey-kong-bananza-switch-2/259550",
-          "nombre": "Donkey Kong Bananza - Switch 2",
+          "url": "https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847",
+          "nombre": "Donkey Kong Bananza Nintendo Switch 2",
           "consultado": "2026-12-16"
         },
         {
@@ -1006,8 +1006,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
           "consultado": "2026-12-16"
         },
         {
@@ -3062,9 +3062,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 38.95,
+        "minimo": 39.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285"
+        "url": "https://es.wallapop.com/item/precintado-metroid-prime-4-beyond-switch-2-1232940705"
       },
       "digital": {
         "precio": 69.99,
@@ -3133,10 +3133,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38.95,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
+          "precio": 39.99,
+          "url": "https://es.wallapop.com/item/precintado-metroid-prime-4-beyond-switch-2-1232940705",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -11688,10 +11688,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 53.99,
+        "precio": 59.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Harvest-Moon-Echoes-of-Teradea-Nintendo-Switch-2-Edition-3197072.html",
-        "precioMejora": 10,
-        "precioNormal": 59.99
+        "precioMejora": 10
       },
       "ofertas": [
         {
@@ -11706,10 +11705,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 53.99,
+        "precio": 59.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Harvest-Moon-Echoes-of-Teradea-Nintendo-Switch-2-Edition-3197072.html",
         "precioMejora": 10,
-        "precioNormal": 59.99,
         "nombre": "Harvest Moon®: Echoes of Teradea - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-16"
       },
@@ -11725,7 +11723,7 @@
           "precio": 53.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 53.99
+          "maximo": 59.99
         }
       }
     },
@@ -16940,9 +16938,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200269230-marvel-cosmic-invasion-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 33.5,
+        "minimo": 38.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773"
+        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903"
       },
       "digital": {
         "precio": 29.99,
@@ -16976,10 +16974,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 33.5,
-          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (32 €)",
+          "precio": 38.5,
+          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -17412,7 +17410,7 @@
         "url": "https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824"
       },
       "usado": {
-        "minimo": 19.98,
+        "minimo": 21,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674"
       },
@@ -17450,7 +17448,7 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 19.98,
+          "precio": 21,
           "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (20 €)",
@@ -17591,7 +17589,11 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A200278418-lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 59.99,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1306683998"
+      },
       "digital": {
         "precio": 41.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html",
@@ -17655,6 +17657,15 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-aventura-168280117.html",
           "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro Ed. Deluxe (Game Key Card)",
           "consultado": "2026-12-16"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 59.99,
+          "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1306683998",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (59.99 €)",
+          "consultado": "2026-12-16"
         }
       ],
       "digitalOferta": {
@@ -17673,6 +17684,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 44.9
+        },
+        "usado": {
+          "precio": 59.99,
+          "fecha": "2026-12-16T23:26Z",
+          "desde": "2026-12-16T23:26Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 41.99,
@@ -18864,17 +18881,15 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 38.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html",
-        "precioNormal": 59.99
+        "precio": 59.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html"
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 38.99,
+        "precio": 59.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html",
-        "precioNormal": 59.99,
         "nombre": "Granblue Fantasy: Relink - Endless Ragnarok",
         "consultado": "2026-12-16"
       },
@@ -18884,7 +18899,7 @@
           "precio": 38.99,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 38.99
+          "maximo": 59.99
         }
       }
     },
@@ -19772,9 +19787,8 @@
         "url": "https://es.wallapop.com/item/tales-of-arise-beyond-the-dawn-edition-ns2-1266789942"
       },
       "digital": {
-        "precio": 24.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html",
-        "precioNormal": 49.99
+        "precio": 49.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html"
       },
       "ofertas": [
         {
@@ -19798,9 +19812,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 24.99,
+        "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html",
-        "precioNormal": 49.99,
         "nombre": "Tales of ARISE - Beyond the Dawn Edition",
         "consultado": "2026-12-16"
       },
@@ -19822,7 +19835,7 @@
           "precio": 24.99,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 24.99
+          "maximo": 49.99
         }
       }
     },
@@ -23813,9 +23826,8 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 22.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html",
-        "precioNormal": 29.99
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html"
       },
       "ofertas": [
         {
@@ -23831,9 +23843,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 22.49,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html",
-        "precioNormal": 29.99,
         "nombre": "Moonlighter 2: The Endless Vault",
         "consultado": "2026-12-16"
       },
@@ -23843,7 +23854,7 @@
           "precio": 22.49,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 22.49
+          "maximo": 29.99
         }
       }
     },
@@ -26270,9 +26281,8 @@
       },
       "usado": null,
       "digital": {
-        "precio": 46.89,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html",
-        "precioNormal": 69.99
+        "precio": 69.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html"
       },
       "ofertas": [
         {
@@ -26287,9 +26297,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 46.89,
+        "precio": 69.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html",
-        "precioNormal": 69.99,
         "nombre": "MY HERO ACADEMIA: All’s Justice",
         "consultado": "2026-12-16"
       },
@@ -26305,7 +26314,7 @@
           "precio": 46.89,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 46.89
+          "maximo": 69.99
         }
       },
       "bajada": {
