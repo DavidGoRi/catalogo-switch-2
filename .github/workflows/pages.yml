@@ -1,13 +1,10 @@
 # Compila la web, la prueba con Playwright y la publica en GitHub Pages en cada push a main
-# y después de cada actualización de precios (cada hora).
+# y cuando lo lanza prices.yml al terminar cada actualización de precios.
 name: Publicar en GitHub Pages
 
 on:
   push:
     branches: [main]
-  workflow_run:
-    workflows: ['Actualizar precios']
-    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -35,7 +32,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Hora de la última consulta de precios
-        run: echo "VITE_PRECIOS_COMPROBADOS=$(gh run list -R ${{ github.repository }} -w prices.yml -s success -L 1 --json updatedAt -q '.[0].updatedAt')" >> "$GITHUB_ENV"
+        run: echo "VITE_PRECIOS_COMPROBADOS=$(gh run list -R ${{ github.repository }} -w prices.yml -L 5 --json conclusion,updatedAt -q '[.[] | select(.conclusion == "success" or .conclusion == "")][0].updatedAt')" >> "$GITHUB_ENV"
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Compilar

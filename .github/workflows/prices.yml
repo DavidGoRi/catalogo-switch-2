@@ -55,3 +55,10 @@ jobs:
             sleep 10
           done
           exit 1
+      - name: Publicar la web
+        # Lo que hace este workflow con el token interno no lanza otros workflows (ni push ni workflow_run),
+        # salvo un workflow_dispatch explícito: por eso se lanza aquí pages.yml, haya o no cambios (actualiza la hora)
+        if: always()
+        run: gh workflow run pages.yml -R "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
