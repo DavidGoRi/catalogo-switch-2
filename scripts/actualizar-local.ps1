@@ -64,6 +64,14 @@ try {
     if ($LASTEXITCODE -eq 0) { Anotar "Subida. $resumen" } else { Anotar 'Error al subir a GitHub (git push)' }
 }
 finally {
+    # Si el reloj de GitHub (reloj.yml) se ha cortado, se vuelve a lanzar (necesita gh con sesión iniciada)
+    try {
+        $activos = gh run list -R DavidGoRi/catalogo-switch-2 -w reloj.yml -L 10 --json status --jq '[.[] | select(.status != "completed")] | length' 2>$null
+        if ($LASTEXITCODE -eq 0 -and "$activos".Trim() -eq '0') {
+            gh workflow run reloj.yml -R DavidGoRi/catalogo-switch-2 --ref main 2>&1 | Out-Null
+            if ($LASTEXITCODE -eq 0) { Anotar 'Reloj de GitHub rearmado' }
+        }
+    } catch {}
     Set-Location $raiz
     Remove-Item -Path $cerrojo -ErrorAction SilentlyContinue
 }

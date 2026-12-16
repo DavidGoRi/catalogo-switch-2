@@ -1,0 +1,36 @@
+# Reloj de la actualización de precios.
+# El `schedule` de GitHub no llegó a lanzar ninguna ejecución en este repositorio, así que el ritmo lo marca
+# este workflow: su trabajo usa el entorno "reloj", que tiene un temporizador de espera de 30 minutos
+# (mientras espera no ocupa ninguna máquina). Al terminar la espera lanza prices.yml y se vuelve a lanzar a sí mismo.
+# El token interno de Actions (GITHUB_TOKEN) puede lanzar workflow_dispatch, así que no hace falta ningún token propio.
+# Si la cadena se corta, la rearman prices.yml y la tarea del PC (scripts/actualizar-local.ps1).
+#
+# El entorno se crea una vez con:  gh api -X PUT repos/<usuario>/<repo>/environments/reloj -F wait_timer=30
+name: Reloj de precios
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *' # respaldo, por si algún día GitHub empieza a lanzar los programados
+
+permissions:
+  actions: write
+  contents: read
+
+# Una sola cadena: si se lanza otra mientras hay una en marcha, queda una sola pendiente
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+
+jobs:
+  tic:
+    runs-on: ubuntu-latest
+    environment: reloj # 30 minutos de espera antes de empezar
+    timeout-minutes: 5
+    steps:
+      - name: Lanzar la actualización de precios y rearmar el reloj
+        run: |
+          gh workflow run prices.yml -R "$GITHUB_REPOSITORY" --ref main
+          gh workflow run reloj.yml -R "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
