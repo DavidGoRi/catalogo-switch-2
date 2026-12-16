@@ -1,11 +1,13 @@
-# Actualiza los precios cada hora y sube games.json y PRECIOS.md si han cambiado.
+# Actualiza los precios dos veces por hora y sube games.json y PRECIOS.md si han cambiado.
+# GitHub puede retrasar o saltarse ejecuciones programadas: por eso son dos por hora, y el PC
+# (scripts/actualizar-local.ps1) hace otra en el minuto 47.
 # Después, pages.yml vuelve a publicar la web con la hora de esta consulta.
 # Opcional: para eBay, añade EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en Settings → Secrets and variables → Actions.
 name: Actualizar precios
 
 on:
   schedule:
-    - cron: '17 * * * *' # cada hora, en el minuto 17
+    - cron: '7,37 * * * *' # minutos 7 y 37 (lejos de las horas en punto, cuando GitHub va más cargado)
   workflow_dispatch:
 
 permissions:
@@ -35,7 +37,14 @@ jobs:
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           # Solo se sube algo si han cambiado los juegos o los precios (la hora sola no genera commit)
           if git diff --quiet -- src/data/games.json PRECIOS.md; then echo "Sin cambios"; exit 0; fi
-          git add src/data/games.json PRECIOS.md src/data/meta.json
+          git add src/data/games.json PRECIOS.md src/data/meta.json src/data/historial.json
           git commit -m "Precios actualizados $(date -u '+%F %H:%M') UTC"
-          git pull --rebase
-          git push
+          # Si el PC subió precios mientras tanto, en los trozos en conflicto ganan los de esta consulta (son más recientes)
+          for intento in 1 2 3; do
+            git pull --rebase -X theirs || { git rebase --abort; echo "No se pudo combinar"; exit 1; }
+            node -e "for (const f of ['src/data/games.json','src/data/historial.json']) JSON.parse(require('fs').readFileSync(f,'utf8'))" \
+              || { echo "JSON inválido tras combinar: se descarta esta consulta"; exit 1; }
+            git push && exit 0
+            sleep 10
+          done
+          exit 1

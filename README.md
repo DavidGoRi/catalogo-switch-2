@@ -186,17 +186,20 @@ Entran en la comparación como cualquier otra oferta. Llevan ⚠️ salvo que a�
 
 El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se identifica con un User-Agent propio y no intenta saltarse captchas ni bloqueos. Si una tienda falla, conserva sus últimos precios y los marca como desactualizados (⚠️ en la web y en `PRECIOS.md`). Los sitemaps se guardan 20 horas en `.cache/`.
 
-**Actualización cada hora:** `.github/workflows/prices.yml` ejecuta el script cada hora (minuto 17) en GitHub Actions y sube `games.json` y `PRECIOS.md` solo si cambian. Cada ejecución completa guarda su hora en `src/data/meta.json`, y al publicar, `pages.yml` toma la hora de la última ejecución correcta, así que la cabecera de la web muestra cuándo se comprobaron los precios ("hace 12 minutos"). El punto se pone ámbar si la última comprobación tiene más de 3 horas.
+**Actualización cada hora:** `.github/workflows/prices.yml` ejecuta el script en GitHub Actions dos veces por hora (minutos 7 y 37) y sube `games.json`, `historial.json` y `PRECIOS.md` solo si cambian. Son dos porque GitHub avisa de que puede retrasar o saltarse ejecuciones programadas (llegó a no lanzar ninguna en 14 horas). Si al subir choca con una actualización del PC, en los trozos en conflicto ganan los precios más recientes y se comprueba que el JSON sigue siendo válido. Cada ejecución completa guarda su hora en `src/data/meta.json`, y al publicar, `pages.yml` toma la hora de la última ejecución correcta, así que la cabecera de la web muestra cuándo se comprobaron los precios ("hace 12 minutos"). El punto se pone ámbar si la última comprobación tiene más de 3 horas.
 
 Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403. Por eso hay también una actualización desde tu PC (abajo); un precio conservado solo lleva ⚠️ si es de otro día.
 
-**Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Trabaja en una **copia aparte** del repositorio (un `git worktree` en `%LOCALAPPDATA%\CatalogoSwitch2\copia-precios`, que crea la primera vez), nunca en tu carpeta: puedes seguir editando el proyecto mientras se ejecuta, que no tocará tus cambios. Si al subir choca con otra actualización, la reintenta una vez encima y, si aun así hay conflicto, la descarta hasta la hora siguiente. Deja un resumen en `.cache/actualizar-local.log`.
+**Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Trabaja en una **copia aparte** del repositorio (un `git worktree` en `%LOCALAPPDATA%\CatalogoSwitch2\copia-precios`, que crea la primera vez), nunca en tu carpeta: puedes seguir editando el proyecto mientras se ejecuta, que no tocará tus cambios. Si al subir choca con otra actualización, se pone encima (en los conflictos ganan sus precios, que son los más recientes). El cerrojo `.cache/actualizar-local.lock` guarda el PID y se ignora si ese proceso ya no existe. Deja un resumen en `.cache/actualizar-local.log`.
 
-La lanza cada hora (en el minuto 47, para no coincidir con GitHub en el 17) la tarea programada de Windows `CatalogoSwitch2-precios`, solo con tu sesión iniciada y sin abrir ventanas:
+La lanza cada hora (en el minuto 47, para no coincidir con GitHub) la tarea programada de Windows `CatalogoSwitch2-precios`, solo con tu sesión iniciada y sin abrir ventanas. Tiene activado "ejecutar lo antes posible si se perdió una ejecución", así que al encender o reanudar el PC hace la que faltaba:
 
 ```powershell
 # Crearla (ya está creada en este PC)
 schtasks /Create /TN "CatalogoSwitch2-precios" /SC HOURLY /MO 1 /ST 21:47 /TR "conhost.exe --headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\Users\<usuario>\Documents\Switch2Catalogo\scripts\actualizar-local.ps1\""
+# Recuperar ejecuciones perdidas y permitirla con batería
+$t = Get-ScheduledTask -TaskName 'CatalogoSwitch2-precios'; $t.Settings.StartWhenAvailable = $true
+$t.Settings.DisallowStartIfOnBatteries = $false; Set-ScheduledTask -InputObject $t
 schtasks /Run /TN "CatalogoSwitch2-precios"      # lanzarla ahora
 schtasks /Change /TN "CatalogoSwitch2-precios" /DISABLE   # pausarla
 schtasks /Delete /TN "CatalogoSwitch2-precios" /F         # quitarla

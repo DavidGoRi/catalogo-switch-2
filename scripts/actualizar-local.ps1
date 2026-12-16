@@ -12,9 +12,14 @@ $registro = Join-Path $raiz '.cache\actualizar-local.log'
 $salida = Join-Path $raiz '.cache\ultima-consulta-local.log'
 function Anotar([string]$texto) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm') $texto" | Add-Content -Path $registro -Encoding utf8 }
 
-# Una sola ejecución a la vez (el cerrojo caduca a las 2 horas por si una se quedó colgada)
+# Una sola ejecución a la vez. El cerrojo guarda el PID: si ese proceso ya no existe (se apagó el PC,
+# se cortó la ejecución…), el cerrojo está huérfano y se ignora. Caduca igualmente a la hora.
 $cerrojo = Join-Path $raiz '.cache\actualizar-local.lock'
-if ((Test-Path $cerrojo) -and (Get-Item $cerrojo).LastWriteTime -gt (Get-Date).AddHours(-2)) { Anotar 'Omitida: ya hay otra en marcha'; exit 0 }
+if (Test-Path $cerrojo) {
+    $pidPrevio = 0; [int]::TryParse((Get-Content $cerrojo -Raw).Trim(), [ref]$pidPrevio) | Out-Null
+    $vivo = $pidPrevio -and (Get-Process -Id $pidPrevio -ErrorAction SilentlyContinue)
+    if ($vivo -and (Get-Item $cerrojo).LastWriteTime -gt (Get-Date).AddHours(-1)) { Anotar 'Omitida: ya hay otra en marcha'; exit 0 }
+}
 Set-Content -Path $cerrojo -Value $PID
 
 try {
@@ -43,14 +48,17 @@ try {
     git commit --quiet -m "Precios actualizados desde el PC $(Get-Date -Format 'yyyy-MM-dd HH:mm')" 2>&1 | Out-Null
     git push --quiet origin HEAD:main 2>&1 | Out-Null
     if ($LASTEXITCODE -ne 0) {
-        # Alguien subió algo mientras tanto (GitHub Actions o tú): se intenta encima una vez
+        # Alguien subió algo mientras tanto (GitHub Actions o tú): se pone encima. En los trozos
+        # en conflicto ganan los precios de esta consulta, que son los más recientes.
         git fetch --quiet origin 2>&1 | Out-Null
-        git rebase --quiet origin/main 2>&1 | Out-Null
+        git rebase --quiet -X theirs origin/main 2>&1 | Out-Null
         if ($LASTEXITCODE -ne 0) {
             git rebase --abort 2>&1 | Out-Null
             Anotar 'Descartada: conflicto con otra actualización (se reintenta en la próxima hora)'
             exit 0
         }
+        node -e "for (const f of ['src/data/games.json','src/data/historial.json']) JSON.parse(require('fs').readFileSync(f,'utf8'))" 2>&1 | Out-Null
+        if ($LASTEXITCODE -ne 0) { Anotar 'Descartada: JSON inválido tras combinar con otra actualización'; exit 0 }
         git push --quiet origin HEAD:main 2>&1 | Out-Null
     }
     if ($LASTEXITCODE -eq 0) { Anotar "Subida. $resumen" } else { Anotar 'Error al subir a GitHub (git push)' }
