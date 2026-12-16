@@ -256,15 +256,6 @@
           "consultado": "2026-12-16"
         },
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 69.99,
-          "url": "https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847",
-          "nombre": "Donkey Kong Bananza Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-16"
-        },
-        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 69.99,
@@ -487,8 +478,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.69,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
+        "minimo": 59.68,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -507,9 +498,9 @@
           "consultado": "2026-12-16"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 59.69,
+          "precio": 59.68,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -1017,15 +1008,6 @@
           "precio": 69.99,
           "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
           "nombre": "Pokémon Pokopia - Switch 2",
-          "consultado": "2026-12-16"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-16"
         },
         {
@@ -1978,8 +1960,8 @@
           "tipo": "usado",
           "precio": 58,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334126973",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (58 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (58 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -2675,8 +2657,8 @@
         },
         "usado": {
           "precio": 58.49,
-          "fecha": "2026-12-16T18:55Z",
-          "desde": "2026-12-16T18:55Z",
+          "fecha": "2026-12-16T19:04Z",
+          "desde": "2026-12-16T19:04Z",
           "maximo": 58.49
         },
         "digital": {
@@ -3278,7 +3260,6 @@
           "precio": 59.99,
           "url": "https://www.game.es/animal-crossing-new-horizons-nsw2-edition-nintendo-switch-2/253264",
           "nombre": "Animal Crossing New Horizons NSW2 Edition Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-16"
         },
         {
@@ -5210,9 +5191,9 @@
           "consultado": "2026-12-16"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 55.57,
+          "precio": 55.56,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DAVE THE DIVER - COMPLETE EDITION, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -18679,8 +18660,8 @@
     "nsuid": "70010000111120",
     "precios": {
       "nuevo": {
-        "minimo": 55.99,
-        "tienda": "MediaMarkt",
+        "minimo": 63.31,
+        "tienda": "MediaMarkt · vendido por Bricoymas",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html"
       },
       "usado": {
@@ -18703,11 +18684,12 @@
           "consultado": "2026-12-16"
         },
         {
-          "tienda": "MediaMarkt",
+          "tienda": "MediaMarkt · vendido por Bricoymas",
           "tipo": "nuevo",
-          "precio": 55.99,
+          "precio": 63.31,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html",
-          "nombre": "Nintendo Switch 2 Digimon Story Time Stranger (Game Key Card)",
+          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DIGIMON STORY: TIME STRANGER, Aventura",
+          "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-16"
         },
         {
@@ -18953,9 +18935,9 @@
     "nsuid": "70010000105176",
     "precios": {
       "nuevo": {
-        "minimo": 53.36,
-        "tienda": "MediaMarkt · vendido por ShopInpex",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-game-key-card-deportes-170241550.html"
+        "minimo": 39.55,
+        "tienda": "MediaMarkt · vendido por Bricoymas",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-ns2-juego-de-lucha-172073589.html"
       },
       "usado": {
         "minimo": 29,
@@ -18967,6 +18949,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K26-Edicion-Estandar-3018249.html"
       },
       "ofertas": [
+        {
+          "tienda": "MediaMarkt · vendido por Bricoymas",
+          "tipo": "nuevo",
+          "precio": 39.55,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-ns2-juego-de-lucha-172073589.html",
+          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 WWE 2K26 STANDARD EDITION, Juego de lucha",
+          "nota": "vendedor externo del marketplace",
+          "consultado": "2026-12-16"
+        },
         {
           "tienda": "MediaMarkt · vendido por ShopInpex",
           "tipo": "nuevo",
@@ -19006,8 +18997,8 @@
       "actualizado": "2026-12-16",
       "minimos": {
         "nuevo": {
-          "precio": 53.36,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 39.55,
+          "fecha": "2026-12-16T19:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 53.36
         },
@@ -19023,6 +19014,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 53.36,
+        "ahora": 39.55,
+        "pct": 26,
+        "fecha": "2026-12-16T19:04Z"
       }
     },
     "fisico": true,
@@ -19910,8 +19908,8 @@
           "tipo": "usado",
           "precio": 15,
           "url": "https://es.wallapop.com/item/monopoly-star-wars-heroes-vs-villains-switch-2-1329553871",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (15 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (15 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -21263,9 +21261,9 @@
     "nsuid": "70010000118032",
     "precios": {
       "nuevo": {
-        "minimo": 61.82,
-        "tienda": "MediaMarkt · vendido por Bricoymas",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragons-dogma-2-dark-arisen-ns2-accion-181190122.html"
+        "minimo": 61.81,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-dragons-dogma-2-dark-arisen-game-key-card-1669772.html"
       },
       "usado": {
         "minimo": 49.95,
@@ -21279,10 +21277,10 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Bricoymas",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 61.82,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragons-dogma-2-dark-arisen-ns2-accion-181190122.html",
+          "precio": 61.81,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-dragons-dogma-2-dark-arisen-game-key-card-1669772.html",
           "nombre": "Juego Nintendo Switch 2  - Dragon's Dogma 2 Dark Arisen NS2, Acción",
           "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-16"
@@ -21309,8 +21307,8 @@
       "actualizado": "2026-12-16",
       "minimos": {
         "nuevo": {
-          "precio": 61.82,
-          "fecha": "2026-12-16T12:03Z",
+          "precio": 61.81,
+          "fecha": "2026-12-16T19:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 66.32
         },
@@ -21326,13 +21324,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 66.32,
-        "ahora": 61.82,
-        "pct": 7,
-        "fecha": "2026-12-16T12:03Z"
       }
     },
     "fisico": true,
@@ -21423,9 +21414,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201011169-final-fantasy-resonance-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 49.5,
+        "minimo": 49,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-final-fantasy-resonance-switch-2-1324575964"
+        "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327"
       },
       "digital": {
         "precio": 59.99,
@@ -21451,10 +21442,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.5,
-          "url": "https://es.wallapop.com/item/precintado-final-fantasy-resonance-switch-2-1324575964",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (49.99 €)",
+          "precio": 49,
+          "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (49 €)",
           "consultado": "2026-12-16"
         }
       ],
@@ -22331,7 +22322,7 @@
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 35.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2-accion-179667810.html",
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html",
           "nombre": "Nintendo Switch 2 Godzilla: Destroy All Monsters Melee Remastered",
           "agotado": true,
           "consultado": "2026-12-16"
@@ -22758,7 +22749,7 @@
         },
         "usado": {
           "precio": 39.5,
-          "fecha": "2026-12-16T18:55Z",
+          "fecha": "2026-12-16T19:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 40
         },
@@ -23838,11 +23829,7 @@
     ],
     "nsuid": "70010000118042",
     "precios": {
-      "nuevo": {
-        "minimo": 52.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-moonlighter-2-the-endless-vault-1678557.html"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 22.49,
@@ -23856,6 +23843,7 @@
           "precio": 52.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-moonlighter-2-the-endless-vault-1678557.html",
           "nombre": "Nintendo Switch 2 Moonlighter 2: The Endless Vault",
+          "agotado": true,
           "consultado": "2026-12-16"
         }
       ],
@@ -23870,12 +23858,6 @@
       },
       "actualizado": "2026-12-16",
       "minimos": {
-        "nuevo": {
-          "precio": 52.9,
-          "fecha": "2026-12-15T21:03Z",
-          "desde": "2026-12-15T21:03Z",
-          "maximo": 52.99
-        },
         "digital": {
           "precio": 22.49,
           "fecha": "2026-12-15T19:28Z",
