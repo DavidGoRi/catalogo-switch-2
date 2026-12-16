@@ -188,6 +188,18 @@ El script respeta `robots.txt`, espera 1,5 s entre peticiones a la misma web, se
 
 **Actualización cada hora:** `.github/workflows/prices.yml` ejecuta el script en GitHub Actions dos veces por hora (minutos 7 y 37) y sube `games.json`, `historial.json` y `PRECIOS.md` solo si cambian. Son dos porque GitHub avisa de que puede retrasar o saltarse ejecuciones programadas (llegó a no lanzar ninguna en 14 horas). Si al subir choca con una actualización del PC, en los trozos en conflicto ganan los precios más recientes y se comprueba que el JSON sigue siendo válido. Cada ejecución completa guarda su hora en `src/data/meta.json`, y al publicar, `pages.yml` toma la hora de la última ejecución correcta, así que la cabecera de la web muestra cuándo se comprobaron los precios ("hace 12 minutos"). El punto se pone ámbar si la última comprobación tiene más de 3 horas.
 
+**Disparador externo (cron-job.org):** como el `schedule` de GitHub no se llegó a lanzar nunca en este repositorio, un servicio gratuito, [cron-job.org](https://cron-job.org), pide a GitHub cada 30 minutos que ejecute `prices.yml`. Para configurarlo:
+
+1. **Token de GitHub** (solo puede lanzar los workflows de este repositorio): *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*. Pon un nombre (`cron-job.org precios`), la caducidad más larga que permita, *Repository access → Only select repositories →* `catalogo-switch-2` y, en *Permissions*, **Actions: Read and write** (nada más). Copia el token: solo se muestra una vez.
+2. **Tarea en cron-job.org** (*Create cronjob*):
+   - URL: `https://api.github.com/repos/DavidGoRi/catalogo-switch-2/actions/workflows/prices.yml/dispatches`
+   - Horario: cada 30 minutos (personalizado: minutos 7 y 37 de cada hora).
+   - En *Advanced*: método **POST**; cabeceras `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28` y `Content-Type: application/json`; cuerpo `{"ref":"main"}`.
+   - Activa el aviso por correo si falla.
+3. Pulsa *Test run*: debe responder **204** y aparecer una ejecución "workflow_dispatch" en la pestaña *Actions*.
+
+Si dos ejecuciones coinciden, la segunda espera a que termine la primera (`concurrency`). Cuando caduque el token, cron-job.org empezará a recibir 401: genera otro y cámbialo en la cabecera.
+
 Desde los servidores de GitHub, MediaMarkt y Wallapop responden con 403. Por eso hay también una actualización desde tu PC (abajo); un precio conservado solo lleva ⚠️ si es de otro día.
 
 **Actualización desde tu PC:** `scripts/actualizar-local.ps1` hace lo mismo que el workflow desde tu conexión: consulta todas las tiendas y, si algo ha cambiado, hace commit y push (lo que vuelve a publicar la web). Trabaja en una **copia aparte** del repositorio (un `git worktree` en `%LOCALAPPDATA%\CatalogoSwitch2\copia-precios`, que crea la primera vez), nunca en tu carpeta: puedes seguir editando el proyecto mientras se ejecuta, que no tocará tus cambios. Si al subir choca con otra actualización, se pone encima (en los conflictos ganan sus precios, que son los más recientes). El cerrojo `.cache/actualizar-local.lock` guarda el PID y se ignora si ese proceso ya no existe. Deja un resumen en `.cache/actualizar-local.log`.
