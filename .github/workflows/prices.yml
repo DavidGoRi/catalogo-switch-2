@@ -41,7 +41,7 @@ jobs:
           git commit -m "Precios actualizados $(date -u '+%F %H:%M') UTC"
           # Si el PC subió precios mientras tanto, en los trozos en conflicto ganan los de esta consulta (son más recientes)
           for intento in 1 2 3; do
-            git pull --rebase -X theirs || { git rebase --abort; echo "No se pudo combinar"; exit 1; }
+            git pull --rebase --autostash -X theirs || { git rebase --abort; echo "No se pudo combinar"; exit 1; }
             node -e "for (const f of ['src/data/games.json','src/data/historial.json']) JSON.parse(require('fs').readFileSync(f,'utf8'))" \
               || { echo "JSON inválido tras combinar: se descarta esta consulta"; exit 1; }
             git push && exit 0
