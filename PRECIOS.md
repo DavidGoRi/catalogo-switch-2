@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
 | El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 170 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
@@ -312,7 +312,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Digimon-Story-Time-Stranger-3016718.html
 
 ### Dinkum – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html
+- ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html
 
 ### Disgaea 7 Complete
 - Nuevo — GAME — 49,99 € — https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237
@@ -599,7 +599,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 14,62 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Silksong-Nintendo-Switch-2-Edition-2908803.html
 
 ### hololive Treasure Mountain MegaPack – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 22,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/hololive-Treasure-Mountain-MegaPack-Nintendo-Switch-2-Edition-3199757.html (pack de mejora: 2,99 €)
+- ⭐ Digital — eShop — 17,93 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/hololive-Treasure-Mountain-MegaPack-Nintendo-Switch-2-Edition-3199757.html (pack de mejora: 2,69 €)
 
 ### HOT WHEELS Infinite Rush
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200985126-hot-wheels-infinite-rush-nintendo-switch-2/

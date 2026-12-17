@@ -8185,26 +8185,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html"
+        "precio": 13.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html",
+        "precioNormal": 19.99,
         "nombre": "Dinkum – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 13.99,
+          "fecha": "2026-12-17T16:25Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 13.99,
+        "pct": 30,
+        "fecha": "2026-12-17T16:25Z"
       }
     },
     "fisico": false
@@ -11208,28 +11217,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 22.99,
+        "precio": 17.93,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/hololive-Treasure-Mountain-MegaPack-Nintendo-Switch-2-Edition-3199757.html",
-        "precioMejora": 2.99
+        "precioMejora": 2.69,
+        "precioNormal": 22.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 22.99,
+        "precio": 17.93,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/hololive-Treasure-Mountain-MegaPack-Nintendo-Switch-2-Edition-3199757.html",
-        "precioMejora": 2.99,
+        "precioMejora": 2.69,
+        "precioNormal": 22.99,
         "nombre": "hololive Treasure Mountain MegaPack – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 22.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 17.93,
+          "fecha": "2026-12-17T16:25Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 22.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 22.99,
+        "ahora": 17.93,
+        "pct": 22,
+        "fecha": "2026-12-17T16:25Z"
       }
     },
     "fisico": false
