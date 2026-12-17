@@ -18,11 +18,11 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
-| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
+| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
+| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 103 |
 
@@ -96,7 +96,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 24,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Astral-Ascent-Nintendo-Switch-2-Edition-3217666.html
 
 ### Atelier Yumia: The Alchemist of Memories & the Envisioned Land – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Atelier-Yumia-La-alquimista-de-los-recuerdos-y-la-tierra-imaginada-Nintendo-Switch-2-Edition-3118092.html (pack de mejora: 10,00 €)
+- ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Atelier-Yumia-La-alquimista-de-los-recuerdos-y-la-tierra-imaginada-Nintendo-Switch-2-Edition-3118092.html (pack de mejora: 4,00 €)
 
 ### Azure Striker Gunvolt Trilogy Enhanced – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 31,29 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Azure-Striker-Gunvolt-Trilogy-Enhanced-Nintendo-Switch-2-Edition-3216846.html (pack de mejora: 6,80 €)
@@ -125,7 +125,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 9,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Dungeon-Nintendo-Switch-2-Edition-3181502.html
 
 ### Blood: Refreshed Supply – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html
+- ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html
 
 ### Blue Prince
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A201081658-blue-prince-nintendo-switch-2/
@@ -189,7 +189,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 9,61 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cast-n-Chill-Nintendo-Switch-2-Edition-2981218.html
 
 ### Chippy & Noppo – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 21,79 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Chippy-Noppo-Nintendo-Switch-2-Edition-3104859.html (pack de mejora: 2,29 €)
+- ⭐ Digital — eShop — 8,71 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Chippy-Noppo-Nintendo-Switch-2-Edition-3104859.html (pack de mejora: 2,29 €)
 
 ### ChromaGun 2: Dye Hard
 - ⭐ Nuevo — MediaMarkt · vendido por Blan SRL ES — 42,69 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-chromagun-2-dye-hard-aventura-166737045.html (vendedor externo del marketplace)
@@ -404,7 +404,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/dynasty-warriors-origins-nintendo-switch-2/252894
 - Nuevo — MediaMarkt · vendido por Electro MGD — 82,60 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 41,47 € — https://es.wallapop.com/item/precintado-dynasty-warriors-origins-switch-2-1234762096 (mediana de 4 anuncios; enlace al más cercano (39.95 €))
-- ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DYNASTY-WARRIORS-ORIGINS-2987854.html
+- ⭐ Digital — eShop — 52,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DYNASTY-WARRIORS-ORIGINS-2987854.html
 
 ### EA SPORTS FC 26
 - Nuevo — GAME — 29,99 € — https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617
@@ -622,7 +622,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hyrule-Warriors-La-era-del-destierro-2789659.html
 
 ### Inazuma Eleven: Victory Road – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 72,26 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/INAZUMA-ELEVEN-Heroes-Victory-Road-Nintendo-Switch-2-Edition-2950552.html (pack de mejora: 2,27 €)
+- ⭐ Digital — eShop — 43,35 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/INAZUMA-ELEVEN-Heroes-Victory-Road-Nintendo-Switch-2-Edition-2950552.html (pack de mejora: 2,27 €)
 
 ### Indiana Jones y el Gran Círculo
 - ⭐ Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200805235-indiana-jones-y-el-gran-circulo-nintendo-switch-2/
@@ -880,7 +880,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/
 - Nuevo — GAME — 44,99 € — https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538
 - ⭐ Usado — Wallapop — 37,00 € — https://es.wallapop.com/item/mortal-kombat-legacy-kollection-switch-2-nuevo-1330657412 (mediana de 8 anuncios; enlace al más cercano (35 €))
-- ⭐ Digital — eShop — 19,59 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html
+- ⭐ Digital — eShop — 48,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html
 
 ### Mouse Work
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mouse-Work-3239961.html
@@ -973,7 +973,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Outbound
 - Nuevo — GAME — 49,99 € — https://www.game.es/outbound-nintendo-switch-2/255045
-- ⭐ Digital — eShop — 24,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html
+- ⭐ Digital — eShop — 17,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html
 
 ### Outlaws + Handful of Missions: Remaster – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html
@@ -1193,7 +1193,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 22,74 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html
 
 ### SnowRunner
-- Nuevo — GAME — 39,99 € — https://www.game.es/snowrunner-nintendo-switch-2/257989
+- Nuevo — GAME — 24,99 € — https://www.game.es/snowrunner-nintendo-switch-2/257989
 - ⭐ Nuevo — MediaMarkt · vendido por Electro MGD — 44,98 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-snowrunner-para-nintendo-switch-2-estandar-genero-simulaciones-simulaciones-179788108.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por Bricoymas — 53,66 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-snowrunner-ns2-simulaciones-179544552.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/snowrunner-switch2-nuevo-1331370608 (mediana de 2 anuncios; enlace al más cercano (30 €))
@@ -1344,7 +1344,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Survival-Kids-2807680.html
 
 ### System Shock 2: 25th Anniversary Remaster – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html
+- ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html
 
 ### Tales of ARISE - Beyond the Dawn Edition
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200291733-tales-of-arise-beyond-the-dawn-edition-nintendo-switch-2-gkc/
@@ -1389,7 +1389,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 34,99 € — https://www.game.es/the-disney-afternoon-collection-nintendo-switch-2/256383
 - Nuevo — MediaMarkt — 35,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-disney-afternoon-collection-aventura-170246362.html
 - Nuevo — MediaMarkt · vendido por Electro MGD — 51,07 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-disney-afternoon-collection-para-nintendo-switch-2-edicion-estandar-plataformas-177708473.html (vendedor externo del marketplace)
-- ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html
+- ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html
 
 ### The Drifter – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 15,60 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html
@@ -1411,7 +1411,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Eminence-in-Shadow-Phantom-Echoes-3255100.html
 
 ### The Exit 8 – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 4,99 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/The-Exit-8-Nintendo-Switch-2-Edition-2905014.html (pack de mejora: 1,00 €)
+- ⭐ Digital — eShop — 3,49 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/The-Exit-8-Nintendo-Switch-2-Edition-2905014.html (pack de mejora: 1,00 €)
 
 ### The Fox's Way Home – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 18,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Fox-s-Way-Home-Nintendo-Switch-2-Edition-3037228.html (pack de mejora: 2,99 €)
@@ -1546,7 +1546,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt · vendido por Electro MGD — 65,52 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wild-hearts-s-accion-155720639.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por BabyActive — 76,60 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wild-hearts-s-accion-171382263.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 29,95 € — https://es.wallapop.com/item/wild-hearts-s-nintendo-switch-2-1287296067 (mediana de 2 anuncios; enlace al más cercano (20 €))
-- ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WILD-HEARTS-S-2848001.html
+- ⭐ Digital — eShop — 7,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WILD-HEARTS-S-2848001.html
 
 ### Wild n Chill – Nintendo Switch 2 Edition
 - Sin precios encontrados
@@ -1554,7 +1554,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Wo Long: Fallen Dynasty Complete Edition
 - ⭐ Nuevo — MediaMarkt — 65,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wo-long-fallen-dynasty-complete-edition-ns2-juego-de-rol-181192442.html
 - ⭐ Usado — Wallapop — 51,00 € — https://es.wallapop.com/item/wo-long-fallen-dynasty-complete-edition-switch-1296718535 (mediana de 2 anuncios; enlace al más cercano (56.99 €))
-- ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Wo-Long-Fallen-Dynasty-Complete-Edition-3144155.html
+- ⭐ Digital — eShop — 41,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Wo-Long-Fallen-Dynasty-Complete-Edition-3144155.html
 
 ### Wobbly Life – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 22,49 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Wobbly-Life-Nintendo-Switch-2-Edition-3154550.html (pack de mejora: 4,99 €)
