@@ -244,8 +244,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/donkey-kong-bananza-switch-2/259550",
-          "nombre": "Donkey Kong Bananza - Switch 2",
+          "url": "https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847",
+          "nombre": "Donkey Kong Bananza Nintendo Switch 2",
           "consultado": "2026-12-17"
         },
         {
@@ -396,26 +396,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fast-Fusion-2807412.html"
+        "precio": 9.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fast-Fusion-2807412.html",
+        "precioNormal": 14.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 9.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fast-Fusion-2807412.html",
+        "precioNormal": 14.99,
         "nombre": "Fast Fusion",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 9.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 9.99,
+        "pct": 33,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false,
@@ -999,8 +1008,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
           "consultado": "2026-12-17"
         },
         {
@@ -2235,7 +2244,7 @@
       "nuevo": {
         "minimo": 69.99,
         "tienda": "GAME",
-        "url": "https://www.game.es/duskbloods-nintendo-switch-2/270949"
+        "url": "https://www.game.es/the-duskbloods-nintendo-switch-2/270949"
       },
       "usado": null,
       "digital": {
@@ -2247,7 +2256,7 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/duskbloods-nintendo-switch-2/270949",
+          "url": "https://www.game.es/the-duskbloods-nintendo-switch-2/270949",
           "nombre": "The Duskbloods Nintendo Switch 2",
           "consultado": "2026-12-17"
         }
@@ -4029,9 +4038,10 @@
         "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-sw2-73128-1235419089"
       },
       "digital": {
-        "precio": 69.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Rune-Factory-Guardians-of-Azuma-Nintendo-Switch-2-Edition-2807475.html",
-        "precioMejora": 10
+        "precioMejora": 10,
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -4064,9 +4074,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Rune-Factory-Guardians-of-Azuma-Nintendo-Switch-2-Edition-2807475.html",
         "precioMejora": 10,
+        "precioNormal": 69.99,
         "nombre": "Rune Factory: Guardians of Azuma Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -4085,11 +4096,18 @@
           "maximo": 40
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 34.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 34.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -4178,28 +4196,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 69.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sid-Meier-s-Civilization-VII-Nintendo-Switch-2-Edition-2799402.html",
-        "precioMejora": 9.99
+        "precioMejora": 4.99,
+        "precioNormal": 69.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sid-Meier-s-Civilization-VII-Nintendo-Switch-2-Edition-2799402.html",
-        "precioMejora": 9.99,
+        "precioMejora": 4.99,
+        "precioNormal": 69.99,
         "nombre": "Sid Meier’s Civilization® VII – Nintendo Switch 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 34.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 34.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -4288,28 +4315,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 59.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Romancing-SaGa-2-Revenge-of-the-Seven-Nintendo-Switch-2-Edition-2882156.html",
-        "precioMejora": 9.99
+        "precioMejora": 9.99,
+        "precioNormal": 59.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Romancing-SaGa-2-Revenge-of-the-Seven-Nintendo-Switch-2-Edition-2882156.html",
         "precioMejora": 9.99,
+        "precioNormal": 59.99,
         "nombre": "Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 23.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -4405,9 +4441,10 @@
         "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-nuevo-1289170036"
       },
       "digital": {
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Story-of-Seasons-Grand-Bazaar-Nintendo-Switch-2-Edition-2807329.html",
-        "precioMejora": 10
+        "precioMejora": 10,
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -4448,9 +4485,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Story-of-Seasons-Grand-Bazaar-Nintendo-Switch-2-Edition-2807329.html",
         "precioMejora": 10,
+        "precioNormal": 59.99,
         "nombre": "Story of Seasons: Grand Bazaar Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -4469,11 +4507,18 @@
           "maximo": 32.45
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 35.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 35.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -4618,8 +4663,9 @@
         "url": "https://es.wallapop.com/item/hollow-knight-silksong-nintendo-switch-2-1334784062"
       },
       "digital": {
-        "precio": 19.5,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Silksong-Nintendo-Switch-2-Edition-2908803.html"
+        "precio": 14.62,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Silksong-Nintendo-Switch-2-Edition-2908803.html",
+        "precioNormal": 19.5
       },
       "ofertas": [
         {
@@ -4651,8 +4697,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.5,
+        "precio": 14.62,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Silksong-Nintendo-Switch-2-Edition-2908803.html",
+        "precioNormal": 19.5,
         "nombre": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -4671,11 +4718,18 @@
           "maximo": 41.5
         },
         "digital": {
-          "precio": 19.5,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 14.62,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.5
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.5,
+        "ahora": 14.62,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -4710,26 +4764,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 13.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lynked-Banner-of-the-Spark-Nintendo-Switch-2-Edition-2916211.html"
+        "precio": 3.37,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lynked-Banner-of-the-Spark-Nintendo-Switch-2-Edition-2916211.html",
+        "precioNormal": 13.49
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 13.49,
+        "precio": 3.37,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lynked-Banner-of-the-Spark-Nintendo-Switch-2-Edition-2916211.html",
+        "precioNormal": 13.49,
         "nombre": "Lynked: Banner of the Spark – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 13.49,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 3.37,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 13.49
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 13.49,
+        "ahora": 3.37,
+        "pct": 75,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -4764,28 +4827,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 12.79,
+        "precio": 8.05,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html",
-        "precioMejora": 4.99
+        "precioMejora": 3.99,
+        "precioNormal": 12.79
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 12.79,
+        "precio": 8.05,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html",
-        "precioMejora": 4.99,
+        "precioMejora": 3.99,
+        "precioNormal": 12.79,
         "nombre": "KUUKIYOMI 4: Consider It Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 12.79,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 8.05,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 12.79
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 12.79,
+        "ahora": 8.05,
+        "pct": 37,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -4991,26 +5063,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/FINAL-FANTASY-TACTICS-The-Ivalice-Chronicles-Nintendo-Switch-2-Edition-2881480.html"
+        "precio": 35.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/FINAL-FANTASY-TACTICS-The-Ivalice-Chronicles-Nintendo-Switch-2-Edition-2881480.html",
+        "precioNormal": 59.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/FINAL-FANTASY-TACTICS-The-Ivalice-Chronicles-Nintendo-Switch-2-Edition-2881480.html",
+        "precioNormal": 59.99,
         "nombre": "FINAL FANTASY TACTICS - The Ivalice Chronicles Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 35.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 35.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -5401,28 +5482,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 49.99,
+        "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hello-Kitty-Island-Adventure-Nintendo-Switch-2-Edition-2963361.html",
-        "precioMejora": 9.99
+        "precioMejora": 9.99,
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hello-Kitty-Island-Adventure-Nintendo-Switch-2-Edition-2963361.html",
         "precioMejora": 9.99,
+        "precioNormal": 49.99,
         "nombre": "Hello Kitty Island Adventure Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 24.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 24.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -5539,26 +5629,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/ONE-PIECE-PIRATE-WARRIORS-4-Nintendo-Switch-2-Edition-2970486.html"
+        "precio": 9.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/ONE-PIECE-PIRATE-WARRIORS-4-Nintendo-Switch-2-Edition-2970486.html",
+        "precioNormal": 39.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 9.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/ONE-PIECE-PIRATE-WARRIORS-4-Nintendo-Switch-2-Edition-2970486.html",
+        "precioNormal": 39.99,
         "nombre": "ONE PIECE: PIRATE WARRIORS 4 Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 9.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 9.99,
+        "pct": 75,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -5671,26 +5770,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Red-Dead-Redemption-Nintendo-Switch-2-Edition-2977386.html"
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Red-Dead-Redemption-Nintendo-Switch-2-Edition-2977386.html",
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Red-Dead-Redemption-Nintendo-Switch-2-Edition-2977386.html",
+        "precioNormal": 49.99,
         "nombre": "Red Dead Redemption: Nintendo Switch 2™ Edition ",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 19.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 19.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -5725,26 +5833,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Simogo-Legacy-Collection-Nintendo-Switch-2-Edition-2961967.html"
+        "precio": 10.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Simogo-Legacy-Collection-Nintendo-Switch-2-Edition-2961967.html",
+        "precioNormal": 14.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 10.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Simogo-Legacy-Collection-Nintendo-Switch-2-Edition-2961967.html",
+        "precioNormal": 14.99,
         "nombre": "Simogo Legacy Collection - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 10.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 10.49,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -5782,9 +5899,10 @@
         "url": "https://es.wallapop.com/item/sonic-racing-crossworlds-nintendo-switch-2-1329905152"
       },
       "digital": {
-        "precio": 39.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sonic-Racing-CrossWorlds-Nintendo-Switch-2-Edition-2979727.html",
-        "precioMejora": 1
+        "precioMejora": 1,
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -5809,9 +5927,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sonic-Racing-CrossWorlds-Nintendo-Switch-2-Edition-2979727.html",
         "precioMejora": 1,
+        "precioNormal": 39.99,
         "nombre": "Sonic Racing: CrossWorlds - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -5824,11 +5943,18 @@
           "maximo": 47
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 19.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 19.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -6086,28 +6212,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 65.99,
+        "precio": 39.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/A-Train-All-Aboard-Tourism-Nintendo-Switch-2-Edition-2968766.html",
-        "precioMejora": 5.99
+        "precioMejora": 2.99,
+        "precioNormal": 65.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 65.99,
+        "precio": 39.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/A-Train-All-Aboard-Tourism-Nintendo-Switch-2-Edition-2968766.html",
-        "precioMejora": 5.99,
+        "precioMejora": 2.99,
+        "precioNormal": 65.99,
         "nombre": "A-Train: All Aboard! Tourism Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 65.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 39.59,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 65.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 65.99,
+        "ahora": 39.59,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -6197,26 +6332,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 14.79,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cast-n-Chill-Nintendo-Switch-2-Edition-2981218.html"
+        "precio": 9.61,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cast-n-Chill-Nintendo-Switch-2-Edition-2981218.html",
+        "precioNormal": 14.79
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.79,
+        "precio": 9.61,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Cast-n-Chill-Nintendo-Switch-2-Edition-2981218.html",
+        "precioNormal": 14.79,
         "nombre": "Cast n Chill - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 14.79,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 9.61,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.79
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.79,
+        "ahora": 9.61,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -6385,28 +6529,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 10.73,
+        "precio": 1.07,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/PRITTO-PRISONER-Nintendo-Switch-2-Edition-2984352.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 10.73
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 10.73,
+        "precio": 1.07,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/PRITTO-PRISONER-Nintendo-Switch-2-Edition-2984352.html",
         "precioMejora": 0.99,
+        "precioNormal": 10.73,
         "nombre": "PRITTO PRISONER - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 10.73,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 1.07,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 10.73
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 10.73,
+        "ahora": 1.07,
+        "pct": 90,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -6662,26 +6815,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Core-Keeper-Nintendo-Switch-2-Edition-3015088.html"
+        "precio": 11.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Core-Keeper-Nintendo-Switch-2-Edition-3015088.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 11.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Core-Keeper-Nintendo-Switch-2-Edition-3015088.html",
+        "precioNormal": 19.99,
         "nombre": "Core Keeper – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 11.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 11.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -6985,8 +7147,9 @@
         "url": "https://es.wallapop.com/item/hollow-knight-nintendo-switch-2-edition-1328422185"
       },
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Nintendo-Switch-2-Edition-3016593.html"
+        "precio": 7.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Nintendo-Switch-2-Edition-3016593.html",
+        "precioNormal": 14.99
       },
       "ofertas": [
         {
@@ -7019,8 +7182,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 7.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hollow-Knight-Nintendo-Switch-2-Edition-3016593.html",
+        "precioNormal": 14.99,
         "nombre": "Hollow Knight – Nintendo Switch 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -7039,11 +7203,18 @@
           "maximo": 36.9
         },
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 7.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 7.49,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -7237,26 +7408,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Nintendo-Switch-2-Edition-3029193.html"
+        "precio": 7.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Nintendo-Switch-2-Edition-3029193.html",
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 7.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Nintendo-Switch-2-Edition-3029193.html",
+        "precioNormal": 29.99,
         "nombre": "Subnautica - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 7.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 7.49,
+        "pct": 75,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -7291,26 +7471,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Below-Zero-Nintendo-Switch-2-Edition-3029195.html"
+        "precio": 7.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Below-Zero-Nintendo-Switch-2-Edition-3029195.html",
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 7.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Subnautica-Below-Zero-Nintendo-Switch-2-Edition-3029195.html",
+        "precioNormal": 29.99,
         "nombre": "Subnautica: Below Zero - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 7.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 7.49,
+        "pct": 75,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -7583,7 +7772,7 @@
       "digital": {
         "precio": 54.98,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/R-Type-Tactics-I-II-Cosmos-Nintendo-Switch-2-Edition-3122736.html",
-        "precioMejora": 4.99
+        "precioMejora": 3.99
       },
       "ofertas": [],
       "digitalOferta": {
@@ -7591,7 +7780,7 @@
         "tipo": "digital",
         "precio": 54.98,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/R-Type-Tactics-I-II-Cosmos-Nintendo-Switch-2-Edition-3122736.html",
-        "precioMejora": 4.99,
+        "precioMejora": 3.99,
         "nombre": "R-Type Tactics I • II Cosmos – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -7885,26 +8074,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 32.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Tales-of-the-Shire-A-The-Lord-of-The-Rings-Game-Nintendo-Switch-2-Edition-3054164.html"
+        "precio": 16.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Tales-of-the-Shire-A-The-Lord-of-The-Rings-Game-Nintendo-Switch-2-Edition-3054164.html",
+        "precioNormal": 32.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 32.99,
+        "precio": 16.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Tales-of-the-Shire-A-The-Lord-of-The-Rings-Game-Nintendo-Switch-2-Edition-3054164.html",
+        "precioNormal": 32.99,
         "nombre": "Tales of the Shire: A The Lord of The Rings™ Game – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 32.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 16.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 32.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 32.99,
+        "ahora": 16.49,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -8588,26 +8786,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 20.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Mina-the-Hollower-Nintendo-Switch-2-Edition-3106244.html"
+        "precio": 16.39,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Mina-the-Hollower-Nintendo-Switch-2-Edition-3106244.html",
+        "precioNormal": 20.49
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 20.49,
+        "precio": 16.39,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Mina-the-Hollower-Nintendo-Switch-2-Edition-3106244.html",
+        "precioNormal": 20.49,
         "nombre": "Mina the Hollower - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 20.49,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 16.39,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 20.49
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 20.49,
+        "ahora": 16.39,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -8976,26 +9183,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.5,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html"
+        "precio": 15.6,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html",
+        "precioNormal": 19.5
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.5,
+        "precio": 15.6,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html",
+        "precioNormal": 19.5,
         "nombre": "The Drifter – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.5,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 15.6,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.5
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.5,
+        "ahora": 15.6,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -9220,28 +9436,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 24.99,
+        "precio": 16.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Botany-Manor-Nintendo-Switch-2-Edition-3132952.html",
-        "precioMejora": 3.99
+        "precioMejora": 3.99,
+        "precioNormal": 24.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 24.99,
+        "precio": 16.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Botany-Manor-Nintendo-Switch-2-Edition-3132952.html",
         "precioMejora": 3.99,
+        "precioNormal": 24.99,
         "nombre": "Botany Manor – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 24.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 16.24,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 24.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 24.99,
+        "ahora": 16.24,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -9279,9 +9504,10 @@
       },
       "usado": null,
       "digital": {
-        "precio": 39.99,
+        "precio": 31.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moonlight-Peaks-Nintendo-Switch-2-Edition-3115563.html",
-        "precioMejora": 5
+        "precioMejora": 5,
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -9314,9 +9540,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 31.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moonlight-Peaks-Nintendo-Switch-2-Edition-3115563.html",
         "precioMejora": 5,
+        "precioNormal": 39.99,
         "nombre": "Moonlight Peaks – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -9329,11 +9556,18 @@
           "maximo": 49.99
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 31.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 31.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -9432,28 +9666,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 54.98,
+        "precio": 43.98,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/STARBITES-Nintendo-Switch-2-Edition-3139943.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 54.98
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 54.98,
+        "precio": 43.98,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/STARBITES-Nintendo-Switch-2-Edition-3139943.html",
         "precioMejora": 4.99,
+        "precioNormal": 54.98,
         "nombre": "STARBITES - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 54.98,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 43.98,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 54.98
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 54.98,
+        "ahora": 43.98,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -9592,9 +9835,10 @@
       },
       "usado": null,
       "digital": {
-        "precio": 29.99,
+        "precio": 25.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html",
-        "precioMejora": 1
+        "precioMejora": 1,
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -9625,9 +9869,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 25.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html",
         "precioMejora": 1,
+        "precioNormal": 29.99,
         "nombre": "Go-Go Town! – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -9640,11 +9885,18 @@
           "maximo": 44.95
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 25.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 25.49,
+        "pct": 15,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true
@@ -9897,26 +10149,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/LEGO-Party-Nintendo-Switch-2-Edition-3151967.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/LEGO-Party-Nintendo-Switch-2-Edition-3151967.html",
+        "precioNormal": 39.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/LEGO-Party-Nintendo-Switch-2-Edition-3151967.html",
+        "precioNormal": 39.99,
         "nombre": "LEGO® Party! - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 23.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -10004,28 +10265,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 54.99,
+        "precio": 38.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 54.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 54.99,
+        "precio": 38.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html",
         "precioMejora": 4.99,
+        "precioNormal": 54.99,
         "nombre": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~ Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 54.99,
-          "fecha": "2026-12-15T20:20Z",
+          "precio": 38.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T20:20Z",
           "maximo": 54.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 54.99,
+        "ahora": 38.49,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false,
@@ -10474,26 +10744,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 24.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lou-s-Lagoon-Nintendo-Switch-2-Edition-3141379.html"
+        "precio": 18.74,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lou-s-Lagoon-Nintendo-Switch-2-Edition-3141379.html",
+        "precioNormal": 24.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 24.99,
+        "precio": 18.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lou-s-Lagoon-Nintendo-Switch-2-Edition-3141379.html",
+        "precioNormal": 24.99,
         "nombre": "Lou's Lagoon – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 24.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 18.74,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 24.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 24.99,
+        "ahora": 18.74,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -10702,26 +10981,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Woodo-Nintendo-Switch-2-Edition-3185186.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Woodo-Nintendo-Switch-2-Edition-3185186.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Woodo-Nintendo-Switch-2-Edition-3185186.html",
+        "precioNormal": 19.99,
         "nombre": "Woodo – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 14.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 14.99,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -11137,26 +11425,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Twofold-Nintendo-Switch-2-Edition-3201493.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Twofold-Nintendo-Switch-2-Edition-3201493.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Twofold-Nintendo-Switch-2-Edition-3201493.html",
+        "precioNormal": 19.99,
         "nombre": "Twofold – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 14.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 14.99,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -11190,26 +11487,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.5,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html"
+        "precio": 14.62,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html",
+        "precioNormal": 19.5
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.5,
+        "precio": 14.62,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moomintroll-La-calidez-del-invierno-Nintendo-Switch-2-Edition-3196614.html",
+        "precioNormal": 19.5,
         "nombre": "Moomintroll: La calidez del invierno – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.5,
-          "fecha": "2026-12-15T20:20Z",
+          "precio": 14.62,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T20:20Z",
           "maximo": 19.5
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.5,
+        "ahora": 14.62,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false,
@@ -11628,28 +11934,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 14.99,
+        "precio": 11.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Colorbound-Nintendo-Switch-2-Edition-3219882.html",
-        "precioMejora": 1.99
+        "precioMejora": 1.99,
+        "precioNormal": 14.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 11.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Colorbound-Nintendo-Switch-2-Edition-3219882.html",
         "precioMejora": 1.99,
+        "precioNormal": 14.99,
         "nombre": "Colorbound – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 11.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 11.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -11935,28 +12250,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 26.99,
+        "precio": 24.29,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hitman-Absolution-Nintendo-Switch-2-Edition-3226990.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 26.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 26.99,
+        "precio": 24.29,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hitman-Absolution-Nintendo-Switch-2-Edition-3226990.html",
         "precioMejora": 4.99,
+        "precioNormal": 26.99,
         "nombre": "Hitman: Absolution - Nintendo Switch 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 26.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 24.29,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 26.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 26.99,
+        "ahora": 24.29,
+        "pct": 10,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -12396,8 +12720,9 @@
         "url": "https://es.wallapop.com/item/just-dance-decades-of-hits-nintendo-switch-2-1325390213"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Just-Dance-Decades-of-Hits-Nintendo-Switch-2-Edition-3241134.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Just-Dance-Decades-of-Hits-Nintendo-Switch-2-Edition-3241134.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -12413,8 +12738,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Just-Dance-Decades-of-Hits-Nintendo-Switch-2-Edition-3241134.html",
+        "precioNormal": 39.99,
         "nombre": "Just Dance: Decades of Hits - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
@@ -12427,11 +12753,18 @@
           "maximo": 28.49
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 29.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 29.99,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": false
@@ -13849,8 +14182,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/RAIDOU-Remastered-The-Mystery-of-the-Soulless-Army-2807785.html"
+        "precio": 24.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/RAIDOU-Remastered-The-Mystery-of-the-Soulless-Army-2807785.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -13882,8 +14216,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/RAIDOU-Remastered-The-Mystery-of-the-Soulless-Army-2807785.html",
+        "precioNormal": 49.99,
         "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army",
         "consultado": "2026-12-17"
       },
@@ -13896,11 +14231,18 @@
           "maximo": 44.95
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 24.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 24.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -13939,8 +14281,9 @@
         "url": "https://es.wallapop.com/item/bravely-default-flying-fairy-hd-remaster-switch-2-1335105969"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRAVELY-DEFAULT-FLYING-FAIRY-HD-Remaster-2789461.html"
+        "precio": 27.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRAVELY-DEFAULT-FLYING-FAIRY-HD-Remaster-2789461.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -13964,8 +14307,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 27.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRAVELY-DEFAULT-FLYING-FAIRY-HD-Remaster-2789461.html",
+        "precioNormal": 39.99,
         "nombre": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
         "consultado": "2026-12-17"
       },
@@ -13984,11 +14328,18 @@
           "maximo": 25
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 27.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -14028,8 +14379,9 @@
         "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1330948488"
       },
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html"
+        "precio": 9.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -14053,8 +14405,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 9.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html",
+        "precioNormal": 49.99,
         "nombre": "FINAL FANTASY VII REMAKE INTERGRADE",
         "consultado": "2026-12-17"
       },
@@ -14073,11 +14426,18 @@
           "maximo": 32
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 9.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 9.99,
+        "pct": 80,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -14118,8 +14478,9 @@
         "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html"
+        "precio": 27.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -14159,8 +14520,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 27.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html",
+        "precioNormal": 69.99,
         "nombre": "Cyberpunk 2077: Ultimate Edition",
         "consultado": "2026-12-17"
       },
@@ -14179,11 +14541,18 @@
           "maximo": 45
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 27.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -14895,8 +15264,9 @@
         "url": "https://es.wallapop.com/item/precintado-daemon-x-machina-titanic-scion-switch-2-1326459138"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Daemon-X-Machina-Titanic-Scion-2849025.html"
+        "precio": 20.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Daemon-X-Machina-Titanic-Scion-2849025.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -14929,8 +15299,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Daemon-X-Machina-Titanic-Scion-2849025.html",
+        "precioNormal": 69.99,
         "nombre": "Daemon X Machina: Titanic Scion",
         "consultado": "2026-12-17"
       },
@@ -14949,11 +15320,18 @@
           "maximo": 39.9
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 20.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 20.99,
+        "pct": 70,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15044,8 +15422,9 @@
         "url": "https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-switch-2-1315674162"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-I-II-HD-2D-Remake-2909901.html"
+        "precio": 45.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-I-II-HD-2D-Remake-2909901.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -15102,8 +15481,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 45.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-I-II-HD-2D-Remake-2909901.html",
+        "precioNormal": 69.99,
         "nombre": "DRAGON QUEST I & II HD-2D Remake",
         "consultado": "2026-12-17"
       },
@@ -15122,11 +15502,18 @@
           "maximo": 40
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 45.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 45.49,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15166,8 +15553,9 @@
         "url": "https://es.wallapop.com/item/octopath-traveler-0-nintendo-switch-2-1313954585"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-0-2914713.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-0-2914713.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -15207,8 +15595,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-0-2914713.html",
+        "precioNormal": 59.99,
         "nombre": "OCTOPATH TRAVELER 0",
         "consultado": "2026-12-17"
       },
@@ -15227,11 +15616,18 @@
           "maximo": 34.99
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 29.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15271,8 +15667,9 @@
         "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1317147707"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html"
+        "precio": 45.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -15312,8 +15709,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 45.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html",
+        "precioNormal": 69.99,
         "nombre": "DRAGON QUEST VII Reimagined",
         "consultado": "2026-12-17"
       },
@@ -15332,11 +15730,18 @@
           "maximo": 40
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 45.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 45.49,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15475,8 +15880,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Adventures-of-Elliot-The-Millennium-Tales-2882226.html"
+        "precio": 48.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Adventures-of-Elliot-The-Millennium-Tales-2882226.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -15500,8 +15906,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 48.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Adventures-of-Elliot-The-Millennium-Tales-2882226.html",
+        "precioNormal": 69.99,
         "nombre": "The Adventures of Elliot: The Millennium Tales",
         "consultado": "2026-12-17"
       },
@@ -15514,11 +15921,18 @@
           "maximo": 71.99
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 48.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 48.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15649,8 +16063,9 @@
         "url": "https://es.wallapop.com/item/precintado-dragon-ball-sparking-zero-switch-2-1230107129"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html"
+        "precio": 34.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -15690,8 +16105,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html",
+        "precioNormal": 69.99,
         "nombre": "DRAGON BALL: Sparking! ZERO",
         "consultado": "2026-12-17"
       },
@@ -15710,11 +16126,18 @@
           "maximo": 39.99
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 34.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 34.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -15754,8 +16177,9 @@
         "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Star-Wars-Outlaws-Gold-Edition-2883415.html"
+        "precio": 35.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Star-Wars-Outlaws-Gold-Edition-2883415.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -15787,8 +16211,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Star-Wars-Outlaws-Gold-Edition-2883415.html",
+        "precioNormal": 59.99,
         "nombre": "Star Wars Outlaws Gold Edition",
         "consultado": "2026-12-17"
       },
@@ -15807,11 +16232,18 @@
           "maximo": 30
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 35.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 35.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -16078,8 +16510,9 @@
         "url": "https://es.wallapop.com/item/disgaea-7-complete-deluxe-edition-switch-2-1313315835"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html"
+        "precio": 55.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -16113,8 +16546,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 55.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html",
+        "precioNormal": 69.99,
         "nombre": "Disgaea 7 Complete",
         "consultado": "2026-12-17"
       },
@@ -16133,11 +16567,18 @@
           "maximo": 27.5
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 55.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 55.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -16326,8 +16767,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html"
+        "precio": 7.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -16342,8 +16784,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 7.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html",
+        "precioNormal": 29.99,
         "nombre": "Little Nightmares Enhanced Edition - Complete Edition",
         "consultado": "2026-12-17"
       },
@@ -16356,11 +16799,18 @@
           "maximo": 29.99
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 7.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 7.49,
+        "pct": 75,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -16561,8 +17011,9 @@
         "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-2-2924802.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-2-2924802.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -16604,8 +17055,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-2-2924802.html",
+        "precioNormal": 29.99,
         "nombre": "Yakuza Kiwami 2",
         "consultado": "2026-12-17"
       },
@@ -16624,11 +17076,18 @@
           "maximo": 25
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 14.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 14.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -16669,8 +17128,9 @@
         "url": "https://es.wallapop.com/item/yakuza-kiwami-3-dark-ties-switch-2-precintado-1268350246"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-3-Dark-Ties-2924805.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-3-Dark-Ties-2924805.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -16711,8 +17171,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-3-Dark-Ties-2924805.html",
+        "precioNormal": 59.99,
         "nombre": "Yakuza Kiwami 3 & Dark Ties",
         "consultado": "2026-12-17"
       },
@@ -16731,11 +17192,18 @@
           "maximo": 45
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 23.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -16952,8 +17420,9 @@
         "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1330352915"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MARVEL-Cosmic-Invasion-2945386.html"
+        "precio": 17.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MARVEL-Cosmic-Invasion-2945386.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -16994,8 +17463,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 17.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MARVEL-Cosmic-Invasion-2945386.html",
+        "precioNormal": 29.99,
         "nombre": "MARVEL Cosmic Invasion",
         "consultado": "2026-12-17"
       },
@@ -17014,18 +17484,18 @@
           "maximo": 38.95
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 17.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
       },
       "bajada": {
-        "tipo": "nuevo",
-        "antes": 46.1,
-        "ahora": 29.9,
-        "pct": 35,
-        "fecha": "2026-12-16T09:04Z"
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 17.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -17066,8 +17536,9 @@
         "url": "https://es.wallapop.com/item/ys-x-proud-nordics-nintendo-switch-1300694868"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ys-X-Proud-Nordics-2997922.html"
+        "precio": 55.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ys-X-Proud-Nordics-2997922.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -17092,8 +17563,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 55.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ys-X-Proud-Nordics-2997922.html",
+        "precioNormal": 69.99,
         "nombre": "Ys X: Proud Nordics",
         "consultado": "2026-12-17"
       },
@@ -17112,11 +17584,18 @@
           "maximo": 54.5
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 55.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 55.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -17259,8 +17738,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html"
+        "precio": 10.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html",
+        "precioNormal": 19.99
       },
       "ofertas": [
         {
@@ -17275,8 +17755,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 10.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html",
+        "precioNormal": 19.99,
         "nombre": "Squirrel with a Gun",
         "consultado": "2026-12-17"
       },
@@ -17289,11 +17770,18 @@
           "maximo": 35.99
         },
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 10.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 10.99,
+        "pct": 45,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -17425,8 +17913,9 @@
         "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Rogue-Prince-of-Persia--2983570.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Rogue-Prince-of-Persia--2983570.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -17468,8 +17957,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Rogue-Prince-of-Persia--2983570.html",
+        "precioNormal": 29.99,
         "nombre": "The Rogue Prince of Persia™",
         "consultado": "2026-12-17"
       },
@@ -17488,11 +17978,18 @@
           "maximo": 21
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 14.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 14.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -17529,8 +18026,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-2983914.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-2983914.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -17546,8 +18044,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-2983914.html",
+        "precioNormal": 59.99,
         "nombre": "The Elder Scrolls V: Skyrim Anniversary Edition",
         "consultado": "2026-12-17"
       },
@@ -17560,11 +18059,18 @@
           "maximo": 77.32
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 29.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -17723,8 +18229,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Gear-Club-Unlimited-3-2986004.html"
+        "precio": 22.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Gear-Club-Unlimited-3-2986004.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -17739,8 +18246,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Gear-Club-Unlimited-3-2986004.html",
+        "precioNormal": 49.99,
         "nombre": "Gear.Club Unlimited 3",
         "consultado": "2026-12-17"
       },
@@ -17753,11 +18261,18 @@
           "maximo": 29.99
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 22.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 22.49,
+        "pct": 55,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18186,8 +18701,9 @@
         "url": "https://es.wallapop.com/item/precintado-mio-memories-in-orbit-switch-2-1300382241"
       },
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MIO-Memories-in-Orbit-2993758.html"
+        "precio": 13.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MIO-Memories-in-Orbit-2993758.html",
+        "precioNormal": 19.99
       },
       "ofertas": [
         {
@@ -18219,8 +18735,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MIO-Memories-in-Orbit-2993758.html",
+        "precioNormal": 19.99,
         "nombre": "MIO: Memories in Orbit",
         "consultado": "2026-12-17"
       },
@@ -18239,11 +18756,18 @@
           "maximo": 44.95
         },
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 13.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 13.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18285,8 +18809,9 @@
         "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-juego-terror-1253338924"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/REANIMAL-2994010.html"
+        "precio": 31.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/REANIMAL-2994010.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -18327,8 +18852,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 31.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/REANIMAL-2994010.html",
+        "precioNormal": 39.99,
         "nombre": "REANIMAL",
         "consultado": "2026-12-17"
       },
@@ -18347,11 +18873,18 @@
           "maximo": 29.99
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 31.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 31.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18387,8 +18920,9 @@
         "url": "https://es.wallapop.com/item/switch-2-fallout-4-anniversary-edition-16422-1308238344"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fallout-4-Anniversary-Edition-3016467.html"
+        "precio": 41.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fallout-4-Anniversary-Edition-3016467.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -18404,8 +18938,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 41.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fallout-4-Anniversary-Edition-3016467.html",
+        "precioNormal": 59.99,
         "nombre": "Fallout 4: Anniversary Edition",
         "consultado": "2026-12-17"
       },
@@ -18418,11 +18953,18 @@
           "maximo": 56.5
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 41.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 41.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18463,8 +19005,9 @@
         "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Indiana-Jones-y-el-Gran-Circulo--3016547.html"
+        "precio": 55.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Indiana-Jones-y-el-Gran-Circulo--3016547.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -18488,8 +19031,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 55.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Indiana-Jones-y-el-Gran-Circulo--3016547.html",
+        "precioNormal": 69.99,
         "nombre": "Indiana Jones y el Gran Círculo™",
         "consultado": "2026-12-17"
       },
@@ -18508,11 +19052,18 @@
           "maximo": 69.9
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 55.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 55.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18552,8 +19103,9 @@
         "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-switch-2-1333451444"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html"
+        "precio": 8.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -18594,8 +19146,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 8.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html",
+        "precioNormal": 59.99,
         "nombre": "FINAL FANTASY VII REBIRTH",
         "consultado": "2026-12-17"
       },
@@ -18614,11 +19167,18 @@
           "maximo": 35
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 8.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 8.99,
+        "pct": 85,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -18931,10 +19491,20 @@
         "url": "https://es.wallapop.com/item/wwe-2k26-nintendo-switch-2-1325564105"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K26-Edicion-Estandar-3018249.html"
+        "precio": 23.09,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K26-Edicion-Estandar-3018249.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 24.95,
+          "url": "https://www.game.es/wwe-2k26-nintendo-switch-2/256571",
+          "nombre": "WWE 2K26 Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-17"
+        },
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
@@ -18975,8 +19545,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 23.09,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K26-Edicion-Estandar-3018249.html",
+        "precioNormal": 69.99,
         "nombre": "WWE 2K26 Edición Estándar",
         "consultado": "2026-12-17"
       },
@@ -18995,11 +19566,18 @@
           "maximo": 29
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.09,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 23.09,
+        "pct": 67,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -19307,8 +19885,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 24.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starship-Troopers-Ultimate-Bug-War--3046458.html"
+        "precio": 12.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starship-Troopers-Ultimate-Bug-War--3046458.html",
+        "precioNormal": 24.99
       },
       "ofertas": [
         {
@@ -19331,8 +19910,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 24.99,
+        "precio": 12.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starship-Troopers-Ultimate-Bug-War--3046458.html",
+        "precioNormal": 24.99,
         "nombre": "Starship Troopers: Ultimate Bug War!",
         "consultado": "2026-12-17"
       },
@@ -19345,11 +19925,18 @@
           "maximo": 33.99
         },
         "digital": {
-          "precio": 24.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 12.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 24.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 24.99,
+        "ahora": 12.49,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -19489,26 +20076,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Rushing-Beat-X-Return-of-Brawl-Brothers-3042777.html"
+        "precio": 11.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Rushing-Beat-X-Return-of-Brawl-Brothers-3042777.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 11.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Rushing-Beat-X-Return-of-Brawl-Brothers-3042777.html",
+        "precioNormal": 19.99,
         "nombre": "Rushing Beat X: Return of Brawl Brothers",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 11.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 11.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -19617,8 +20213,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 34.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html"
+        "precio": 22.74,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html",
+        "precioNormal": 34.99
       },
       "ofertas": [
         {
@@ -19633,8 +20230,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 34.99,
+        "precio": 22.74,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html",
+        "precioNormal": 34.99,
         "nombre": "Smalland: Survive the Wilds",
         "consultado": "2026-12-17"
       },
@@ -19647,11 +20245,18 @@
           "maximo": 36.99
         },
         "digital": {
-          "precio": 34.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 22.74,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 34.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 34.99,
+        "ahora": 22.74,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -19861,8 +20466,9 @@
         "url": "https://es.wallapop.com/item/monopoly-star-wars-heroes-vs-villains-switch-2-1329553871"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monopoly-Star-Wars-Heroes-vs-Villains-3091256.html"
+        "precio": 19.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monopoly-Star-Wars-Heroes-vs-Villains-3091256.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -19894,8 +20500,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 19.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monopoly-Star-Wars-Heroes-vs-Villains-3091256.html",
+        "precioNormal": 29.99,
         "nombre": "Monopoly: Star Wars™ Heroes vs. Villains",
         "consultado": "2026-12-17"
       },
@@ -19914,11 +20521,18 @@
           "maximo": 15
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 19.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 19.49,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -20110,8 +20724,9 @@
         "url": "https://es.wallapop.com/item/minecraft-dungeons-ii-switch-2-precintado-es-1307388315"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-Dungeons-II-3056370.html"
+        "precio": 20.09,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-Dungeons-II-3056370.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -20151,8 +20766,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 20.09,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-Dungeons-II-3056370.html",
+        "precioNormal": 29.99,
         "nombre": "Minecraft Dungeons II",
         "consultado": "2026-12-17"
       },
@@ -20171,18 +20787,18 @@
           "maximo": 40
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 20.09,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
       },
       "bajada": {
-        "tipo": "nuevo",
-        "antes": 49.9,
-        "ahora": 41.99,
-        "pct": 16,
-        "fecha": "2026-12-16T10:03Z"
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 20.09,
+        "pct": 33,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -20328,8 +20944,9 @@
         "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-2-1335552068"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MOUSE-P-I-For-Hire-3060226.html"
+        "precio": 22.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MOUSE-P-I-For-Hire-3060226.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -20353,8 +20970,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MOUSE-P-I-For-Hire-3060226.html",
+        "precioNormal": 29.99,
         "nombre": "MOUSE: P.I. For Hire",
         "consultado": "2026-12-17"
       },
@@ -20373,18 +20991,18 @@
           "maximo": 30
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 22.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
       },
       "bajada": {
-        "tipo": "nuevo",
-        "antes": 44.99,
-        "ahora": 39.99,
-        "pct": 11,
-        "fecha": "2026-12-16T09:04Z"
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 22.49,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -20496,8 +21114,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-XI-S-Ecos-de-un-pasado-perdido-Edicion-definitiva-3108411.html"
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-XI-S-Ecos-de-un-pasado-perdido-Edicion-definitiva-3108411.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -20512,8 +21131,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-XI-S-Ecos-de-un-pasado-perdido-Edicion-definitiva-3108411.html",
+        "precioNormal": 39.99,
         "nombre": "DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva",
         "consultado": "2026-12-17"
       },
@@ -20526,11 +21146,18 @@
           "maximo": 39.99
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 19.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 19.99,
+        "pct": 50,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -20571,8 +21198,9 @@
         "url": "https://es.wallapop.com/item/snowrunner-switch2-nuevo-1331370608"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SnowRunner-3109167.html"
+        "precio": 15.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SnowRunner-3109167.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -20615,8 +21243,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 15.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SnowRunner-3109167.html",
+        "precioNormal": 39.99,
         "nombre": "SnowRunner",
         "consultado": "2026-12-17"
       },
@@ -20635,11 +21264,18 @@
           "maximo": 30
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 15.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 15.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -20788,8 +21424,9 @@
         "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html"
+        "precio": 59.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -20838,8 +21475,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 59.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html",
+        "precioNormal": 69.99,
         "nombre": "Lies of P: Complete Edition",
         "consultado": "2026-12-17"
       },
@@ -20858,11 +21496,18 @@
           "maximo": 53
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 59.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 59.49,
+        "pct": 15,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -21398,8 +22043,9 @@
         "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1334368485"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-RESONANCE-3112375.html"
+        "precio": 53.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-RESONANCE-3112375.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -21431,8 +22077,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 53.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-RESONANCE-3112375.html",
+        "precioNormal": 59.99,
         "nombre": "FINAL FANTASY RESONANCE",
         "consultado": "2026-12-17"
       },
@@ -21451,11 +22098,18 @@
           "maximo": 49.5
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 53.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 53.99,
+        "pct": 10,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -21492,8 +22146,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PAW-Patrol-Mundo-Dino-3136105.html"
+        "precio": 25.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PAW-Patrol-Mundo-Dino-3136105.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -21508,8 +22163,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 25.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/PAW-Patrol-Mundo-Dino-3136105.html",
+        "precioNormal": 39.99,
         "nombre": "PAW Patrol™: Mundo Dino",
         "consultado": "2026-12-17"
       },
@@ -21522,11 +22178,18 @@
           "maximo": 39.9
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 25.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 25.99,
+        "pct": 35,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -21757,8 +22420,9 @@
         "url": "https://es.wallapop.com/item/sonic-frontiers-definitive-edition-switch-2-1308755299"
       },
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Sonic-Frontiers-Definitive-Edition-3127150.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Sonic-Frontiers-Definitive-Edition-3127150.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -21799,8 +22463,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Sonic-Frontiers-Definitive-Edition-3127150.html",
+        "precioNormal": 49.99,
         "nombre": "Sonic Frontiers - Definitive Edition",
         "consultado": "2026-12-17"
       },
@@ -21819,18 +22484,18 @@
           "maximo": 35
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
       },
       "bajada": {
-        "tipo": "nuevo",
-        "antes": 49.9,
-        "ahora": 41.99,
-        "pct": 16,
-        "fecha": "2026-12-17T09:52Z"
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 29.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -22760,26 +23425,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hello-Kitty-Party-Land-3147419.html"
+        "precio": 39.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hello-Kitty-Party-Land-3147419.html",
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hello-Kitty-Party-Land-3147419.html",
+        "precioNormal": 49.99,
         "nombre": "Hello Kitty Party Land",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 39.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 39.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -22816,8 +23490,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Happy-Snaps-3148289.html"
+        "precio": 27.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Happy-Snaps-3148289.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -22832,8 +23507,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 27.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Happy-Snaps-3148289.html",
+        "precioNormal": 39.99,
         "nombre": "Bluey's Happy Snaps",
         "consultado": "2026-12-17"
       },
@@ -22846,11 +23522,18 @@
           "maximo": 41.99
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 27.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -22892,8 +23575,9 @@
         "url": "https://es.wallapop.com/item/tormented-souls-ii-nintendo-switch-2-1313629875"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tormented-Souls-2-3149354.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tormented-Souls-2-3149354.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -22917,8 +23601,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tormented-Souls-2-3149354.html",
+        "precioNormal": 29.99,
         "nombre": "Tormented Souls 2",
         "consultado": "2026-12-17"
       },
@@ -22937,11 +23622,18 @@
           "maximo": 33.95
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 23.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -22982,8 +23674,9 @@
         "url": "https://es.wallapop.com/item/hasbro-games-junior-collection-nintendo-switch-2-1333801672"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hasbro-Games-Junior-Collection-3157482.html"
+        "precio": 20.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hasbro-Games-Junior-Collection-3157482.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -23015,8 +23708,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hasbro-Games-Junior-Collection-3157482.html",
+        "precioNormal": 29.99,
         "nombre": "Hasbro Games™ Junior Collection",
         "consultado": "2026-12-17"
       },
@@ -23035,11 +23729,18 @@
           "maximo": 31.45
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 20.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 20.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -23329,26 +24030,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 34.9,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starsand-Island-3173808.html"
+        "precio": 27.92,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starsand-Island-3173808.html",
+        "precioNormal": 34.9
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 34.9,
+        "precio": 27.92,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starsand-Island-3173808.html",
+        "precioNormal": 34.9,
         "nombre": "Starsand Island",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 34.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.92,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 34.9
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 34.9,
+        "ahora": 27.92,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -23711,8 +24421,9 @@
         "url": "https://es.wallapop.com/item/tales-of-eternia-remastered-nintendo-switch-1313630382"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-Eternia-Remastered-3155275.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-Eternia-Remastered-3155275.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -23744,8 +24455,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tales-of-Eternia-Remastered-3155275.html",
+        "precioNormal": 29.99,
         "nombre": "Tales of Eternia Remastered",
         "consultado": "2026-12-17"
       },
@@ -23764,11 +24476,18 @@
           "maximo": 27.45
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 23.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -23867,8 +24586,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/HOT-WHEELS-Infinite-Rush-3150480.html"
+        "precio": 34.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/HOT-WHEELS-Infinite-Rush-3150480.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -23899,8 +24619,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/HOT-WHEELS-Infinite-Rush-3150480.html",
+        "precioNormal": 49.99,
         "nombre": "HOT WHEELS™ Infinite Rush",
         "consultado": "2026-12-17"
       },
@@ -23913,11 +24634,18 @@
           "maximo": 34.95
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 34.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 34.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -23954,8 +24682,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-Mayhem-3137759.html"
+        "precio": 47.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-Mayhem-3137759.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -23986,8 +24715,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 47.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-Mayhem-3137759.html",
+        "precioNormal": 59.99,
         "nombre": "Disgaea Mayhem",
         "consultado": "2026-12-17"
       },
@@ -24000,11 +24730,18 @@
           "maximo": 48.99
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 47.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 47.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -24138,8 +24875,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-II-3139249.html"
+        "precio": 35.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-II-3139249.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -24170,8 +24908,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-II-3139249.html",
+        "precioNormal": 59.99,
         "nombre": "OCTOPATH TRAVELER II",
         "consultado": "2026-12-17"
       },
@@ -24184,11 +24923,18 @@
           "maximo": 48.99
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 35.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 35.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -24228,8 +24974,9 @@
         "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
       },
       "digital": {
-        "precio": 59.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html"
+        "precio": 35.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
+        "precioNormal": 59.99
       },
       "ofertas": [
         {
@@ -24269,8 +25016,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 59.99,
+        "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
+        "precioNormal": 59.99,
         "nombre": "Octopath Traveler™ ",
         "consultado": "2026-12-17"
       },
@@ -24289,11 +25037,18 @@
           "maximo": 48.5
         },
         "digital": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 35.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 59.99,
+        "ahora": 35.99,
+        "pct": 40,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -24971,8 +25726,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Marvel-s-Guardians-of-the-Galaxy-Encore-Edition-3183805.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Marvel-s-Guardians-of-the-Galaxy-Encore-Edition-3183805.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -24995,8 +25751,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Marvel-s-Guardians-of-the-Galaxy-Encore-Edition-3183805.html",
+        "precioNormal": 39.99,
         "nombre": "Marvel's Guardians of the Galaxy: Encore Edition",
         "consultado": "2026-12-17"
       },
@@ -25009,11 +25766,18 @@
           "maximo": 39.9
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 29.99,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -25112,8 +25876,9 @@
         "url": "https://es.wallapop.com/item/nba-2k21-nintendo-switch2-1302863505"
       },
       "digital": {
-        "precio": 79.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/NBA-2K27-3143988.html"
+        "precio": 31.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/NBA-2K27-3143988.html",
+        "precioNormal": 79.99
       },
       "ofertas": [
         {
@@ -25129,8 +25894,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 79.99,
+        "precio": 31.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/NBA-2K27-3143988.html",
+        "precioNormal": 79.99,
         "nombre": "NBA 2K27",
         "consultado": "2026-12-17"
       },
@@ -25143,11 +25909,18 @@
           "maximo": 47.5
         },
         "digital": {
-          "precio": 79.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 31.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 79.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 79.99,
+        "ahora": 31.99,
+        "pct": 60,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -25349,8 +26122,9 @@
         "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1312613054"
       },
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html"
+        "precio": 34.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -25398,8 +26172,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html",
+        "precioNormal": 49.99,
         "nombre": "The Crew Motorfest",
         "consultado": "2026-12-17"
       },
@@ -25418,11 +26193,18 @@
           "maximo": 39.99
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 34.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 34.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -25459,8 +26241,9 @@
         "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html"
+        "precio": 22.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -25501,8 +26284,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 22.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html",
+        "precioNormal": 29.99,
         "nombre": "Minecraft",
         "consultado": "2026-12-17"
       },
@@ -25521,11 +26305,18 @@
           "maximo": 25
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 22.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 22.49,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -25561,8 +26352,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cotton-Reboot--3217753.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cotton-Reboot--3217753.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -25577,8 +26369,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cotton-Reboot--3217753.html",
+        "precioNormal": 29.99,
         "nombre": "Cotton Reboot!",
         "consultado": "2026-12-17"
       },
@@ -25591,11 +26384,18 @@
           "maximo": 47.95
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 23.99,
+        "pct": 20,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -25960,8 +26760,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 34.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html"
+        "precio": 26.24,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html",
+        "precioNormal": 34.99
       },
       "ofertas": [
         {
@@ -25984,8 +26785,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 34.99,
+        "precio": 26.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html",
+        "precioNormal": 34.99,
         "nombre": "Ratatan",
         "consultado": "2026-12-17"
       },
@@ -25998,11 +26800,18 @@
           "maximo": 44.9
         },
         "digital": {
-          "precio": 34.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 26.24,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 34.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 34.99,
+        "ahora": 26.24,
+        "pct": 25,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -26036,26 +26845,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Diablo-IV-Age-of-Hatred-Collection-3196404.html"
+        "precio": 48.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Diablo-IV-Age-of-Hatred-Collection-3196404.html",
+        "precioNormal": 69.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 48.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Diablo-IV-Age-of-Hatred-Collection-3196404.html",
+        "precioNormal": 69.99,
         "nombre": "Diablo® IV: Age of Hatred Collection",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 48.99,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 48.99,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     },
     "fisico": true,
@@ -26086,9 +26904,9 @@
     "nsuid": "70010000104836",
     "precios": {
       "nuevo": {
-        "minimo": 59.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/"
+        "minimo": 90.9,
+        "tienda": "MediaMarkt · vendido por BabyActive",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-danganronpa-2x2-nintendo-switch-2-aventura-173965583.html"
       },
       "usado": null,
       "digital": {
@@ -26096,14 +26914,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Danganronpa-2x2-3263526.html"
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/",
-          "nombre": "Danganronpa 2x2 Nintendo Switch 2",
-          "consultado": "2026-12-17"
-        },
         {
           "tienda": "MediaMarkt · vendido por BabyActive",
           "tipo": "nuevo",
@@ -26128,7 +26938,7 @@
           "precio": 56.99,
           "fecha": "2026-12-16T10:03Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 59.9
+          "maximo": 90.9
         },
         "digital": {
           "precio": 59.99,
@@ -26319,8 +27129,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 54.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html"
+        "precio": 38.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html",
+        "precioNormal": 54.99
       },
       "ofertas": [
         {
@@ -26335,8 +27146,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 54.99,
+        "precio": 38.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html",
+        "precioNormal": 54.99,
         "nombre": "The Elder Scrolls IV: Oblivion Remastered",
         "consultado": "2026-12-17"
       },
@@ -26349,11 +27161,18 @@
           "maximo": 59.9
         },
         "digital": {
-          "precio": 54.99,
-          "fecha": "2026-12-16T09:04Z",
+          "precio": 38.49,
+          "fecha": "2026-12-17T14:11Z",
           "desde": "2026-12-16T09:04Z",
           "maximo": 54.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 54.99,
+        "ahora": 38.49,
+        "pct": 30,
+        "fecha": "2026-12-17T14:11Z"
       }
     }
   },
