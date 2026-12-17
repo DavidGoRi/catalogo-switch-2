@@ -26904,9 +26904,9 @@
     "nsuid": "70010000104836",
     "precios": {
       "nuevo": {
-        "minimo": 90.9,
-        "tienda": "MediaMarkt · vendido por BabyActive",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-danganronpa-2x2-nintendo-switch-2-aventura-173965583.html"
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -26914,6 +26914,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Danganronpa-2x2-3263526.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/",
+          "nombre": "Danganronpa 2x2 Nintendo Switch 2",
+          "consultado": "2026-12-17"
+        },
         {
           "tienda": "MediaMarkt · vendido por BabyActive",
           "tipo": "nuevo",
