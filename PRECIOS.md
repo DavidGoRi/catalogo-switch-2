@@ -18,8 +18,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
-| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
+| GAME | ok | 292 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
+| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 111 fichas consultadas | 111 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
@@ -262,7 +262,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Danganronpa 2x2
 - ⭐ Nuevo — MediaMarkt — 56,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-danganronpa-2x2-nintendo-switch-2-aventura-173965583.html
-- Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Danganronpa-2x2-3263526.html
 
 ### Dark Auction – Nintendo Switch 2 Edition
@@ -1397,7 +1396,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 19,50 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html
 
 ### The Duskbloods
-- ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/duskbloods-nintendo-switch-2/270949
+- ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/the-duskbloods-nintendo-switch-2/270949
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Duskbloods-2789410.html
 
 ### The Elder Scrolls IV: Oblivion Remastered

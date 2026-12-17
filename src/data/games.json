@@ -2235,7 +2235,7 @@
       "nuevo": {
         "minimo": 69.99,
         "tienda": "GAME",
-        "url": "https://www.game.es/duskbloods-nintendo-switch-2/270949"
+        "url": "https://www.game.es/the-duskbloods-nintendo-switch-2/270949"
       },
       "usado": null,
       "digital": {
@@ -2247,7 +2247,7 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/duskbloods-nintendo-switch-2/270949",
+          "url": "https://www.game.es/the-duskbloods-nintendo-switch-2/270949",
           "nombre": "The Duskbloods Nintendo Switch 2",
           "consultado": "2026-12-17"
         }
@@ -26109,14 +26109,6 @@
           "precio": 56.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-danganronpa-2x2-nintendo-switch-2-aventura-173965583.html",
           "nombre": "Nintendo Switch Danganronpa 2x2",
-          "consultado": "2026-12-17"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/",
-          "nombre": "Danganronpa 2x2 Nintendo Switch 2",
           "consultado": "2026-12-17"
         }
       ],
