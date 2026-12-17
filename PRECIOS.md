@@ -18,11 +18,11 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
-| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 111 fichas consultadas | 111 |
+| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 111 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
-| eShop Nintendo | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 335 |
+| MediaMarkt | ok | 476 fichas de Switch 2 en el sitemap; 283 fichas consultadas | 171 |
+| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | ok | 330 búsquedas | 104 |
 
@@ -347,10 +347,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Donkey Kong Bananza
 - ⭐ ⚠️ Nuevo — Amazon.es — 56,12 € — https://www.amazon.es/Donkey-Kong-Bananza-Switch-2/dp/B0F2N91DQ8/ref=gamingstoreuk-deals?sr=1-9-967ec381-7c59-47b0-b66a-4be2a4ef940d (edición física vendida y enviada por Amazon, comprobada con captura el 15/12/2026)
 - Nuevo — MediaMarkt — 67,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-donkey-kong-bananza-accion-162650281.html
-- Nuevo — GAME — 69,99 € — https://www.game.es/donkey-kong-bananza-nintendo-switch-2/243847
+- Nuevo — GAME — 69,99 € — https://www.game.es/donkey-kong-bananza-switch-2/259550
 - Nuevo — Xtralife — 69,99 € — https://www.xtralife.com/producto/donkey-kong-bananza-switch-2/103625
 - Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A55299908-donkey-kong-bananza-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-1334579841 (mediana de 16 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-1334579841 (mediana de 17 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Donkey-Kong-Bananza-2785804.html
 
 ### Drag x Drive
@@ -799,8 +799,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 59,99 € — https://www.game.es/metroid-prime-4-beyond-switch-2/259558
 - Nuevo — GAME — 59,99 € — https://www.game.es/metroid-prime-4-beyond-nintendo-switch-2/251056
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/metroid-prime-4-beyond-nintendo-switch-2-edition/106726
+- Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html
 - Nuevo — MediaMarkt — 62,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html
-- Nuevo — MediaMarkt · vendido por Electro MGD — 70,31 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por MS2 Digital — 90,59 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-para-nintendo-switch-2-accion-177670068.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 39,95 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716 (mediana de 16 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Metroid-Prime-4-Beyond-Nintendo-Switch-2-Edition-2790001.html (pack de mejora: 9,99 €)
@@ -1013,13 +1013,12 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/
 - Nuevo — GAME — 59,99 € — https://www.game.es/leyendas-pokemon-z-a-nsw2-edition-nintendo-switch-2/246605
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/pokemon-leyendas-z-a-switch-2/104569
-- Nuevo — MediaMarkt · vendido por MS2 Digital — 111,96 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-legends-za-para-nintendo-switch-2-estandar-genero-roleplay-aventura-177670085.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1334375843 (mediana de 21 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Leyendas-Pokemon-Z-A-Nintendo-Switch-2-Edition-2827849.html (pack de mejora: 9,99 €)
 
 ### Pokémon Pokopia
 - ⭐ Nuevo — MediaMarkt — 69,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html
-- Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592
+- Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-switch-2/259562
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200269741-pokemon-pokopia-nintendo-switch-2-gkc/
 - Nuevo — MediaMarkt · vendido por ShopInpex — 82,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-ns2-accion-169671351.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 60,00 € — https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1277715086 (mediana de 6 anuncios; enlace al más cercano (60 €))
