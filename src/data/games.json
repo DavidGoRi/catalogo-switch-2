@@ -570,9 +570,9 @@
         "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054"
       },
       "usado": {
-        "minimo": 46,
+        "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192"
+        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-1319250952"
       },
       "digital": {
         "precio": 69.99,
@@ -599,10 +599,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 46,
-          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192",
+          "precio": 45,
+          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-1319250952",
           "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (46 €)",
+          "nota": "mediana de 5 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-17"
         }
       ],
@@ -623,8 +623,8 @@
           "maximo": 69.99
         },
         "usado": {
-          "precio": 46,
-          "fecha": "2026-12-17T16:04Z",
+          "precio": 45,
+          "fecha": "2026-12-17T18:32Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 60
         },
@@ -2868,8 +2868,8 @@
           "tipo": "usado",
           "precio": 60,
           "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch2-1333620731",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (60 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-17"
         }
       ],
@@ -15803,8 +15803,8 @@
           "tipo": "usado",
           "precio": 60,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-1333578070",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (60 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-17"
         }
       ],
@@ -17656,8 +17656,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1335109309",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-17"
         }
       ],
@@ -21305,9 +21305,9 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-onimusha-way-of-the-sword-game-key-card-1669619.html"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 57.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1329052394"
+        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133"
       },
       "digital": {
         "precio": 55.99,
@@ -21342,10 +21342,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1329052394",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (55 €)",
+          "precio": 57.5,
+          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (59.99 €)",
           "consultado": "2026-12-17"
         }
       ],
@@ -21370,7 +21370,7 @@
           "precio": 55,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 55
+          "maximo": 57.5
         },
         "digital": {
           "precio": 55.99,
@@ -21413,7 +21413,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201081663-lies-of-p-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 52.5,
+        "minimo": 53,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660"
       },
@@ -21451,10 +21451,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.5,
+          "precio": 53,
           "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (53 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (53 €)",
           "consultado": "2026-12-17"
         },
         {
@@ -24777,7 +24777,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 42.45,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
+      },
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24798,6 +24802,15 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-17"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 42.45,
+          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
+          "consultado": "2026-12-17"
         }
       ],
       "digitalOferta": {
@@ -24815,6 +24828,12 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
+        },
+        "usado": {
+          "precio": 42.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
