@@ -18,14 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 113 fichas consultadas | 113 |
-| MediaMarkt | ok | 476 fichas de Switch 2 en el sitemap; 283 fichas consultadas | 171 |
-| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
 | El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
+| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
@@ -267,7 +266,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Danganronpa-2x2-3263526.html
 
 ### Dark Auction – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 31,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dark-Auction-Nintendo-Switch-2-Edition-3104698.html (pack de mejora: 1,00 €)
+- ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dark-Auction-Nintendo-Switch-2-Edition-3104698.html (pack de mejora: 1,00 €)
 
 ### Darkest Dungeon II – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 41,48 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Darkest-Dungeon-II-Nintendo-Switch-2-Edition-3226401.html (pack de mejora: 2,49 €)
@@ -1569,7 +1568,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K25-Edicion-Estandar-2864726.html
 
 ### WWE 2K26
-- Nuevo — El Corte Inglés — 24,90 € — https://www.elcorteingles.es/videojuegos/A200290148-wwe-2k26-nintendo-switch-2-standard-edition/
 - Nuevo — GAME — 24,95 € — https://www.game.es/wwe-2k26-nintendo-switch-2/256571
 - ⭐ Nuevo — MediaMarkt · vendido por Electro MGD — 39,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-ns2-juego-de-lucha-172073589.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por ShopInpex — 53,36 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-game-key-card-deportes-170241550.html (vendedor externo del marketplace)

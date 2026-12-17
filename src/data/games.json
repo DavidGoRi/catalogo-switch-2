@@ -9066,28 +9066,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 31.99,
+        "precio": 15.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dark-Auction-Nintendo-Switch-2-Edition-3104698.html",
-        "precioMejora": 1
+        "precioMejora": 1,
+        "precioNormal": 31.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 31.99,
+        "precio": 15.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Dark-Auction-Nintendo-Switch-2-Edition-3104698.html",
         "precioMejora": 1,
+        "precioNormal": 31.99,
         "nombre": "Dark Auction – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-17"
       },
       "actualizado": "2026-12-17",
       "minimos": {
         "digital": {
-          "precio": 31.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 15.99,
+          "fecha": "2026-12-17T15:30Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 31.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 31.99,
+        "ahora": 15.99,
+        "pct": 50,
+        "fecha": "2026-12-17T15:30Z"
       }
     },
     "fisico": false
@@ -19482,15 +19491,6 @@
         "precioNormal": 69.99
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 24.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200290148-wwe-2k26-nintendo-switch-2-standard-edition/",
-          "nombre": "WWE 2K26 Nintendo Switch 2 Standard Edition",
-          "agotado": true,
-          "consultado": "2026-12-17"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
