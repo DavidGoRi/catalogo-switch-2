@@ -2855,6 +2855,7 @@
           "precio": 69.99,
           "url": "https://www.game.es/super-mario-party-jamboree-nsw2-edition-nintendo-switch-2/243848",
           "nombre": "Super Mario Party Jamboree - NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-17"
         },
         {
@@ -26272,7 +26273,7 @@
           "tipo": "nuevo",
           "precio": 59.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200478221-danganronpa-2x2-nintendo-switch-2/",
-          "nombre": "Danganronpa 2x2 Nintendo Switch",
+          "nombre": "Danganronpa 2x2 Nintendo Switch 2",
           "consultado": "2026-12-17"
         }
       ],
