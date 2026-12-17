@@ -22406,11 +22406,7 @@
     ],
     "nsuid": "70010000116350",
     "precios": {
-      "nuevo": {
-        "minimo": 29.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 29.99,
@@ -22423,6 +22419,7 @@
           "precio": 29.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/",
           "nombre": "Godzilla: Destroy All Monsters Melee Remastered Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-17"
         },
         {
@@ -22446,25 +22443,12 @@
       },
       "actualizado": "2026-12-17",
       "minimos": {
-        "nuevo": {
-          "precio": 29.9,
-          "fecha": "2026-12-16T09:04Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 44.99
-        },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 44.99,
-        "ahora": 29.9,
-        "pct": 34,
-        "fecha": "2026-12-16T09:04Z"
       }
     },
     "fisico": true,
@@ -26609,6 +26593,56 @@
           "fecha": "2026-12-16T12:03Z",
           "desde": "2026-12-16T12:03Z",
           "maximo": 53.99
+        }
+      }
+    }
+  },
+  {
+    "id": "the-witchs-bakery",
+    "titulo": "The Witch's Bakery",
+    "tipo": "Juego de Switch 2",
+    "multiplataforma": true,
+    "generos": [
+      "Aventura",
+      "Rol",
+      "Simulación"
+    ],
+    "descripcion": "Versión para Nintendo Switch 2 publicada por Silver Lining Interactive. Género: aventura, rol, simulación. Clasificación PEGI 12. Tiene edición física en tiendas españolas.",
+    "desarrollador": "",
+    "editor": "Silver Lining Interactive",
+    "fechaLanzamiento": "2026-10-14",
+    "estado": "Disponible",
+    "portada": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thewitchsbakery/1x1_TheWitchsBakery_image500w.jpg",
+    "capturas": [
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thewitchsbakery/16x9_TheWitchsBakery_image500w.jpg"
+    ],
+    "nsuid": "70010000117766",
+    "fisico": true,
+    "precios": {
+      "nuevo": null,
+      "usado": null,
+      "digital": {
+        "precio": 15.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Witch-s-Bakery-3128985.html",
+        "precioNormal": 19.99
+      },
+      "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 15.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Witch-s-Bakery-3128985.html",
+        "precioNormal": 19.99,
+        "nombre": "The Witch's Bakery",
+        "consultado": "2026-12-17"
+      },
+      "actualizado": "2026-12-17",
+      "minimos": {
+        "digital": {
+          "precio": 15.99,
+          "fecha": "2026-12-17T00:48Z",
+          "desde": "2026-12-17T00:48Z",
+          "maximo": 15.99
         }
       }
     }

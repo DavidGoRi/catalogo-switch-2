@@ -2,9 +2,9 @@
 
 Última consulta: 2026-12-17. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **184** de 359
+- Con precio nuevo: **183** de 360
 - Con precio usado: **105**
-- Con precio digital (eShop): **334**
+- Con precio digital (eShop): **335**
 - Sin ningún precio: **22**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 121 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 113 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 171 |
-| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 334 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
+| eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 329 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
@@ -513,7 +513,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html (pack de mejora: 1,00 €)
 
 ### Godzilla: Destroy All Monsters Melee Remastered
-- ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/
+- Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/
 - ⚠️ Nuevo — MediaMarkt — 35,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html
 
@@ -1468,6 +1468,9 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 34,90 € — https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/
 - ⭐ Usado — Wallapop — 22,50 € — https://es.wallapop.com/item/the-walking-dead-streets-of-survival-switch-2-1332702090 (mediana de 2 anuncios; enlace al más cercano (20 €))
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Walking-Dead-Streets-of-Survival-3155140.html
+
+### The Witch's Bakery
+- ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Witch-s-Bakery-3128985.html
 
 ### Thief: The Dark Project Remastered – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 44,90 € — https://www.elcorteingles.es/videojuegos/A203991170-thief-the-dark-project-remastered-nintendo-switch-2/
