@@ -13175,17 +13175,7 @@
       "nuevo": null,
       "usado": null,
       "digital": null,
-      "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/",
-          "nombre": "Ravenswatch Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-18"
-        }
-      ],
+      "ofertas": [],
       "actualizado": "2026-12-18",
       "minimos": {}
     },
@@ -17958,15 +17948,6 @@
         "precioNormal": 29.99
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 19.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/",
-          "nombre": "The Rogue Prince of Persia Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22761,9 +22742,9 @@
     "nsuid": "70010000114443",
     "precios": {
       "nuevo": {
-        "minimo": 39.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -22771,6 +22752,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-2-Deluxe-Edition-3183632.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/",
+          "nombre": "Resident Evil 2 Deluxe Edition Nintendo Switch 2",
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22841,9 +22830,9 @@
     "nsuid": "70010000122486",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -22851,6 +22840,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-3-3183647.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/",
+          "nombre": "Resident Evil 3 Nintendo Switch 2",
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22919,9 +22916,9 @@
     "nsuid": "70010000122498",
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html"
+        "minimo": 49.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -22929,6 +22926,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-4-Gold-Edition-3183693.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/",
+          "nombre": "Resident Evil 4 Gold Edition Nintendo Switch 2",
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -23004,15 +23009,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html"
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 29.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/",
-          "nombre": "Godzilla: Destroy All Monsters Melee Remastered Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
@@ -23170,6 +23166,14 @@
           "precio": 59.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-game-key-card-1667993.html",
           "nombre": "Nintendo Switch 2 Tomb Raider: Legacy of Atlantis (Game Key Card)",
+          "consultado": "2026-12-18"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 69.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201412796-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2/",
+          "nombre": "Tomb Raider: Legacy of Atlantis Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-18"
         },
         {
@@ -25844,7 +25848,11 @@
     ],
     "nsuid": "70010000104049",
     "precios": {
-      "nuevo": null,
+      "nuevo": {
+        "minimo": 49.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/"
+      },
       "usado": null,
       "digital": {
         "precio": 17.49,
@@ -25852,6 +25860,14 @@
         "precioNormal": 24.99
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/",
+          "nombre": "Outbound Nintendo Switch 2",
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -25873,6 +25889,12 @@
       },
       "actualizado": "2026-12-18",
       "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-18T05:30Z",
+          "desde": "2026-12-18T05:30Z",
+          "maximo": 49.9
+        },
         "digital": {
           "precio": 17.49,
           "fecha": "2026-12-17T23:26Z",
