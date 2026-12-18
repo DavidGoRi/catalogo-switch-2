@@ -1140,7 +1140,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 24,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Rooftops-Alleys-The-Parkour-Game-Nintendo-Switch-2-Edition-3239941.html
 
 ### Rune Factory: Guardians of Azuma – Nintendo Switch 2 Edition
-- ⭐ Nuevo — Xtralife — 29,95 € — https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699
+- ⭐ Nuevo — Xtralife — 46,95 € — https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699
 - ⚠️ Nuevo — MediaMarkt · vendido por Electro MGD — 67,75 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-rune-factory-guardians-of-azuma-simulaciones-154058271.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 32,00 € — https://es.wallapop.com/item/rune-factory-guardians-of-azuma-sw2-73128-1235419089 (mediana de 5 anuncios; enlace al más cercano (32 €))
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Rune-Factory-Guardians-of-Azuma-Nintendo-Switch-2-Edition-2807475.html (pack de mejora: 10,00 €)

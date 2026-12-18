@@ -4055,7 +4055,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 29.95,
+        "minimo": 46.95,
         "tienda": "Xtralife",
         "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699"
       },
@@ -4074,7 +4074,7 @@
         {
           "tienda": "Xtralife",
           "tipo": "nuevo",
-          "precio": 29.95,
+          "precio": 46.95,
           "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699",
           "nombre": "Rune Factory: Guardians of Azuma",
           "consultado": "2026-12-18"
