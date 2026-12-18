@@ -13195,8 +13195,8 @@
       "minimos": {
         "digital": {
           "precio": 29.99,
-          "fecha": "2026-12-18T15:03Z",
-          "desde": "2026-12-18T15:03Z",
+          "fecha": "2026-12-18T14:56Z",
+          "desde": "2026-12-18T14:56Z",
           "maximo": 29.99
         }
       }
@@ -13231,10 +13231,32 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 18.89,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html",
+        "precioMejora": 0.99,
+        "precioNormal": 20.99
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 18.89,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html",
+        "precioMejora": 0.99,
+        "precioNormal": 20.99,
+        "nombre": "Alphadia F – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-18"
+      },
       "actualizado": "2026-12-18",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 18.89,
+          "fecha": "2026-12-18T15:35Z",
+          "desde": "2026-12-18T15:35Z",
+          "maximo": 18.89
+        }
+      }
     },
     "fisico": false
   },
@@ -14804,7 +14826,7 @@
       "minimos": {
         "nuevo": {
           "precio": 48,
-          "fecha": "2026-12-18T15:03Z",
+          "fecha": "2026-12-18T15:35Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.9
         },
@@ -15551,7 +15573,7 @@
         },
         "usado": {
           "precio": 35,
-          "fecha": "2026-12-18T15:03Z",
+          "fecha": "2026-12-18T15:35Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 40
         },
@@ -27099,15 +27121,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
-          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
