@@ -1193,7 +1193,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 22,74 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html
 
 ### SnowRunner
-- Nuevo — GAME — 39,99 € — https://www.game.es/snowrunner-nintendo-switch-2/257989
+- Nuevo — GAME — 24,99 € — https://www.game.es/snowrunner-nintendo-switch-2/257989
 - ⭐ ⚠️ Nuevo — MediaMarkt · vendido por Electro MGD — 44,98 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-snowrunner-para-nintendo-switch-2-estandar-genero-simulaciones-simulaciones-179788108.html (vendedor externo del marketplace)
 - ⚠️ Nuevo — MediaMarkt · vendido por Bricoymas — 53,66 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-snowrunner-ns2-simulaciones-179544552.html (vendedor externo del marketplace)
 - ⭐ ⚠️ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/snowrunner-switch2-nuevo-1331370608 (mediana de 2 anuncios; enlace al más cercano (30 €))
