@@ -2,7 +2,7 @@
 
 Última consulta: 2026-12-18. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **185** de 360
+- Con precio nuevo: **184** de 360
 - Con precio usado: **104**
 - Con precio digital (eShop): **335**
 - Sin ningún precio: **22**
@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
+| GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
+| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
+| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 170 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
-| GAME | error | fetch failed (se mantienen los últimos precios conocidos) | 122 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 103 |
+| Wallapop | ok | 330 búsquedas | 103 |
 
 ## Enlaces por juego
 
@@ -43,7 +43,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Absolum – Nintendo Switch 2 Edition
 - Nuevo — GAME — 49,99 € — https://www.game.es/absolum-nintendo-switch-2/260175
-- ⭐ Nuevo — MediaMarkt · vendido por Blan SRL ES — 56,00 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html (vendedor externo del marketplace)
+- ⭐ Nuevo — MediaMarkt · vendido por Electro MGD — 55,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/precintado-absolum-nintendo-switch-2-edition-1311608504 (mediana de 6 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 14,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html
 
@@ -250,7 +250,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — Xtralife — 44,95 € — https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622
 - Nuevo — MediaMarkt — 68,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-cyberpunk-2077-ultimate-edition-accion-154057942.html
 - Nuevo — El Corte Inglés — 71,99 € — https://www.elcorteingles.es/videojuegos/A55510828-cyberpunk-2077-ultimate-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296 (mediana de 15 anuncios; enlace al más cercano (45 €))
+- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296 (mediana de 14 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html
 
 ### Daemon X Machina: Titanic Scion
@@ -272,7 +272,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Dave the Diver – Nintendo Switch 2 Edition
 - ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/dave-the-diver-complete-edition-nintendo-switch-2/258776
-- Nuevo — MediaMarkt · vendido por Blan SRL ES — 55,49 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html (vendedor externo del marketplace)
+- Nuevo — MediaMarkt · vendido por Electro MGD — 55,48 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 43,95 € — https://es.wallapop.com/item/dave-the-diver-complete-edition-ns2-1313633391 (mediana de 2 anuncios; enlace al más cercano (44.9 €))
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html
 
@@ -381,7 +381,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 68,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200070704-dragon-quest-vii-reimagined-nintendo-switch-2/
 - Nuevo — GAME — 69,99 € — https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1317147707 (mediana de 15 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1317147707 (mediana de 16 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 45,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html
 
 ### DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva
@@ -413,7 +413,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### EA SPORTS FC 27
 - ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896 (mediana de 10 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896 (mediana de 11 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html
 
 ### EA SPORTS Madden NFL 26
@@ -470,7 +470,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 57,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html
 - Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/
 - Nuevo — GAME — 59,99 € — https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912
-- ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/final-fantasy-vii-rebirth-switch-2-1333451444 (mediana de 16 anuncios; enlace al más cercano (35 €))
+- ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/final-fantasy-vii-rebirth-switch-2-1333451444 (mediana de 15 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 8,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html
 
 ### FINAL FANTASY VII REMAKE INTERGRADE
@@ -512,6 +512,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 25,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html (pack de mejora: 1,00 €)
 
 ### Godzilla: Destroy All Monsters Melee Remastered
+- Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/
 - Nuevo — MediaMarkt — 35,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html
 
@@ -560,7 +561,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### High on Life – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200387152-high-on-life-nintendo-switch-2/
-- Nuevo — MediaMarkt · vendido por Blan SRL ES — 55,98 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html (vendedor externo del marketplace)
+- Nuevo — MediaMarkt · vendido por Electro MGD — 55,97 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 42,50 € — https://es.wallapop.com/item/high-on-life-nintendo-switch-2-1303909055 (mediana de 4 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 14,59 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/High-On-Life-Nintendo-Switch-2-Edition-2909641.html
 
@@ -761,7 +762,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 79,99 € — https://www.game.es/mario-kart-world-nintendo-switch-2/243842
 - Nuevo — Xtralife — 79,99 € — https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221
 - Nuevo — El Corte Inglés — 89,90 € — https://www.elcorteingles.es/videojuegos/A55299893-mario-kart-world-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 69,90 € — https://es.wallapop.com/item/mario-kart-world-switch-2-nuevo-precintado-1335373145 (mediana de 9 anuncios; enlace al más cercano (69.9 €))
+- ⭐ Usado — Wallapop — 69,95 € — https://es.wallapop.com/item/mario-kart-world-switch-2-nuevo-precintado-1335373145 (mediana de 8 anuncios; enlace al más cercano (69.9 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Kart-World-2790000.html
 
 ### Mario Tennis Fever
@@ -769,7 +770,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt — 72,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-deportes-162755105.html
 - Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A200067441-mario-tennis-fever-nintendo-switch-2-edition/
 - Nuevo — MediaMarkt · vendido por ASD ES — 97,68 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-para-nintendo-switch-2-estandar-genero-deportes-deportes-177670056.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/mario-tennis-fever-para-nintendo-switch-2-1331910195 (mediana de 9 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585 (mediana de 9 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Tennis-Fever-2915160.html
 
 ### MARVEL Cosmic Invasion
@@ -801,7 +802,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/metroid-prime-4-beyond-nintendo-switch-2-edition/106726
 - Nuevo — MediaMarkt — 62,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html
 - Nuevo — MediaMarkt · vendido por MS2 Digital — 90,59 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-para-nintendo-switch-2-accion-177670068.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716 (mediana de 14 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 39,95 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716 (mediana de 14 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Metroid-Prime-4-Beyond-Nintendo-Switch-2-Edition-2790001.html (pack de mejora: 9,99 €)
 
 ### Metroid Ravenous
@@ -971,7 +972,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Sin precios encontrados
 
 ### Outbound
-- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/outbound-nintendo-switch-2/255045
 - ⭐ Digital — eShop — 17,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html
 
@@ -1021,7 +1021,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200269741-pokemon-pokopia-nintendo-switch-2-gkc/
 - Nuevo — MediaMarkt · vendido por ShopInpex — 82,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-ns2-accion-169671351.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 69,00 € — https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637 (mediana de 5 anuncios; enlace al más cercano (69 €))
+- ⭐ Usado — Wallapop — 69,00 € — https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637 (mediana de 6 anuncios; enlace al más cercano (69 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Pokemon-Pokopia-2915161.html
 
 ### Pokémon Winds y Pokémon Waves
@@ -1069,7 +1069,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 26,24 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html
 
 ### Ravenswatch – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/
 
 ### Rayman Legends Retold
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200952065-rayman-legends-retold-nintendo-switch-2/
@@ -1095,21 +1095,18 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-3202733.html
 
 ### Resident Evil 2 Deluxe Edition
-- ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/resident-evil-2-deluxe-edition-nintendo-switch-2/270480
-- Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html
+- ⭐ Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-2-Deluxe-Edition-3183632.html
 
 ### Resident Evil 3
-- ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/resident-evil-3-nintendo-switch-2/270481
-- Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html
+- ⭐ Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-3-3183647.html
 
 ### Resident Evil 4 Gold Edition
-- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/resident-evil-4-gold-edition-nintendo-switch-2/270482
-- Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html
+- ⭐ Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-4-Gold-Edition-3183693.html
 
 ### Resident Evil Requiem
@@ -1141,7 +1138,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Rune Factory: Guardians of Azuma – Nintendo Switch 2 Edition
 - ⭐ Nuevo — Xtralife — 46,95 € — https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699
 - Nuevo — MediaMarkt · vendido por Electro MGD — 67,75 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-rune-factory-guardians-of-azuma-simulaciones-154058271.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301 (mediana de 9 anuncios; enlace al más cercano (35 €))
+- ⭐ Usado — Wallapop — 37,50 € — https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301 (mediana de 8 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Rune-Factory-Guardians-of-Azuma-Nintendo-Switch-2-Edition-2807475.html (pack de mejora: 10,00 €)
 
 ### Rushing Beat X: Return of Brawl Brothers
@@ -1237,7 +1234,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### SPLIT FICTION
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A202414221-split-fiction-gkc-nintendo-switch-2/
 - Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-split-fiction-ns2-aventura-185199564.html
-- ⭐ Usado — Wallapop — 41,45 € — https://es.wallapop.com/item/split-fiction-nintendo-switch-2-gkc-1334716727 (mediana de 6 anuncios; enlace al más cercano (44.9 €))
+- ⭐ Usado — Wallapop — 38,00 € — https://es.wallapop.com/item/split-fiction-nintendo-switch-2-nuevo-precintado-1308641130 (mediana de 7 anuncios; enlace al más cercano (38 €))
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SPLIT-FICTION-2792072.html
 
 ### Spyro: A Realm Beyond
@@ -1434,7 +1431,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 56,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 58,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335474060 (mediana de 13 anuncios; enlace al más cercano (58 €))
+- ⭐ Usado — Wallapop — 58,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335474060 (mediana de 15 anuncios; enlace al más cercano (58 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
@@ -1452,6 +1449,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Ramen-Sensei-Nintendo-Switch-2-Edition-3187762.html (pack de mejora: 2,99 €)
 
 ### The Rogue Prince of Persia
+- Nuevo — El Corte Inglés — 19,90 € — https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/
 - ⭐ Nuevo — GAME — 24,99 € — https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824
 - Nuevo — MediaMarkt · vendido por Todoconsolas — 30,32 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-rogue-prince-of-persia-aventura-166736941.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 19,98 € — https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674 (mediana de 8 anuncios; enlace al más cercano (20 €))
@@ -1483,7 +1481,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Tomb Raider: Legacy of Atlantis
 - ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-game-key-card-1667993.html
-- Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A201412796-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2/
 - Nuevo — MediaMarkt — 69,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-deluxe-edition-game-key-card-1667996.html
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tomb-Raider-Legacy-of-Atlantis-3184584.html
 
