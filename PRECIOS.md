@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 294 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 121 |
+| GAME | ok | 295 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 485 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 172 |
-| eShop Nintendo | ok | 816 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
+| eShop Nintendo | ok | 817 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
@@ -878,6 +878,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Mortal Kombat: Legacy Kollection
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/
+- Nuevo — GAME — 44,99 € — https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538
 - ⭐ Usado — Wallapop — 37,00 € — https://es.wallapop.com/item/mortal-kombat-legacy-kollection-switch-2-nuevo-1330657412 (mediana de 8 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 48,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html
 

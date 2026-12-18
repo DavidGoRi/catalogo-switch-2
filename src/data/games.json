@@ -5307,7 +5307,7 @@
         },
         "digital": {
           "precio": 10.99,
-          "fecha": "2026-12-18T14:05Z",
+          "fecha": "2026-12-18T14:38Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
@@ -5317,7 +5317,7 @@
         "antes": 19.99,
         "ahora": 10.99,
         "pct": 45,
-        "fecha": "2026-12-18T14:05Z"
+        "fecha": "2026-12-18T14:38Z"
       }
     },
     "fisico": true
@@ -8935,7 +8935,7 @@
       "minimos": {
         "digital": {
           "precio": 19.49,
-          "fecha": "2026-12-18T14:05Z",
+          "fecha": "2026-12-18T14:38Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
@@ -8945,7 +8945,7 @@
         "antes": 29.99,
         "ahora": 19.49,
         "pct": 35,
-        "fecha": "2026-12-18T14:05Z"
+        "fecha": "2026-12-18T14:38Z"
       }
     },
     "fisico": false
@@ -10041,7 +10041,7 @@
       "minimos": {
         "digital": {
           "precio": 18.19,
-          "fecha": "2026-12-18T14:05Z",
+          "fecha": "2026-12-18T14:38Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 27.99
         }
@@ -10051,7 +10051,7 @@
         "antes": 27.99,
         "ahora": 18.19,
         "pct": 35,
-        "fecha": "2026-12-18T14:05Z"
+        "fecha": "2026-12-18T14:38Z"
       }
     },
     "fisico": false
@@ -17346,6 +17346,14 @@
           "consultado": "2026-12-18"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 44.99,
+          "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538",
+          "nombre": "Mortal Kombat: Legacy Kollection Nintendo Switch 2",
+          "consultado": "2026-12-18"
+        },
+        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 37,
@@ -23095,7 +23103,7 @@
       "minimos": {
         "digital": {
           "precio": 23.99,
-          "fecha": "2026-12-18T14:05Z",
+          "fecha": "2026-12-18T14:38Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
@@ -23105,7 +23113,7 @@
         "antes": 29.99,
         "ahora": 23.99,
         "pct": 20,
-        "fecha": "2026-12-18T14:05Z"
+        "fecha": "2026-12-18T14:38Z"
       }
     },
     "fisico": true,
