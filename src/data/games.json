@@ -918,8 +918,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -1660,7 +1660,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777"
+        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-switch-2-1335818775"
       },
       "digital": {
         "precio": 69.99,
@@ -1704,9 +1704,9 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-switch-2-1335818775",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -1924,9 +1924,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
       },
       "usado": {
-        "minimo": 58,
+        "minimo": 57.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335474060"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334780747"
       },
       "digital": {
         "precio": 59.99,
@@ -1960,10 +1960,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 58,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335474060",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (58 €)",
+          "precio": 57.5,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1334780747",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (57 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -3082,9 +3082,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 39.95,
+        "minimo": 39,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716"
+        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1311164824"
       },
       "digital": {
         "precio": 69.99,
@@ -3153,10 +3153,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.95,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716",
+          "precio": 39,
+          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1311164824",
           "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (40 €)",
+          "nota": "mediana de 14 anuncios; enlace al más cercano (38 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -4457,7 +4457,7 @@
       "usado": {
         "minimo": 31,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1322379491"
+        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-nintendo-switch-2-1335728045"
       },
       "digital": {
         "precio": 35.99,
@@ -4495,7 +4495,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 31,
-          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1322379491",
+          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-nintendo-switch-2-1335728045",
           "anuncios": 6,
           "nota": "mediana de 6 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-18"
@@ -13194,7 +13194,17 @@
       "nuevo": null,
       "usado": null,
       "digital": null,
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/",
+          "nombre": "Ravenswatch Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-18"
+        }
+      ],
       "actualizado": "2026-12-18",
       "minimos": {}
     },
@@ -14446,8 +14456,8 @@
           "tipo": "usado",
           "precio": 32,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1330948488",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (32 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (32 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -15829,9 +15839,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776"
       },
       "digital": {
         "precio": 39.99,
@@ -15858,10 +15868,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.45,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (59.9 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -15883,8 +15893,8 @@
           "maximo": 69.9
         },
         "usado": {
-          "precio": 57.45,
-          "fecha": "2026-12-18T02:14Z",
+          "precio": 55,
+          "fecha": "2026-12-18T11:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 60
         },
@@ -17711,8 +17721,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1331474848",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -17957,7 +17967,7 @@
         "url": "https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824"
       },
       "usado": {
-        "minimo": 21,
+        "minimo": 19.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674"
       },
@@ -17967,6 +17977,15 @@
         "precioNormal": 29.99
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 19.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/",
+          "nombre": "The Rogue Prince of Persia Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -17987,7 +18006,7 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 21,
+          "precio": 19.98,
           "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (20 €)",
@@ -18853,9 +18872,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html"
       },
       "usado": {
-        "minimo": 30,
+        "minimo": 29.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-1323271210"
+        "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117"
       },
       "digital": {
         "precio": 31.99,
@@ -18891,10 +18910,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 30,
-          "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-1323271210",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (30 €)",
+          "precio": 29.95,
+          "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (29.9 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -19049,7 +19068,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200805235-indiana-jones-y-el-gran-circulo-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 67,
+        "minimo": 65,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441"
       },
@@ -19070,7 +19089,7 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67,
+          "precio": 65,
           "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
@@ -19095,8 +19114,8 @@
           "maximo": 69.9
         },
         "usado": {
-          "precio": 67,
-          "fecha": "2026-12-17T08:58Z",
+          "precio": 65,
+          "fecha": "2026-12-18T11:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.9
         },
@@ -22676,9 +22695,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 48,
+        "minimo": 47.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-nuevo-1323653582"
+        "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922"
       },
       "digital": {
         "precio": 59.99,
@@ -22696,10 +22715,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 48,
-          "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-nuevo-1323653582",
+          "precio": 47.95,
+          "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922",
           "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (48 €)",
+          "nota": "mediana de 9 anuncios; enlace al más cercano (47.95 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -22720,8 +22739,8 @@
           "maximo": 59.9
         },
         "usado": {
-          "precio": 47.98,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 47.95,
+          "fecha": "2026-12-18T11:04Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48
         },
@@ -22761,9 +22780,9 @@
     "nsuid": "70010000114443",
     "precios": {
       "nuevo": {
-        "minimo": 39.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/"
+        "minimo": 39.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html"
       },
       "usado": null,
       "digital": {
@@ -22771,14 +22790,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-2-Deluxe-Edition-3183632.html"
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 39.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/",
-          "nombre": "Resident Evil 2 Deluxe Edition Nintendo Switch 2",
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22849,9 +22860,9 @@
     "nsuid": "70010000122486",
     "precios": {
       "nuevo": {
-        "minimo": 29.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/"
+        "minimo": 29.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html"
       },
       "usado": null,
       "digital": {
@@ -22859,14 +22870,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-3-3183647.html"
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 29.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/",
-          "nombre": "Resident Evil 3 Nintendo Switch 2",
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22935,9 +22938,9 @@
     "nsuid": "70010000122498",
     "precios": {
       "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/"
+        "minimo": 49.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html"
       },
       "usado": null,
       "digital": {
@@ -22945,14 +22948,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-4-Gold-Edition-3183693.html"
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/",
-          "nombre": "Resident Evil 4 Gold Edition Nintendo Switch 2",
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -23028,6 +23023,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/",
+          "nombre": "Godzilla: Destroy All Monsters Melee Remastered Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
@@ -23185,14 +23189,6 @@
           "precio": 59.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-game-key-card-1667993.html",
           "nombre": "Nintendo Switch 2 Tomb Raider: Legacy of Atlantis (Game Key Card)",
-          "consultado": "2026-12-18"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 69.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A201412796-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2/",
-          "nombre": "Tomb Raider: Legacy of Atlantis Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-18"
         },
         {
@@ -24847,11 +24843,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24872,15 +24864,6 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-18"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
-          "consultado": "2026-12-18"
         }
       ],
       "digitalOferta": {
@@ -24898,12 +24881,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
@@ -25886,11 +25863,7 @@
     ],
     "nsuid": "70010000104049",
     "precios": {
-      "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 17.49,
@@ -25898,14 +25871,6 @@
         "precioNormal": 24.99
       },
       "ofertas": [
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/",
-          "nombre": "Outbound Nintendo Switch 2",
-          "consultado": "2026-12-18"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -25927,12 +25892,6 @@
       },
       "actualizado": "2026-12-18",
       "minimos": {
-        "nuevo": {
-          "precio": 49.9,
-          "fecha": "2026-12-18T05:30Z",
-          "desde": "2026-12-18T05:30Z",
-          "maximo": 49.9
-        },
         "digital": {
           "precio": 17.49,
           "fecha": "2026-12-17T23:26Z",
