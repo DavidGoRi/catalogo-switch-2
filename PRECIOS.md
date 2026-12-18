@@ -2,7 +2,7 @@
 
 Última consulta: 2026-12-18. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **184** de 360
+- Con precio nuevo: **185** de 360
 - Con precio usado: **105**
 - Con precio digital (eShop): **335**
 - Sin ningún precio: **22**
@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
-| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
+| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 170 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
@@ -512,7 +512,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 25,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html (pack de mejora: 1,00 €)
 
 ### Godzilla: Destroy All Monsters Melee Remastered
-- Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200983407-godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/
 - Nuevo — MediaMarkt — 35,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html
 
@@ -972,6 +971,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Sin precios encontrados
 
 ### Outbound
+- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200448862-outbound-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/outbound-nintendo-switch-2/255045
 - ⭐ Digital — eShop — 17,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html
 
@@ -1069,7 +1069,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 26,24 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html
 
 ### Ravenswatch – Nintendo Switch 2 Edition
-- Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/
+- Sin precios encontrados
 
 ### Rayman Legends Retold
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200952065-rayman-legends-retold-nintendo-switch-2/
@@ -1095,18 +1095,21 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-3202733.html
 
 ### Resident Evil 2 Deluxe Edition
+- ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A204059983-resident-evil-2-deluxe-edition-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/resident-evil-2-deluxe-edition-nintendo-switch-2/270480
-- ⭐ Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html
+- Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-2-deluxe-edition-game-key-card-1680199.html
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-2-Deluxe-Edition-3183632.html
 
 ### Resident Evil 3
+- ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A204059984-resident-evil-3-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/resident-evil-3-nintendo-switch-2/270481
-- ⭐ Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html
+- Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-3-game-key-card-1680200.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-3-3183647.html
 
 ### Resident Evil 4 Gold Edition
+- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A204059985-resident-evil-4-gold-edition-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/resident-evil-4-gold-edition-nintendo-switch-2/270482
-- ⭐ Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html
+- Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-resident-evil-4-gold-edition-game-key-card-1680201.html
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Resident-Evil-4-Gold-Edition-3183693.html
 
 ### Resident Evil Requiem
@@ -1450,7 +1453,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Ramen-Sensei-Nintendo-Switch-2-Edition-3187762.html (pack de mejora: 2,99 €)
 
 ### The Rogue Prince of Persia
-- Nuevo — El Corte Inglés — 19,90 € — https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/
 - ⭐ Nuevo — GAME — 24,99 € — https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824
 - Nuevo — MediaMarkt · vendido por Todoconsolas — 30,32 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-rogue-prince-of-persia-aventura-166736941.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 19,98 € — https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674 (mediana de 8 anuncios; enlace al más cercano (20 €))
@@ -1482,6 +1484,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Tomb Raider: Legacy of Atlantis
 - ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-game-key-card-1667993.html
+- Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A201412796-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2/
 - Nuevo — MediaMarkt — 69,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-tomb-raider-legacy-of-atlantis-deluxe-edition-game-key-card-1667996.html
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tomb-Raider-Legacy-of-Atlantis-3184584.html
 
