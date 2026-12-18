@@ -27135,15 +27135,6 @@
       },
       "ofertas": [
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
-          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-18"
-        },
-        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 39.99,
