@@ -99,7 +99,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
-        "minimo": 67.45,
+        "minimo": 65,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870"
       },
@@ -143,10 +143,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67.45,
+          "precio": 65,
           "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -15845,9 +15845,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776"
       },
       "digital": {
         "precio": 39.99,
@@ -15874,10 +15874,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.45,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (59.9 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -16680,8 +16680,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 20,
-          "nota": "mediana de 20 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -17710,8 +17710,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1335109309",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -18737,7 +18737,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201664625-mio-memories-in-orbit-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 44.95,
+        "minimo": 44.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-mio-memories-in-orbit-switch-2-1300382241"
       },
@@ -18766,10 +18766,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 44.95,
+          "precio": 44.98,
           "url": "https://es.wallapop.com/item/precintado-mio-memories-in-orbit-switch-2-1300382241",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (44.95 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (44.95 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -18794,7 +18794,7 @@
           "precio": 44.95,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 44.95
+          "maximo": 44.98
         },
         "digital": {
           "precio": 13.99,
@@ -21479,7 +21479,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201081663-lies-of-p-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 53,
+        "minimo": 52.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660"
       },
@@ -21517,10 +21517,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 53,
+          "precio": 52.5,
           "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (53 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (53 €)",
           "consultado": "2026-12-18"
         },
         {
@@ -24868,11 +24868,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24893,15 +24889,6 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-18"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
-          "consultado": "2026-12-18"
         }
       ],
       "digitalOferta": {
@@ -24919,12 +24906,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
@@ -27134,6 +27115,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
+          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
