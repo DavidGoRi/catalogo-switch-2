@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
+| GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 121 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 485 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 170 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 102 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
 
 ## Enlaces por juego
 
@@ -855,7 +855,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 38,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html
 
 ### Monster Hunter Wilds
-- Nuevo — GAME — 39,99 € — https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115
 - Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-monster-hunter-wilds-1678119.html
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html
 
