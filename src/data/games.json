@@ -16571,11 +16571,7 @@
         "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html"
       },
-      "usado": {
-        "minimo": 27.5,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/disgaea-7-complete-deluxe-edition-switch-2-1313315835"
-      },
+      "usado": null,
       "digital": {
         "precio": 55.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html",
@@ -16599,15 +16595,6 @@
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DISGAEA 7 COMPLETE - DELUXE EDITION, Anime",
           "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-18"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 27.5,
-          "url": "https://es.wallapop.com/item/disgaea-7-complete-deluxe-edition-switch-2-1313315835",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (25 €)",
-          "consultado": "2026-12-18"
         }
       ],
       "digitalOferta": {
@@ -16626,12 +16613,6 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 63.3
-        },
-        "usado": {
-          "precio": 27.5,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 27.5
         },
         "digital": {
           "precio": 55.99,
@@ -17700,7 +17681,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1330244928"
+        "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1335109309"
       },
       "digital": {
         "precio": 59.99,
@@ -17728,7 +17709,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1330244928",
+          "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1335109309",
           "anuncios": 14,
           "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-18"
@@ -21018,9 +20999,9 @@
         "url": "https://www.game.es/mouse-p-i-for-hire-nintendo-switch-2/259290"
       },
       "usado": {
-        "minimo": 29.99,
+        "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-2-1335552068"
+        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957"
       },
       "digital": {
         "precio": 22.49,
@@ -21039,10 +21020,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.99,
-          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-2-1335552068",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (29.99 €)",
+          "precio": 30,
+          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-18"
         }
       ],
@@ -27153,6 +27134,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
+          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-18"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
