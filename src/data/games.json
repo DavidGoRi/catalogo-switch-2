@@ -5250,8 +5250,9 @@
         "url": "https://es.wallapop.com/item/dave-the-diver-complete-edition-ns2-1313633391"
       },
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html"
+        "precio": 10.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html",
+        "precioNormal": 19.99
       },
       "ofertas": [
         {
@@ -5284,8 +5285,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 10.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html",
+        "precioNormal": 19.99,
         "nombre": "DAVE THE DIVER Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-18"
       },
@@ -5304,11 +5306,18 @@
           "maximo": 43.95
         },
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 10.99,
+          "fecha": "2026-12-18T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 10.99,
+        "pct": 45,
+        "fecha": "2026-12-18T14:05Z"
       }
     },
     "fisico": true
@@ -8906,28 +8915,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
+        "precio": 19.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/RollerCoaster-Tycoon-Classic-Nintendo-Switch-2-Edition-3110092.html",
-        "precioMejora": 5
+        "precioMejora": 3.25,
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 19.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/RollerCoaster-Tycoon-Classic-Nintendo-Switch-2-Edition-3110092.html",
-        "precioMejora": 5,
+        "precioMejora": 3.25,
+        "precioNormal": 29.99,
         "nombre": "RollerCoaster Tycoon® Classic – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-18"
       },
       "actualizado": "2026-12-18",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 19.49,
+          "fecha": "2026-12-18T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 19.49,
+        "pct": 35,
+        "fecha": "2026-12-18T14:05Z"
       }
     },
     "fisico": false
@@ -10005,26 +10023,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 27.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html"
+        "precio": 18.19,
+        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html",
+        "precioNormal": 27.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 27.99,
+        "precio": 18.19,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html",
+        "precioNormal": 27.99,
         "nombre": "Outlaws + Handful of Missions: Remaster – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-18"
       },
       "actualizado": "2026-12-18",
       "minimos": {
         "digital": {
-          "precio": 27.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 18.19,
+          "fecha": "2026-12-18T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 27.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 27.99,
+        "ahora": 18.19,
+        "pct": 35,
+        "fecha": "2026-12-18T14:05Z"
       }
     },
     "fisico": false
@@ -23049,8 +23076,9 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html"
+        "precio": 23.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -23066,19 +23094,27 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 23.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html",
+        "precioNormal": 29.99,
         "nombre": "Godzilla: Destroy All Monsters Melee Remastered",
         "consultado": "2026-12-18"
       },
       "actualizado": "2026-12-18",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 23.99,
+          "fecha": "2026-12-18T14:05Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 23.99,
+        "pct": 20,
+        "fecha": "2026-12-18T14:05Z"
       }
     },
     "fisico": true,

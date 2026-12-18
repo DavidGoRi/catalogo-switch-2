@@ -22,7 +22,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
-| eShop Nintendo | ok | 816 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
+| eShop Nintendo | ok | 817 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 106 |
 
@@ -276,7 +276,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/dave-the-diver-complete-edition-nintendo-switch-2/258776
 - Nuevo — MediaMarkt · vendido por Blan SRL ES — 55,47 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 43,95 € — https://es.wallapop.com/item/dave-the-diver-complete-edition-ns2-1313633391 (mediana de 2 anuncios; enlace al más cercano (44.9 €))
-- ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html
+- ⭐ Digital — eShop — 10,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html
 
 ### Deep Rock Galactic: Survivor – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 9,74 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Deep-Rock-Galactic-Survivor-Nintendo-Switch-2-Edition-3218757.html
@@ -515,7 +515,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Godzilla: Destroy All Monsters Melee Remastered
 - Nuevo — MediaMarkt — 35,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html
-- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html
+- ⭐ Digital — eShop — 23,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html
 
 ### Goodnight Universe
 - ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/goodnight-universe-nintendo-switch-2/252004
@@ -978,7 +978,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 17,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Outbound-3037837.html
 
 ### Outlaws + Handful of Missions: Remaster – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html
+- ⭐ Digital — eShop — 18,19 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html
 
 ### Overcooked! 2 – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html (pack de mejora: 6,99 €)
@@ -1127,7 +1127,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Sin precios encontrados
 
 ### RollerCoaster Tycoon Classic – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/RollerCoaster-Tycoon-Classic-Nintendo-Switch-2-Edition-3110092.html (pack de mejora: 5,00 €)
+- ⭐ Digital — eShop — 19,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/RollerCoaster-Tycoon-Classic-Nintendo-Switch-2-Edition-3110092.html (pack de mejora: 3,25 €)
 
 ### Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 23,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Romancing-SaGa-2-Revenge-of-the-Seven-Nintendo-Switch-2-Edition-2882156.html (pack de mejora: 9,99 €)
