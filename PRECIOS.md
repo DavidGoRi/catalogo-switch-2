@@ -4,8 +4,8 @@
 
 - Con precio nuevo: **185** de 360
 - Con precio usado: **105**
-- Con precio digital (eShop): **335**
-- Sin ningún precio: **22**
+- Con precio digital (eShop): **336**
+- Sin ningún precio: **21**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
 En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razonables; el enlace lleva al anuncio más cercano a esa mediana.
@@ -22,7 +22,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
-| eShop Nintendo | ok | 817 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
+| eShop Nintendo | ok | 818 fichas de Switch 2 en el catálogo de Nintendo España | 336 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
@@ -1070,7 +1070,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 26,24 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html
 
 ### Ravenswatch – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html
 
 ### Rayman Legends Retold
 - ⭐ Nuevo — MediaMarkt — 38,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-rayman-legends-retold-nintendo-switch-2-accion-179667345.html

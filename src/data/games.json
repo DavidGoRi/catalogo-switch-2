@@ -13233,10 +13233,28 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html"
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html",
+        "nombre": "Ravenswatch - Nintendo Switch 2 Edition",
+        "consultado": "2026-12-18"
+      },
       "actualizado": "2026-12-18",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 29.99,
+          "fecha": "2026-12-18T14:56Z",
+          "desde": "2026-12-18T14:56Z",
+          "maximo": 29.99
+        }
+      }
     },
     "fisico": true
   },
