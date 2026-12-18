@@ -2,8 +2,8 @@
 
 Última consulta: 2026-12-18. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **184** de 360
-- Con precio usado: **104**
+- Con precio nuevo: **185** de 360
+- Con precio usado: **106**
 - Con precio digital (eShop): **335**
 - Sin ningún precio: **22**
 
@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 293 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
-| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 112 fichas consultadas | 112 |
+| GAME | ok | 294 fichas de Switch 2 en el sitemap; 135 fichas consultadas | 122 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | ok | 481 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 170 |
 | eShop Nintendo | ok | 815 fichas de Switch 2 en el catálogo de Nintendo España | 335 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 103 |
+| Wallapop | ok | 330 búsquedas | 105 |
 
 ## Enlaces por juego
 
@@ -89,7 +89,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Assassin's Creed Shadows
 - ⭐ Nuevo — MediaMarkt — 26,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-assassins-creed-shadows-aventura-165065976.html
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200263717-assassins-creed-shadows-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1331474848 (mediana de 14 anuncios; enlace al más cercano (30 €))
+- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1331474848 (mediana de 15 anuncios; enlace al más cercano (30 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Assassin-s-Creed-Shadows-2967695.html
 
 ### Astral Ascent – Nintendo Switch 2 Edition
@@ -162,6 +162,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### BRIGANDINE ABYSS
 - ⭐ Nuevo — MediaMarkt — 37,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html
 - Nuevo — GAME — 49,99 € — https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124
+- ⭐ Usado — Wallapop — 42,45 € — https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873 (mediana de 2 anuncios; enlace al más cercano (49.9 €))
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html
 
 ### Broken Sword – Shadow of the Templars: Reforged – Nintendo Switch 2 Edition
@@ -483,7 +484,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt — 70,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-fire-emblem-fortunes-weave-accion-179667165.html
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200988753-fire-emblem-fortunes-weave-nintendo-switch-2/
 - Nuevo — MediaMarkt · vendido por Blan SRL ES — 97,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fire-emblem-fortunes-weave-juego-de-rol-187654356.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777 (mediana de 11 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777 (mediana de 10 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html
 
 ### Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition
@@ -820,7 +821,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/minecraft-edicion-nintendo-switch-2/266289
 - Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
-- ⭐ Usado — Wallapop — 24,99 € — https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634 (mediana de 9 anuncios; enlace al más cercano (24.99 €))
+- ⭐ Usado — Wallapop — 24,99 € — https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634 (mediana de 8 anuncios; enlace al más cercano (24.99 €))
 - ⭐ Digital — eShop — 22,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html
 
 ### Minecraft Dungeons II
@@ -1424,7 +1425,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition
 - ⭐ Nuevo — MediaMarkt — 73,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html
-- ⭐ Usado — Wallapop — 59,99 € — https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-2-1334996649 (mediana de 5 anuncios; enlace al más cercano (59.99 €))
+- ⭐ Usado — Wallapop — 60,00 € — https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1329917901 (mediana de 4 anuncios; enlace al más cercano (60 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Breath-of-the-Wild-Nintendo-Switch-2-Edition-2787250.html (pack de mejora: 9,99 €)
 
 ### The Legend of Zelda: Ocarina of Time
@@ -1437,6 +1438,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
 - ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845
 - Nuevo — MediaMarkt — 72,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-tears-of-the-kingdom-edicion-nintendo-switch-2-aventura-154058238.html
+- ⭐ Usado — Wallapop — 61,00 € — https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-1335813757 (mediana de 2 anuncios; enlace al más cercano (57 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html (pack de mejora: 9,99 €)
 
 ### The Prince of Tennis: Doki Doki Survival – Nintendo Switch 2 Edition
@@ -1452,7 +1454,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — El Corte Inglés — 19,90 € — https://www.elcorteingles.es/videojuegos/A200272581-the-rogue-prince-of-persia-nintendo-switch-2/
 - ⭐ Nuevo — GAME — 24,99 € — https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824
 - Nuevo — MediaMarkt · vendido por Todoconsolas — 30,32 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-rogue-prince-of-persia-aventura-166736941.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 19,98 € — https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674 (mediana de 8 anuncios; enlace al más cercano (20 €))
+- ⭐ Usado — Wallapop — 21,00 € — https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674 (mediana de 8 anuncios; enlace al más cercano (20 €))
 - ⭐ Digital — eShop — 14,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Rogue-Prince-of-Persia--2983570.html
 
 ### The Rumble Fish 2 – Nintendo Switch 2 Edition
