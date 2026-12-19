@@ -99,9 +99,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
-        "minimo": 67.5,
+        "minimo": 70,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1323698118"
+        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1332067597"
       },
       "digital": {
         "precio": 79.99,
@@ -143,10 +143,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67.5,
-          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1323698118",
+          "precio": 70,
+          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1332067597",
           "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (65 €)",
+          "nota": "mediana de 6 anuncios; enlace al más cercano (70 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -170,7 +170,7 @@
           "precio": 65,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 69.95
+          "maximo": 70
         },
         "digital": {
           "precio": 79.99,
@@ -480,7 +480,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.55,
+        "minimo": 61.81,
         "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
@@ -502,7 +502,7 @@
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.55,
+          "precio": 61.81,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -523,7 +523,7 @@
           "precio": 29.99,
           "fecha": "2026-12-16T09:04Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 59.69
+          "maximo": 61.81
         },
         "digital": {
           "precio": 49.99,
@@ -1008,17 +1008,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-19"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-19"
         },
         {
@@ -1951,8 +1951,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -3145,8 +3145,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1322237038",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -4991,8 +4991,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -15767,7 +15767,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html"
       },
       "usado": {
-        "minimo": 39.99,
+        "minimo": 39,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1317339989"
       },
@@ -15804,10 +15804,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.99,
+          "precio": 39,
           "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1317339989",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (39.99 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -15829,8 +15829,8 @@
           "maximo": 69.9
         },
         "usado": {
-          "precio": 39.99,
-          "fecha": "2026-12-18T13:13Z",
+          "precio": 39,
+          "fecha": "2026-12-19T22:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 40
         },
@@ -25700,9 +25700,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 33.92,
+        "minimo": 34.9,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570"
+        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821"
       },
       "digital": {
         "precio": 39.99,
@@ -25736,10 +25736,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 33.92,
-          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (32.95 €)",
+          "precio": 34.9,
+          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (34.9 €)",
           "consultado": "2026-12-19"
         }
       ],
