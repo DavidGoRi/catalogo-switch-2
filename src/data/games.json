@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.57,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
+        "minimo": 59.56,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 59.57,
+          "precio": 59.56,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -1412,7 +1412,7 @@
         "url": "https://www.game.es/splatoon-raiders-switch-2/264915"
       },
       "usado": {
-        "minimo": 42.95,
+        "minimo": 42.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1333681298"
       },
@@ -1456,10 +1456,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 42.95,
+          "precio": 42.98,
           "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1333681298",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (42.95 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (42.95 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1685,8 +1685,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1805,7 +1805,7 @@
         "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 49.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213"
       },
@@ -1833,10 +1833,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
+          "precio": 49.98,
           "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (49.95 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (49.95 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1942,8 +1942,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335712449",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -2799,9 +2799,9 @@
         "url": "https://www.xtralife.com/producto/super-mario-party-jamboree-switch-2/103682"
       },
       "usado": {
-        "minimo": 60,
+        "minimo": 59.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch2-1333620731"
+        "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1336069812"
       },
       "digital": {
         "precio": 79.99,
@@ -2854,10 +2854,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 60,
-          "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch2-1333620731",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (60 €)",
+          "precio": 59.99,
+          "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1336069812",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (59.99 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -3183,9 +3183,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 49.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
+        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623"
       },
       "digital": {
         "precio": 64.99,
@@ -3228,10 +3228,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
-          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
+          "precio": 49.99,
+          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (49.99 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -3726,11 +3726,7 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A200382824-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2/"
       },
-      "usado": {
-        "minimo": 50.95,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-ns2-1313637017"
-      },
+      "usado": null,
       "digital": {
         "precio": 64.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-X-Definitive-Edition-Nintendo-Switch-2-Edition-3026104.html",
@@ -3769,15 +3765,6 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-xenoblade-chronicles-x-definitive-edition-ns2-accion-179667310.html",
           "nombre": "Nintendo Switch 2 Xenoblade Chronicles: Definitive Edition",
           "consultado": "2026-12-19"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 50.95,
-          "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-ns2-1313637017",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (54.9 €)",
-          "consultado": "2026-12-19"
         }
       ],
       "digitalOferta": {
@@ -3796,12 +3783,6 @@
           "fecha": "2026-12-16T10:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.9
-        },
-        "usado": {
-          "precio": 50.95,
-          "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 50.95
         },
         "digital": {
           "precio": 64.99,
@@ -4422,9 +4403,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200045457-story-of-seasons-grand-bazaar-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 31,
+        "minimo": 32,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-nintendo-switch-2-1335728045"
+        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1301069361"
       },
       "digital": {
         "precio": 35.99,
@@ -4461,10 +4442,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 31,
-          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-nintendo-switch-2-1335728045",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (30 €)",
+          "precio": 32,
+          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1301069361",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (32 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -4560,9 +4541,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.93,
+          "precio": 55.92,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 HIGH ON LIFE, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -4982,8 +4963,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -5218,9 +5199,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.44,
+          "precio": 55.43,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DAVE THE DIVER - COMPLETE EDITION, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -11090,8 +11071,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 56.11,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
+        "minimo": 56.1,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html"
       },
       "usado": {
@@ -11115,9 +11096,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 56.11,
+          "precio": 56.1,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 ABSOLUM, Acción",
           "nota": "vendedor externo del marketplace",
@@ -13176,13 +13157,26 @@
       "Mejoras técnicas de resolución y rendimiento"
     ],
     "precios": {
-      "nuevo": null,
+      "nuevo": {
+        "minimo": 49.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-ravenswatch-ns2-accion-190214760.html"
+      },
       "usado": null,
       "digital": {
         "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html"
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-ravenswatch-ns2-accion-190214760.html",
+          "nombre": "Nintendo Switch 2 Ravenswatch",
+          "consultado": "2026-12-19"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -13193,6 +13187,12 @@
       },
       "actualizado": "2026-12-19",
       "minimos": {
+        "nuevo": {
+          "precio": 49.9,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 64.25
+        },
         "digital": {
           "precio": 29.99,
           "fecha": "2026-12-18T14:56Z",
@@ -15094,7 +15094,7 @@
       "usado": {
         "minimo": 35,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1318827772"
+        "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681"
       },
       "digital": {
         "precio": 17.99,
@@ -15123,7 +15123,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 35,
-          "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1318827772",
+          "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-19"
@@ -15845,7 +15845,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 59.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
       },
@@ -15874,10 +15874,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.45,
+          "precio": 59.9,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (59.9 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -16680,8 +16680,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 20,
-          "nota": "mediana de 20 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -19064,8 +19064,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -19179,8 +19179,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-ps5-1326699148",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -20999,7 +20999,7 @@
         "url": "https://www.game.es/mouse-p-i-for-hire-nintendo-switch-2/259290"
       },
       "usado": {
-        "minimo": 30,
+        "minimo": 32,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957"
       },
@@ -21020,10 +21020,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 30,
+          "precio": 32,
           "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -21048,7 +21048,7 @@
           "precio": 29.99,
           "fecha": "2026-12-17T14:03Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 30
+          "maximo": 32
         },
         "digital": {
           "precio": 22.49,
@@ -22104,7 +22104,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-resonance-nintendo-switch-2-accion-179667394.html"
       },
       "usado": {
-        "minimo": 49,
+        "minimo": 49.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327"
       },
@@ -22133,10 +22133,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49,
+          "precio": 49.5,
           "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (49 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (49 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -23459,8 +23459,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -25574,6 +25574,14 @@
           "precio": 49.99,
           "url": "https://www.game.es/shrek-2-remastered-deluxe-edition-nintendo-switch-2/270851",
           "nombre": "Shrek 2 Remastered Deluxe Edition Nintendo Switch 2",
+          "consultado": "2026-12-19"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-shrek-2-remastered-ed-deluxe-game-key-card-1681300.html",
+          "nombre": "Nintendo Switch 2 Shrek 2 Remastered Ed. Deluxe (Game Key Card)",
           "consultado": "2026-12-19"
         }
       ],
