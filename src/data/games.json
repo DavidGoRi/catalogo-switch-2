@@ -2517,8 +2517,8 @@
           "tipo": "usado",
           "precio": 60,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1329917901",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (60 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -16689,8 +16689,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 19,
-          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -17471,9 +17471,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200269230-marvel-cosmic-invasion-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 32,
+        "minimo": 34.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773"
+        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903"
       },
       "digital": {
         "precio": 17.99,
@@ -17509,10 +17509,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 32,
-          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (32 €)",
+          "precio": 34.95,
+          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -18146,7 +18146,11 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A200278418-lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 54.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1306683998"
+      },
       "digital": {
         "precio": 41.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html",
@@ -18210,6 +18214,15 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-aventura-168280117.html",
           "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro Ed. Deluxe (Game Key Card)",
           "consultado": "2026-12-19"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 54.5,
+          "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1306683998",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (59.99 €)",
+          "consultado": "2026-12-19"
         }
       ],
       "digitalOferta": {
@@ -18228,6 +18241,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 44.9
+        },
+        "usado": {
+          "precio": 54.5,
+          "fecha": "2026-12-17T21:34Z",
+          "desde": "2026-12-16T23:26Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 41.99,
@@ -18854,9 +18873,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html"
       },
       "usado": {
-        "minimo": 29.95,
+        "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117"
+        "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-1323271210"
       },
       "digital": {
         "precio": 31.99,
@@ -18892,10 +18911,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.95,
-          "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (29.9 €)",
+          "precio": 30,
+          "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-1323271210",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -21488,9 +21507,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201081663-lies-of-p-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 52.5,
+        "minimo": 51.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660"
+        "url": "https://es.wallapop.com/item/lies-of-p-complete-edition-switch-2-1309454483"
       },
       "digital": {
         "precio": 59.49,
@@ -21526,10 +21545,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.5,
-          "url": "https://es.wallapop.com/item/switch-2-lies-of-p-complete-edition-28756-1309497660",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (53 €)",
+          "precio": 51.99,
+          "url": "https://es.wallapop.com/item/lies-of-p-complete-edition-switch-2-1309454483",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (51.99 €)",
           "consultado": "2026-12-19"
         },
         {
@@ -21559,8 +21578,8 @@
           "maximo": 69.9
         },
         "usado": {
-          "precio": 52.5,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 51.99,
+          "fecha": "2026-12-19T15:25Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 53
         },
@@ -23446,9 +23465,9 @@
         "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
       },
       "usado": {
-        "minimo": 39.5,
+        "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/ea-sports-fc-27-nintendo-switch-2-1334921102"
+        "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896"
       },
       "digital": {
         "precio": 69.99,
@@ -23466,10 +23485,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.5,
-          "url": "https://es.wallapop.com/item/ea-sports-fc-27-nintendo-switch-2-1334921102",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (39 €)",
+          "precio": 40,
+          "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -26395,9 +26414,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 25,
+        "minimo": 24.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272"
+        "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634"
       },
       "digital": {
         "precio": 22.49,
