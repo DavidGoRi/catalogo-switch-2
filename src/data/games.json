@@ -1904,9 +1904,9 @@
         "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 55.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335712449"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965"
       },
       "digital": {
         "precio": 59.99,
@@ -1940,8 +1940,8 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1335712449",
+          "precio": 55.5,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965",
           "anuncios": 16,
           "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
@@ -3046,7 +3046,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716"
+        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1322237038"
       },
       "digital": {
         "precio": 69.99,
@@ -3116,7 +3116,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716",
+          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1322237038",
           "anuncios": 15,
           "nota": "mediana de 15 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
@@ -14448,7 +14448,7 @@
         "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819"
       },
       "usado": {
-        "minimo": 30.75,
+        "minimo": 30,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-1314028722"
       },
@@ -14469,10 +14469,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 30.75,
+          "precio": 30,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-1314028722",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14494,8 +14494,8 @@
           "maximo": 49.99
         },
         "usado": {
-          "precio": 30.75,
-          "fecha": "2026-12-18T17:03Z",
+          "precio": 30,
+          "fecha": "2026-12-19T10:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 32
         },
@@ -14547,7 +14547,7 @@
         "url": "https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 45.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296"
       },
@@ -14584,10 +14584,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
+          "precio": 45.5,
           "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -23459,8 +23459,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -24875,11 +24875,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24900,15 +24896,6 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-19"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
-          "consultado": "2026-12-19"
         }
       ],
       "digitalOferta": {
@@ -24926,12 +24913,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
