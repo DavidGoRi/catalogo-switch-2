@@ -99,7 +99,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
-        "minimo": 65,
+        "minimo": 67.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870"
       },
@@ -143,10 +143,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 65,
+          "precio": 67.5,
           "url": "https://es.wallapop.com/item/mario-kart-world-switch-2-1326531870",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.56,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.55,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.56,
+          "precio": 59.55,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -918,8 +918,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1685,8 +1685,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1330499777",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1942,8 +1942,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -2799,7 +2799,7 @@
         "url": "https://www.xtralife.com/producto/super-mario-party-jamboree-switch-2/103682"
       },
       "usado": {
-        "minimo": 59.9,
+        "minimo": 57.45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch-2-1318024269"
       },
@@ -2854,10 +2854,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 59.9,
+          "precio": 57.45,
           "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch-2-1318024269",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (59.9 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -2879,8 +2879,8 @@
           "maximo": 69.99
         },
         "usado": {
-          "precio": 59.9,
-          "fecha": "2026-12-19T11:03Z",
+          "precio": 57.45,
+          "fecha": "2026-12-19T14:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 60
         },
@@ -2969,8 +2969,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1330202150",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14450,7 +14450,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1307696978"
+        "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-1335052419"
       },
       "digital": {
         "precio": 9.99,
@@ -14470,7 +14470,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1307696978",
+          "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-1335052419",
           "anuncios": 16,
           "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-19"
@@ -14710,8 +14710,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1332910470",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14899,8 +14899,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/yakuza-0-director-s-cut-switch-2-precintado-1292281071",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -15094,7 +15094,7 @@
       "usado": {
         "minimo": 35,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681"
+        "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1318827772"
       },
       "digital": {
         "precio": 17.99,
@@ -15123,7 +15123,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 35,
-          "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681",
+          "url": "https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1318827772",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-19"
@@ -21792,8 +21792,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/rayman-legends-retold-nintendo-switch-2-1335637669",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -24424,7 +24424,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 22.5,
+        "minimo": 20,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-walking-dead-streets-of-survival-switch-2-1332702090"
       },
@@ -24444,10 +24444,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 22.5,
+          "precio": 20,
           "url": "https://es.wallapop.com/item/the-walking-dead-streets-of-survival-switch-2-1332702090",
           "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (20 €)",
+          "nota": "mediana de 2 anuncios; enlace al más cercano (15 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -24468,8 +24468,8 @@
           "maximo": 34.9
         },
         "usado": {
-          "precio": 22.5,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 20,
+          "fecha": "2026-12-19T14:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 22.5
         },
@@ -26407,8 +26407,8 @@
           "tipo": "usado",
           "precio": 24.99,
           "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-19"
         }
       ],
