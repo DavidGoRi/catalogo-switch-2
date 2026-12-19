@@ -21,7 +21,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 121 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
 | Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 487 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 172 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | ok | 330 búsquedas | 101 |
@@ -110,7 +110,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 14,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bandit-Trap-3070564.html
 
 ### Bang! Bang! Bandits – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 35,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html (pack de mejora: 3,00 €)
+- ⭐ Digital — eShop — 28,79 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html (pack de mejora: 3,00 €)
 
 ### Beyblade X Evobattle – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 58,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html (pack de mejora: 9,75 €)

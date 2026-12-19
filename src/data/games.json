@@ -7802,28 +7802,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 35.99,
+        "precio": 28.79,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html",
-        "precioMejora": 3
+        "precioMejora": 3,
+        "precioNormal": 35.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 35.99,
+        "precio": 28.79,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html",
         "precioMejora": 3,
+        "precioNormal": 35.99,
         "nombre": "BANG! BANG! BANDITS Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-19"
       },
       "actualizado": "2026-12-19",
       "minimos": {
         "digital": {
-          "precio": 35.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 28.79,
+          "fecha": "2026-12-19T14:04Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 35.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 35.99,
+        "ahora": 28.79,
+        "pct": 20,
+        "fecha": "2026-12-19T14:04Z"
       }
     },
     "fisico": false
