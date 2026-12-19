@@ -20,11 +20,11 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 121 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
-| Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
+| Xtralife | ok | 166 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
+| MediaMarkt | ok | 487 fichas de Switch 2 en el sitemap; 288 fichas consultadas | 172 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 102 |
+| Wallapop | ok | 330 búsquedas | 101 |
 
 ## Enlaces por juego
 
@@ -817,7 +817,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/minecraft-edicion-nintendo-switch-2/266289
 - Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
-- ⭐ Usado — Wallapop — 25,00 € — https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272 (mediana de 7 anuncios; enlace al más cercano (25 €))
+- ⭐ Usado — Wallapop — 24,99 € — https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634 (mediana de 6 anuncios; enlace al más cercano (24.99 €))
 - ⭐ Digital — eShop — 22,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html
 
 ### Minecraft Dungeons II
@@ -1432,8 +1432,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Breath-of-the-Wild-Nintendo-Switch-2-Edition-2787250.html (pack de mejora: 9,99 €)
 
 ### The Legend of Zelda: Ocarina of Time
-- ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
-- Nuevo — MediaMarkt — 62,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
+- Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
+- ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
 - ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284 (mediana de 15 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html

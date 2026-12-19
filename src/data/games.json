@@ -1900,8 +1900,8 @@
     "precios": {
       "nuevo": {
         "minimo": 59.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627"
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
       },
       "usado": {
         "minimo": 55,
@@ -1924,7 +1924,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 62.9,
+          "precio": 59.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Ocarina of Time",
           "consultado": "2026-12-19"
@@ -26433,10 +26433,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 25,
-          "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (25 €)",
+          "precio": 24.99,
+          "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-19"
         }
       ],
