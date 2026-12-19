@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.54,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.55,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.54,
+          "precio": 59.55,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -570,9 +570,9 @@
         "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054"
       },
       "usado": {
-        "minimo": 50,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-1319250952"
+        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1335067577"
       },
       "digital": {
         "precio": 69.99,
@@ -599,10 +599,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 50,
-          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-1319250952",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (45 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1335067577",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -918,8 +918,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1008,17 +1008,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-19"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-19"
         },
         {
@@ -1814,9 +1814,9 @@
         "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 48.98,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213"
+        "url": "https://es.wallapop.com/item/nintendo-switch-sports-resort-switch-2-nuevo-es-1335852594"
       },
       "digital": {
         "precio": 49.99,
@@ -1842,10 +1842,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
-          "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (49.95 €)",
+          "precio": 48.98,
+          "url": "https://es.wallapop.com/item/nintendo-switch-sports-resort-switch-2-nuevo-es-1335852594",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (48 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -1951,8 +1951,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -2699,9 +2699,9 @@
         "url": "https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-nintendo-switch-2/243849"
       },
       "usado": {
-        "minimo": 63,
+        "minimo": 61.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-es-1333391415"
+        "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-nintendo-switch-2-1334575760"
       },
       "digital": {
         "precio": 79.99,
@@ -2753,10 +2753,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 63,
-          "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-es-1333391415",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (63 €)",
+          "precio": 61.5,
+          "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-nintendo-switch-2-1334575760",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14817,9 +14817,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-split-fiction-ns2-aventura-185199564.html"
       },
       "usado": {
-        "minimo": 41,
+        "minimo": 38,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-1334814186"
+        "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-nuevo-precintado-1308641130"
       },
       "digital": {
         "precio": 49.99,
@@ -14845,10 +14845,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 41,
-          "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-1334814186",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (43.99 €)",
+          "precio": 38,
+          "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-nuevo-precintado-1308641130",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (38 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -15692,8 +15692,8 @@
           "tipo": "usado",
           "precio": 34.99,
           "url": "https://es.wallapop.com/item/octopath-traveler-0-nintendo-switch-2-1313954585",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (34.99 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (34.99 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -19121,8 +19121,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-19"
         }
       ],
