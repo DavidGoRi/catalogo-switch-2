@@ -216,7 +216,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336057568"
+        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-1334579841"
       },
       "digital": {
         "precio": 69.99,
@@ -268,7 +268,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336057568",
+          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-1334579841",
           "anuncios": 13,
           "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-19"
@@ -3136,8 +3136,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1322237038",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14575,9 +14575,9 @@
         "url": "https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622"
       },
       "usado": {
-        "minimo": 45.5,
+        "minimo": 46,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-1336184066"
+        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-1330679189"
       },
       "digital": {
         "precio": 27.99,
@@ -14612,10 +14612,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45.5,
-          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-1336184066",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (45 €)",
+          "precio": 46,
+          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-1330679189",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (46 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -14640,7 +14640,7 @@
           "precio": 45,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 45.5
+          "maximo": 46
         },
         "digital": {
           "precio": 27.99,
@@ -17977,7 +17977,7 @@
         "url": "https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824"
       },
       "usado": {
-        "minimo": 21,
+        "minimo": 20,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674"
       },
@@ -18007,10 +18007,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 21,
+          "precio": 20,
           "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1317548674",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -18165,7 +18165,11 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A200278418-lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 51.95,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1321149189"
+      },
       "digital": {
         "precio": 41.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html",
@@ -18229,6 +18233,15 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-aventura-168280117.html",
           "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro Ed. Deluxe (Game Key Card)",
           "consultado": "2026-12-19"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 51.95,
+          "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1321149189",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (54.9 €)",
+          "consultado": "2026-12-19"
         }
       ],
       "digitalOferta": {
@@ -18247,6 +18260,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 44.9
+        },
+        "usado": {
+          "precio": 51.95,
+          "fecha": "2026-12-19T17:03Z",
+          "desde": "2026-12-16T23:26Z",
+          "maximo": 59.99
         },
         "digital": {
           "precio": 41.99,
@@ -25671,9 +25690,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 33.92,
+        "minimo": 34.9,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570"
+        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821"
       },
       "digital": {
         "precio": 39.99,
@@ -25707,10 +25726,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 33.92,
-          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (32.95 €)",
+          "precio": 34.9,
+          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (34.9 €)",
           "consultado": "2026-12-19"
         }
       ],
@@ -25734,7 +25753,7 @@
           "precio": 32.95,
           "fecha": "2026-12-16T10:03Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 33.92
+          "maximo": 34.9
         },
         "digital": {
           "precio": 39.99,
@@ -26395,9 +26414,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 24.99,
+        "minimo": 25,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634"
+        "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272"
       },
       "digital": {
         "precio": 22.49,
@@ -26433,10 +26452,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 24.99,
-          "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (24.99 €)",
+          "precio": 25,
+          "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-1321394272",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-19"
         }
       ],
