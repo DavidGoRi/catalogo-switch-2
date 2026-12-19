@@ -873,8 +873,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html
 
 ### Mortal Kombat: Legacy Kollection
-- ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/
-- Nuevo — GAME — 44,99 € — https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538
+- ⭐ Nuevo — GAME — 24,99 € — https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538
+- Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/
 - ⭐ Usado — Wallapop — 35,95 € — https://es.wallapop.com/item/mortal-kombat-legacy-kollection-deluxe-switch-2-1334057509 (mediana de 8 anuncios; enlace al más cercano (36.9 €))
 - ⭐ Digital — eShop — 48,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html
 

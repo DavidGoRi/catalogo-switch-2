@@ -17320,9 +17320,9 @@
     "nsuid": "70010000098413",
     "precios": {
       "nuevo": {
-        "minimo": 39.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/"
+        "minimo": 24.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538"
       },
       "usado": {
         "minimo": 35.95,
@@ -17335,18 +17335,18 @@
       },
       "ofertas": [
         {
-          "tienda": "El Corte Inglés",
+          "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 39.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/",
+          "precio": 24.99,
+          "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538",
           "nombre": "Mortal Kombat: Legacy Kollection Nintendo Switch 2",
           "consultado": "2026-12-19"
         },
         {
-          "tienda": "GAME",
+          "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 44.99,
-          "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/",
           "nombre": "Mortal Kombat: Legacy Kollection Nintendo Switch 2",
           "consultado": "2026-12-19"
         },
@@ -17371,8 +17371,8 @@
       "actualizado": "2026-12-19",
       "minimos": {
         "nuevo": {
-          "precio": 39.9,
-          "fecha": "2026-12-16T09:04Z",
+          "precio": 24.99,
+          "fecha": "2026-12-19T19:48Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         },
@@ -17391,10 +17391,10 @@
       },
       "bajada": {
         "tipo": "nuevo",
-        "antes": 59.99,
-        "ahora": 39.9,
-        "pct": 33,
-        "fecha": "2026-12-16T09:04Z"
+        "antes": 39.9,
+        "ahora": 24.99,
+        "pct": 37,
+        "fecha": "2026-12-19T19:48Z"
       }
     },
     "fisico": true,
