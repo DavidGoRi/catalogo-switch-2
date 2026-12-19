@@ -1010,6 +1010,15 @@
           "precio": 69.99,
           "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
           "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-19"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-19"
         },
         {
@@ -11408,6 +11417,7 @@
           "precio": 64.99,
           "url": "https://www.game.es/trails-in-the-sky-2nd-chapter-nintendo-switch-2/258528",
           "nombre": "Trails in the Sky 2nd Chapter Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-19"
         },
         {
