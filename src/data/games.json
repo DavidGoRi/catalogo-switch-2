@@ -1008,17 +1008,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-19"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-19"
         },
         {
@@ -17345,8 +17345,8 @@
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 24.99,
-          "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200048597-mortal-kombat-legacy-kollection-nintendo-switch-2/",
           "nombre": "Mortal Kombat: Legacy Kollection Nintendo Switch 2",
           "consultado": "2026-12-19"
         },
