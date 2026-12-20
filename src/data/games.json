@@ -99,9 +99,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
-        "minimo": 66,
+        "minimo": 65.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638"
+        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1323698118"
       },
       "digital": {
         "precio": 79.99,
@@ -143,10 +143,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 66,
-          "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (66 €)",
+          "precio": 65.5,
+          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1323698118",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -269,8 +269,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336057568",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.5,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.49,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-20"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.5,
+          "precio": 59.49,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -987,7 +987,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 60,
+        "minimo": 64.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1277715086"
       },
@@ -1041,10 +1041,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 60,
+          "precio": 64.5,
           "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1277715086",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (60 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -1951,8 +1951,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -2997,8 +2997,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -3074,7 +3074,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1335183512"
+        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716"
       },
       "digital": {
         "precio": 69.99,
@@ -3144,7 +3144,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1335183512",
+          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-20"
@@ -12791,9 +12791,9 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 28.49,
+        "minimo": 25.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/just-dance-decades-of-hits-nintendo-switch-2-1325390213"
+        "url": "https://es.wallapop.com/item/just-dance-decades-of-hits-nintendo-switch-2-1333740027"
       },
       "digital": {
         "precio": 29.99,
@@ -12804,10 +12804,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 28.49,
-          "url": "https://es.wallapop.com/item/just-dance-decades-of-hits-nintendo-switch-2-1325390213",
+          "precio": 25.99,
+          "url": "https://es.wallapop.com/item/just-dance-decades-of-hits-nintendo-switch-2-1333740027",
           "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (26.99 €)",
+          "nota": "mediana de 2 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -12823,8 +12823,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "usado": {
-          "precio": 28.49,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 25.99,
+          "fecha": "2026-12-20T20:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 28.49
         },
@@ -16388,7 +16388,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-precintado-1322978023"
+        "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-1333810281"
       },
       "digital": {
         "precio": 29.99,
@@ -16417,7 +16417,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-precintado-1322978023",
+          "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-1333810281",
           "anuncios": 13,
           "nota": "mediana de 13 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-20"
@@ -17731,8 +17731,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1331474848",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -21392,9 +21392,9 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-onimusha-way-of-the-sword-game-key-card-1669619.html"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 57.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1327421413"
+        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133"
       },
       "digital": {
         "precio": 55.99,
@@ -21429,10 +21429,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1327421413",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (55 €)",
+          "precio": 57.5,
+          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (59.99 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -25665,9 +25665,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 34.9,
+        "minimo": 32.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821"
+        "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570"
       },
       "digital": {
         "precio": 39.99,
@@ -25701,10 +25701,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 34.9,
-          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1313320821",
+          "precio": 32.95,
+          "url": "https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570",
           "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (34.9 €)",
+          "nota": "mediana de 5 anuncios; enlace al más cercano (32.95 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -26429,8 +26429,8 @@
           "tipo": "usado",
           "precio": 25,
           "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-precintado-1336234865",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (25 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -26583,9 +26583,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metaphor-refantazio-juego-de-rol-185199528.html"
       },
       "usado": {
-        "minimo": 39.9,
+        "minimo": 39.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metaphor-refantazio-nintendo-switch-2-1323274144"
+        "url": "https://es.wallapop.com/item/nuevo-metaphor-refantazio-sw2-1335050769"
       },
       "digital": {
         "precio": 39.99,
@@ -26611,10 +26611,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.9,
-          "url": "https://es.wallapop.com/item/metaphor-refantazio-nintendo-switch-2-1323274144",
+          "precio": 39.95,
+          "url": "https://es.wallapop.com/item/nuevo-metaphor-refantazio-sw2-1335050769",
           "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (39.9 €)",
+          "nota": "mediana de 5 anuncios; enlace al más cercano (39.95 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -26638,7 +26638,7 @@
           "precio": 37.45,
           "fecha": "2026-12-15T21:03Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 39.9
+          "maximo": 39.95
         },
         "digital": {
           "precio": 39.99,
