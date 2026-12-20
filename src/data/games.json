@@ -17354,15 +17354,6 @@
       },
       "ofertas": [
         {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200072090-yakuza-kiwami-3-and-dark-ties-nintendo-switch-2/",
-          "nombre": "Yakuza Kiwami 3 & Dark Ties Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-20"
-        },
-        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 59.99,
@@ -25851,9 +25842,9 @@
     "nsuid": "70010000101622",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/shrek-2-remastered-nintendo-switch-2/270485"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204059988-shrek-2-remastered-standard-edition-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -25861,6 +25852,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Shrek-2-Remastered-3225566.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204059988-shrek-2-remastered-standard-edition-nintendo-switch-2/",
+          "nombre": "Shrek 2 Remastered Standard Edition Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -25877,6 +25876,14 @@
           "nombre": "Nintendo Switch 2 Shrek 2 Remastered (Game Key Card)",
           "consultado": "2026-12-19",
           "desactualizado": true
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204223115-shrek-2-remastered-deluxe-edition-nintendo-switch-2/",
+          "nombre": "Shrek 2 Remastered Deluxe Edition Nintendo Switch 2",
+          "consultado": "2026-12-20"
         },
         {
           "tienda": "GAME",

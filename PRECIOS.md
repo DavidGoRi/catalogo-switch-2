@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 114 fichas consultadas | 114 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
@@ -1169,8 +1169,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SHINOBI-Art-of-Vengeance-3124965.html
 
 ### Shrek 2 Remastered
-- ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/shrek-2-remastered-nintendo-switch-2/270485
+- ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A204059988-shrek-2-remastered-standard-edition-nintendo-switch-2/
+- Nuevo — GAME — 29,99 € — https://www.game.es/shrek-2-remastered-nintendo-switch-2/270485
 - ⚠️ Nuevo — MediaMarkt — 29,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-shrek-2-remastered-game-key-card-1680198.html
+- Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A204223115-shrek-2-remastered-deluxe-edition-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/shrek-2-remastered-deluxe-edition-nintendo-switch-2/270851
 - ⚠️ Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-shrek-2-remastered-ed-deluxe-game-key-card-1681300.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Shrek-2-Remastered-3225566.html
@@ -1619,7 +1621,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 14,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yakuza-Kiwami-2-2924802.html
 
 ### Yakuza Kiwami 3 & Dark Ties
-- Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200072090-yakuza-kiwami-3-and-dark-ties-nintendo-switch-2/
 - ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/yakuza-kiwami-3-dark-ties-nintendo-switch-2/251843
 - ⚠️ Nuevo — MediaMarkt · vendido por Electro MGD — 73,69 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-yakuza-kiwami-3-and-dark-ties-anime-165066099.html (vendedor externo del marketplace)
 - ⭐ ⚠️ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/yakuza-kiwami-3-dark-ties-switch-2-precintado-1268350246 (mediana de 5 anuncios; enlace al más cercano (45 €))
