@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
+| MediaMarkt | ok | 483 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 170 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
+| Wallapop | ok | 330 búsquedas | 102 |
 
 ## Enlaces por juego
 
@@ -305,7 +305,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Digimon Story Time Stranger
 - Nuevo — GAME — 54,99 € — https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/268609
-- ⭐ Nuevo — MediaMarkt · vendido por Bricoymas — 63,31 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html (vendedor externo del marketplace)
+- ⭐ Nuevo — MediaMarkt · vendido por Electro MGD — 63,24 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html (vendedor externo del marketplace)
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200291736-digimon-story-time-stranger-nintendo-switch-2-gkc/
 - Nuevo — GAME — 69,99 € — https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/256816
 - ⭐ Usado — Wallapop — 42,95 € — https://es.wallapop.com/item/videojuego-digimon-story-time-stranger-nintendo-switch-2-1321390793 (mediana de 9 anuncios; enlace al más cercano (42.95 €))
@@ -408,12 +408,12 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### EA SPORTS FC 26
 - Nuevo — GAME — 29,99 € — https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617
-- ⭐ Usado — Wallapop — 20,00 € — https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716 (mediana de 19 anuncios; enlace al más cercano (20 €))
+- ⭐ Usado — Wallapop — 20,00 € — https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716 (mediana de 20 anuncios; enlace al más cercano (20 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-26-2873781.html
 
 ### EA SPORTS FC 27
 - ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896 (mediana de 10 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/juego-ea-sports-fc-27-para-nintendo-switch-2-1336411794 (mediana de 11 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html
 
 ### EA SPORTS Madden NFL 26
@@ -482,7 +482,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt — 70,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-fire-emblem-fortunes-weave-accion-179667165.html
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200988753-fire-emblem-fortunes-weave-nintendo-switch-2/
 - Nuevo — MediaMarkt · vendido por Blan SRL ES — 97,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fire-emblem-fortunes-weave-juego-de-rol-187654356.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 53,97 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470 (mediana de 12 anuncios; enlace al más cercano (52.95 €))
+- ⭐ Usado — Wallapop — 53,50 € — https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312 (mediana de 12 anuncios; enlace al más cercano (54.99 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html
 
 ### Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition
@@ -1009,7 +1009,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/
 - Nuevo — GAME — 59,99 € — https://www.game.es/leyendas-pokemon-z-a-nsw2-edition-nintendo-switch-2/246605
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/pokemon-leyendas-z-a-switch-2/104569
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819 (mediana de 17 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1336442688 (mediana de 16 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Leyendas-Pokemon-Z-A-Nintendo-Switch-2-Edition-2827849.html (pack de mejora: 9,99 €)
 
 ### Pokémon Pokopia
@@ -1262,7 +1262,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Star Wars Outlaws Gold Edition
 - ⭐ Nuevo — Xtralife — 28,95 € — https://www.xtralife.com/producto/star-wars-outlaws-gold-edition-switch-2/104149
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A55586450-star-wars-outlaws-gold-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 29,98 € — https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698 (mediana de 16 anuncios; enlace al más cercano (30 €))
+- ⭐ Usado — Wallapop — 29,98 € — https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-2-1330124011 (mediana de 16 anuncios; enlace al más cercano (30 €))
 - ⭐ Digital — eShop — 35,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Star-Wars-Outlaws-Gold-Edition-2883415.html
 
 ### Starbites – Nintendo Switch 2 Edition
@@ -1286,7 +1286,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Stellar Blade Complete Edition
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 47,98 € — https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922 (mediana de 8 anuncios; enlace al más cercano (47.95 €))
+- ⭐ Usado — Wallapop — 47,95 € — https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922 (mediana de 9 anuncios; enlace al más cercano (47.95 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Stellar-Blade-Complete-Edition-3183514.html
 
 ### Storm Lancers – Nintendo Switch 2 Edition
@@ -1344,7 +1344,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Survival Kids
 - Nuevo — GAME — 29,99 € — https://www.game.es/survival-kids-nintendo-switch-2/250349
-- ⭐ Nuevo — MediaMarkt · vendido por Blan SRL ES — 59,52 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html (vendedor externo del marketplace)
+- ⭐ Nuevo — MediaMarkt · vendido por Electro MGD — 59,51 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html (vendedor externo del marketplace)
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Survival-Kids-2807680.html
 
 ### System Shock 2: 25th Anniversary Remaster – Nintendo Switch 2 Edition
@@ -1436,7 +1436,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 54,50 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965 (mediana de 12 anuncios; enlace al más cercano (54 €))
+- ⭐ Usado — Wallapop — 54,50 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965 (mediana de 14 anuncios; enlace al más cercano (54 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition

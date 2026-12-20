@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.52,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.51,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-20"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.52,
+          "precio": 59.51,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -1647,9 +1647,9 @@
         "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650"
       },
       "usado": {
-        "minimo": 53.97,
+        "minimo": 53.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470"
+        "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312"
       },
       "digital": {
         "precio": 69.99,
@@ -1692,10 +1692,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 53.97,
-          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470",
+          "precio": 53.5,
+          "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312",
           "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (52.95 €)",
+          "nota": "mediana de 12 anuncios; enlace al más cercano (54.99 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -1716,8 +1716,8 @@
           "maximo": 69.99
         },
         "usado": {
-          "precio": 53.97,
-          "fecha": "2026-12-20T10:37Z",
+          "precio": 53.5,
+          "fecha": "2026-12-20T13:02Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 55
         },
@@ -1951,8 +1951,8 @@
           "tipo": "usado",
           "precio": 54.5,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (54 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (54 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -2960,7 +2960,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1336442688"
       },
       "digital": {
         "precio": 69.99,
@@ -2996,9 +2996,9 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1336442688",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -16271,7 +16271,7 @@
       "usado": {
         "minimo": 29.98,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698"
+        "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-2-1330124011"
       },
       "digital": {
         "precio": 35.99,
@@ -16299,7 +16299,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 29.98,
-          "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698",
+          "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-2-1330124011",
           "anuncios": 16,
           "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-20"
@@ -16710,8 +16710,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 19,
-          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 20,
+          "nota": "mediana de 20 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -19289,8 +19289,8 @@
     "nsuid": "70010000111120",
     "precios": {
       "nuevo": {
-        "minimo": 63.31,
-        "tienda": "MediaMarkt · vendido por Bricoymas",
+        "minimo": 63.24,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html"
       },
       "usado": {
@@ -19314,9 +19314,9 @@
           "consultado": "2026-12-20"
         },
         {
-          "tienda": "MediaMarkt · vendido por Bricoymas",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 63.31,
+          "precio": 63.24,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DIGIMON STORY: TIME STRANGER, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -22701,7 +22701,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 47.98,
+        "minimo": 47.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922"
       },
@@ -22721,10 +22721,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 47.98,
+          "precio": 47.95,
           "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (47.95 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (47.95 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -23443,9 +23443,9 @@
         "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
       },
       "usado": {
-        "minimo": 40,
+        "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896"
+        "url": "https://es.wallapop.com/item/juego-ea-sports-fc-27-para-nintendo-switch-2-1336411794"
       },
       "digital": {
         "precio": 69.99,
@@ -23463,10 +23463,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 40,
-          "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
+          "precio": 45,
+          "url": "https://es.wallapop.com/item/juego-ea-sports-fc-27-para-nintendo-switch-2-1336411794",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -23490,7 +23490,7 @@
           "precio": 39.5,
           "fecha": "2026-12-16T19:04Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 40
+          "maximo": 45
         },
         "digital": {
           "precio": 69.99,
