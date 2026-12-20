@@ -24,7 +24,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 172 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 330 búsquedas | 104 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 104 |
 
 ## Enlaces por juego
 
