@@ -3211,9 +3211,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 49.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
+        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623"
       },
       "digital": {
         "precio": 64.99,
@@ -3256,10 +3256,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
-          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
+          "precio": 49.99,
+          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (49.99 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -10575,26 +10575,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Another-Crab-s-Treasure-Nintendo-Switch-2-Edition-3188653.html"
+        "precio": 11.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Another-Crab-s-Treasure-Nintendo-Switch-2-Edition-3188653.html",
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 11.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Another-Crab-s-Treasure-Nintendo-Switch-2-Edition-3188653.html",
+        "precioNormal": 29.99,
         "nombre": "Another Crab's Treasure – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-20"
       },
       "actualizado": "2026-12-20",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 11.99,
+          "fecha": "2026-12-20T14:36Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 11.99,
+        "pct": 60,
+        "fecha": "2026-12-20T14:36Z"
       }
     },
     "fisico": false
@@ -23443,9 +23452,9 @@
         "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
       },
       "usado": {
-        "minimo": 42.5,
+        "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896"
+        "url": "https://es.wallapop.com/item/juego-ea-sports-fc-27-para-nintendo-switch-2-1336411794"
       },
       "digital": {
         "precio": 69.99,
@@ -23463,10 +23472,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 42.5,
-          "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1334198896",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
+          "precio": 45,
+          "url": "https://es.wallapop.com/item/juego-ea-sports-fc-27-para-nintendo-switch-2-1336411794",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -24881,7 +24890,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 42.45,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
+      },
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24902,6 +24915,15 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-20"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 42.45,
+          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
+          "consultado": "2026-12-20"
         }
       ],
       "digitalOferta": {
@@ -24919,6 +24941,12 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
+        },
+        "usado": {
+          "precio": 42.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
