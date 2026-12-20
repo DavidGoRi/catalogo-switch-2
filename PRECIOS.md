@@ -366,9 +366,9 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### DRAGON QUEST I & II HD-2D Remake
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200044550-dragon-quest-i-and-ii-hd-2d-remake-nintendo-switch-2/
-- Nuevo — GAME — 39,99 € — https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543
 - Nuevo — Xtralife — 64,95 € — https://www.xtralife.com/producto/dragon-quest-i-ii-hd-2d-remake-switch-2/104560
 - Nuevo — MediaMarkt — 68,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-remake-accion-157423759.html
+- Nuevo — GAME — 69,99 € — https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543
 - Nuevo — MediaMarkt · vendido por Blan SRL ES — 85,34 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-para-nintendo-switch-remake-hd-2d-genero-rol-aventura-176634466.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 33,50 € — https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-switch-2-1323377644 (mediana de 2 anuncios; enlace al más cercano (32 €))
 - ⭐ Digital — eShop — 45,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-I-II-HD-2D-Remake-2909901.html
@@ -379,8 +379,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### DRAGON QUEST VII Reimagined
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200070704-dragon-quest-vii-reimagined-nintendo-switch-2/
-- Nuevo — GAME — 39,99 € — https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071
 - Nuevo — MediaMarkt — 68,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html
+- Nuevo — GAME — 69,99 € — https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071
 - ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1317147707 (mediana de 15 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 45,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html
 
@@ -918,8 +918,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Octopath Traveler
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A201408762-octopath-traveler-nintendo-switch-2/
+- Nuevo — GAME — 39,99 € — https://www.game.es/octopath-traveler-nintendo-switch-2/264933
 - Nuevo — MediaMarkt — 48,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html
-- Nuevo — GAME — 59,99 € — https://www.game.es/octopath-traveler-nintendo-switch-2/264933
 - ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469 (mediana de 3 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 35,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html
 
@@ -932,8 +932,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### OCTOPATH TRAVELER II
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A201408763-octopath-traveler-ii-nintendo-switch-2/
+- Nuevo — GAME — 39,99 € — https://www.game.es/octopath-traveler-ii-nintendo-switch-2/264934
 - Nuevo — MediaMarkt — 48,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html
-- Nuevo — GAME — 59,99 € — https://www.game.es/octopath-traveler-ii-nintendo-switch-2/264934
 - ⭐ Digital — eShop — 35,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/OCTOPATH-TRAVELER-II-3139249.html
 
 ### One Piece: Pirate Warriors 4 – Nintendo Switch 2 Edition
@@ -1052,8 +1052,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 54,98 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/R-Type-Tactics-I-II-Cosmos-Nintendo-Switch-2-Edition-3122736.html (pack de mejora: 3,99 €)
 
 ### RAIDOU Remastered: The Mystery of the Soulless Army
+- Nuevo — GAME — 29,99 € — https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906
 - ⭐ Nuevo — Xtralife — 44,95 € — https://www.xtralife.com/producto/raidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition/104021
-- Nuevo — GAME — 49,99 € — https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906
 - Nuevo — MediaMarkt — 51,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-raidou-remastered-the-mystery-of-the-soulless-army-accion-154058210.html
 - ⭐ Digital — eShop — 24,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/RAIDOU-Remastered-The-Mystery-of-the-Soulless-Army-2807785.html
 
@@ -1382,9 +1382,9 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### The Crew Motorfest
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A201391634-the-crew-motorfest-nintendo-switch-2/
+- Nuevo — GAME — 29,99 € — https://www.game.es/the-crew-motorfest-nintendo-switch-2/264861
 - Nuevo — MediaMarkt — 40,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html
 - Nuevo — Xtralife — 46,95 € — https://www.xtralife.com/producto/the-crew-motorfest-edicion-nintendo-switch-2-gkc/113392
-- Nuevo — GAME — 51,99 € — https://www.game.es/the-crew-motorfest-nintendo-switch-2/264861
 - ⭐ Usado — Wallapop — 39,99 € — https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1312613054 (mediana de 3 anuncios; enlace al más cercano (39.99 €))
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html
 

@@ -14317,20 +14317,20 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
+          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 44.95,
           "url": "https://www.xtralife.com/producto/raidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition/104021",
           "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 49.99,
-          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
-          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-20"
         },
         {
@@ -15572,14 +15572,6 @@
           "consultado": "2026-12-20"
         },
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543",
-          "nombre": "DRAGON QUEST I & II HD-2D Remake Nintendo Switch 2",
-          "consultado": "2026-12-20"
-        },
-        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 64.95,
@@ -15593,6 +15585,14 @@
           "precio": 68.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-remake-accion-157423759.html",
           "nombre": "Nintendo Switch 2 Dragon Quest I & II HD-2D Remake (Game Key Card)",
+          "consultado": "2026-12-20"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543",
+          "nombre": "DRAGON QUEST I & II HD-2D Remake Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -15817,19 +15817,19 @@
           "consultado": "2026-12-20"
         },
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071",
-          "nombre": "Dragon Quest VII: Reimagined Nintendo Switch 2",
-          "consultado": "2026-12-20"
-        },
-        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 68.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html",
           "nombre": "Nintendo Switch 2 Dragon Quest VII: Reimagined (Game Key Card)",
+          "consultado": "2026-12-20"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071",
+          "nombre": "Dragon Quest VII: Reimagined Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -25040,19 +25040,19 @@
           "consultado": "2026-12-20"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/octopath-traveler-ii-nintendo-switch-2/264934",
+          "nombre": "Octopath Traveler Ii Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html",
           "nombre": "Nintendo Switch 2 OCTOPATH TRAVELER II (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 59.99,
-          "url": "https://www.game.es/octopath-traveler-ii-nintendo-switch-2/264934",
-          "nombre": "Octopath Traveler Ii Nintendo Switch 2",
           "consultado": "2026-12-20"
         }
       ],
@@ -25139,19 +25139,19 @@
           "consultado": "2026-12-20"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
+          "nombre": "Octopath Traveler Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html",
           "nombre": "Nintendo Switch 2 OCTOPATH TRAVELER (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 59.99,
-          "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
-          "nombre": "Octopath Traveler Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -26354,6 +26354,14 @@
           "consultado": "2026-12-20"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/the-crew-motorfest-nintendo-switch-2/264861",
+          "nombre": "The Crew Motorfest  Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 40.99,
@@ -26367,14 +26375,6 @@
           "precio": 46.95,
           "url": "https://www.xtralife.com/producto/the-crew-motorfest-edicion-nintendo-switch-2-gkc/113392",
           "nombre": "The Crew Motorfest Edición Nintendo Switch 2 - GKC",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 51.99,
-          "url": "https://www.game.es/the-crew-motorfest-nintendo-switch-2/264861",
-          "nombre": "The Crew Motorfest  Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
