@@ -269,8 +269,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-1334579841",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -1951,8 +1951,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -2997,8 +2997,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-20"
         }
       ],
@@ -5901,7 +5901,7 @@
       "usado": {
         "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/sonic-racing-crossworlds-nintendo-switch-2-1329905152"
+        "url": "https://es.wallapop.com/item/sonic-racing-crossworlds-nintendo-switch-2-1335224395"
       },
       "digital": {
         "precio": 19.99,
@@ -5923,7 +5923,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 45,
-          "url": "https://es.wallapop.com/item/sonic-racing-crossworlds-nintendo-switch-2-1329905152",
+          "url": "https://es.wallapop.com/item/sonic-racing-crossworlds-nintendo-switch-2-1335224395",
           "anuncios": 2,
           "nota": "mediana de 2 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-20"
@@ -21543,14 +21543,6 @@
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (51.99 €)",
           "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "usado",
-          "precio": 70,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-lies-of-p-complete-edition-ns2-juego-de-rol-179667295.html",
-          "nombre": "Juego Nintendo Switch 2  - Lies of P: Complete Edition NS2, Juego de rol",
-          "consultado": "2026-12-20"
         }
       ],
       "digitalOferta": {
@@ -24889,11 +24881,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
@@ -24914,15 +24902,6 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
-          "consultado": "2026-12-20"
         }
       ],
       "digitalOferta": {
@@ -24940,12 +24919,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 49.99,
