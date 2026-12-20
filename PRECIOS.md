@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
+| MediaMarkt | ok | 483 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 170 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
+| Wallapop | ok | 330 búsquedas | 102 |
 
 ## Enlaces por juego
 
@@ -350,7 +350,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — Xtralife — 69,99 € — https://www.xtralife.com/producto/donkey-kong-bananza-switch-2/103625
 - Nuevo — MediaMarkt — 70,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-donkey-kong-bananza-accion-162650281.html
 - Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A55299908-donkey-kong-bananza-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336057568 (mediana de 13 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336057568 (mediana de 14 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Donkey-Kong-Bananza-2785804.html
 
 ### Drag x Drive
@@ -361,7 +361,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 47,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200048339-dragon-ball-sparking-zero-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/dragon-ball-sparking-zero-nintendo-switch-2/249459
-- ⭐ Usado — Wallapop — 36,00 € — https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch2-1326472907 (mediana de 10 anuncios; enlace al más cercano (35 €))
+- ⭐ Usado — Wallapop — 36,00 € — https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1333056829 (mediana de 10 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html
 
 ### DRAGON QUEST I & II HD-2D Remake
@@ -381,7 +381,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 68,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200070704-dragon-quest-vii-reimagined-nintendo-switch-2/
 - Nuevo — GAME — 69,99 € — https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071
-- ⭐ Usado — Wallapop — 39,00 € — https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1317339989 (mediana de 14 anuncios; enlace al más cercano (39.99 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1317147707 (mediana de 14 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 45,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html
 
 ### DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva
@@ -474,7 +474,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### FINAL FANTASY VII REMAKE INTERGRADE
 - ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819
-- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-1335052419 (mediana de 17 anuncios; enlace al más cercano (30 €))
+- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1307696978 (mediana de 17 anuncios; enlace al más cercano (30 €))
 - ⭐ Digital — eShop — 9,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html
 
 ### Fire Emblem: Fortune's Weave
@@ -798,7 +798,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/metroid-prime-4-beyond-nintendo-switch-2-edition/106726
 - Nuevo — MediaMarkt — 62,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html
 - Nuevo — MediaMarkt · vendido por MS2 Digital — 90,59 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-para-nintendo-switch-2-accion-177670068.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716 (mediana de 16 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1335183512 (mediana de 16 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Metroid-Prime-4-Beyond-Nintendo-Switch-2-Edition-2790001.html (pack de mejora: 9,99 €)
 
 ### Metroid Ravenous
@@ -920,7 +920,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 48,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html
 - Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A201408762-octopath-traveler-nintendo-switch-2/
 - Nuevo — GAME — 59,99 € — https://www.game.es/octopath-traveler-nintendo-switch-2/264933
-- ⭐ Usado — Wallapop — 48,50 € — https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469 (mediana de 2 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469 (mediana de 3 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 35,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html
 
 ### OCTOPATH TRAVELER 0
@@ -1286,7 +1286,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Stellar Blade Complete Edition
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 47,95 € — https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922 (mediana de 9 anuncios; enlace al más cercano (47.95 €))
+- ⭐ Usado — Wallapop — 47,98 € — https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922 (mediana de 10 anuncios; enlace al más cercano (47.95 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Stellar-Blade-Complete-Edition-3183514.html
 
 ### Storm Lancers – Nintendo Switch 2 Edition
@@ -1436,7 +1436,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 54,50 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965 (mediana de 14 anuncios; enlace al más cercano (54 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336144284 (mediana de 16 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
@@ -1629,7 +1629,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Yoshi and the Mysterious Book
 - ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/yoshi-and-the-mysterious-book-switch-2/263747
 - Nuevo — GAME — 69,99 € — https://www.game.es/yoshi-and-the-mysterious-book-nintendo-switch-2/258399
-- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-1336519413 (mediana de 9 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-1336519413 (mediana de 10 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yoshi-and-the-Mysterious-Book-2915259.html
 
 ### Ys VIII: Lacrimosa of DANA
