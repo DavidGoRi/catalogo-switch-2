@@ -22212,7 +22212,7 @@
     "nsuid": "70010000123946",
     "precios": {
       "nuevo": {
-        "minimo": 39.9,
+        "minimo": 24.9,
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A201408738-paw-patrol-mundo-dino-nintendo-switch-2/"
       },
@@ -22226,7 +22226,7 @@
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 39.9,
+          "precio": 24.9,
           "url": "https://www.elcorteingles.es/videojuegos/A201408738-paw-patrol-mundo-dino-nintendo-switch-2/",
           "nombre": "Paw Patrol Mundo Dino Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -22244,8 +22244,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 39.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 24.9,
+          "fecha": "2026-12-20T23:01Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -22257,11 +22257,11 @@
         }
       },
       "bajada": {
-        "tipo": "digital",
-        "antes": 39.99,
-        "ahora": 25.99,
-        "pct": 35,
-        "fecha": "2026-12-17T14:11Z"
+        "tipo": "nuevo",
+        "antes": 39.9,
+        "ahora": 24.9,
+        "pct": 38,
+        "fecha": "2026-12-20T23:01Z"
       }
     },
     "fisico": true,
@@ -25076,9 +25076,9 @@
     "nsuid": "70010000108544",
     "precios": {
       "nuevo": {
-        "minimo": 48.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201408762-octopath-traveler-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 50,
@@ -25092,19 +25092,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201408762-octopath-traveler-nintendo-switch-2/",
+          "nombre": "Octopath Traveler Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html",
           "nombre": "Nintendo Switch 2 OCTOPATH TRAVELER (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A201408762-octopath-traveler-nintendo-switch-2/",
-          "nombre": "Octopath Traveler Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -25679,7 +25679,7 @@
     "nsuid": "70010000121107",
     "precios": {
       "nuevo": {
-        "minimo": 39.9,
+        "minimo": 29.9,
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/"
       },
@@ -25696,7 +25696,7 @@
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 39.9,
+          "precio": 29.9,
           "url": "https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/",
           "nombre": "It Takes Two GKC Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -25738,8 +25738,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 39.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.9,
+          "fecha": "2026-12-20T23:01Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -25755,6 +25755,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 39.9,
+        "ahora": 29.9,
+        "pct": 25,
+        "fecha": "2026-12-20T23:01Z"
       }
     },
     "fisico": true,
@@ -26597,9 +26604,9 @@
     "nsuid": "70010000105916",
     "precios": {
       "nuevo": {
-        "minimo": 43.9,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metaphor-refantazio-juego-de-rol-185199528.html"
+        "minimo": 34.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A203941248-metaphor-refantazio-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 39.95,
@@ -26612,19 +26619,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 34.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A203941248-metaphor-refantazio-nintendo-switch-2/",
+          "nombre": "Metaphor Refantazio Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 43.9,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metaphor-refantazio-juego-de-rol-185199528.html",
           "nombre": "Nintendo Switch 2 Metaphor ReFantazio (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 44.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A203941248-metaphor-refantazio-nintendo-switch-2/",
-          "nombre": "Metaphor Refantazio Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -26648,8 +26655,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 43.9,
-          "fecha": "2026-12-17T17:03Z",
+          "precio": 34.9,
+          "fecha": "2026-12-20T23:01Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 44.9
         },
@@ -26665,6 +26672,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 43.9,
+        "ahora": 34.9,
+        "pct": 21,
+        "fecha": "2026-12-20T23:01Z"
       }
     },
     "fisico": true,
