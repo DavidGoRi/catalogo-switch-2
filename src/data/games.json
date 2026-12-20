@@ -4878,28 +4878,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 60.99,
+        "precio": 30.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Trails-in-the-Sky-1st-Chapter-Nintendo-Switch-2-Edition-2921445.html",
-        "precioMejora": 1
+        "precioMejora": 1,
+        "precioNormal": 60.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 60.99,
+        "precio": 30.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Trails-in-the-Sky-1st-Chapter-Nintendo-Switch-2-Edition-2921445.html",
         "precioMejora": 1,
+        "precioNormal": 60.99,
         "nombre": "Trails in the Sky 1st Chapter: Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-20"
       },
       "actualizado": "2026-12-20",
       "minimos": {
         "digital": {
-          "precio": 60.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 30.49,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 60.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 60.99,
+        "ahora": 30.49,
+        "pct": 50,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": false
@@ -10927,19 +10936,17 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 15.74,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html",
-        "precioMejora": 0.99,
-        "precioNormal": 20.99
+        "precioMejora": 0.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 15.74,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html",
         "precioMejora": 0.99,
-        "precioNormal": 20.99,
         "nombre": "Asdivine Knot Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-20"
       },
@@ -10949,7 +10956,7 @@
           "precio": 15.74,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 15.74
+          "maximo": 20.99
         }
       }
     },
@@ -11399,9 +11406,10 @@
         "url": "https://es.wallapop.com/item/trails-in-the-sky-2nd-chapter-switch-2-1330899790"
       },
       "digital": {
-        "precio": 64.99,
+        "precio": 51.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Trails-in-the-Sky-2nd-Chapter-Nintendo-Switch-2-Edition-3183843.html",
-        "precioMejora": 4.99
+        "precioMejora": 4.99,
+        "precioNormal": 64.99
       },
       "ofertas": [
         {
@@ -11442,9 +11450,10 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 64.99,
+        "precio": 51.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Trails-in-the-Sky-2nd-Chapter-Nintendo-Switch-2-Edition-3183843.html",
         "precioMejora": 4.99,
+        "precioNormal": 64.99,
         "nombre": "Trails in the Sky 2nd Chapter – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-20"
       },
@@ -11463,11 +11472,18 @@
           "maximo": 50
         },
         "digital": {
-          "precio": 64.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 51.99,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 64.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 64.99,
+        "ahora": 51.99,
+        "pct": 20,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true
@@ -14482,7 +14498,7 @@
     "nsuid": "70010000101699",
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
+        "minimo": 24.99,
         "tienda": "GAME",
         "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819"
       },
@@ -14500,7 +14516,7 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 49.99,
+          "precio": 24.99,
           "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819",
           "nombre": "Final Fantasy VII Remake Intergrade Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -14527,8 +14543,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 24.99,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         },
@@ -14605,19 +14621,19 @@
           "consultado": "2026-12-20"
         },
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A55510828-cyberpunk-2077-ultimate-edition-nintendo-switch-2/",
+          "nombre": "Cyberpunk 2077: Ultimate Edition Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 68.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-cyberpunk-2077-ultimate-edition-accion-154057942.html",
           "nombre": "Nintendo Switch 2 Cyberpunk 2077: Ultimate Edition",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 71.99,
-          "url": "https://www.elcorteingles.es/videojuegos/A55510828-cyberpunk-2077-ultimate-edition-nintendo-switch-2/",
-          "nombre": "Cyberpunk 2077: Ultimate Edition Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -14697,9 +14713,9 @@
     "nsuid": "70010000097553",
     "precios": {
       "nuevo": {
-        "minimo": 74.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-elden-ring-tarnished-edition-nintendo-switch-2-accion-179667281.html"
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 50,
@@ -14711,6 +14727,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ELDEN-RING-Tarnished-Edition-2791969.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/",
+          "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -14726,14 +14750,6 @@
           "precio": 74.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-elden-ring-tarnished-edition-nintendo-switch-2-accion-179667281.html",
           "nombre": "Nintendo Switch 2 Elden Ring. Tarnished Edition (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 79.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/",
-          "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -14765,8 +14781,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 67.99,
-          "fecha": "2026-12-16T10:03Z",
+          "precio": 59.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 79.9
         },
@@ -14782,6 +14798,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 79.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 74.99,
+        "ahora": 59.9,
+        "pct": 20,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -14813,9 +14836,9 @@
     "nsuid": "70010000097435",
     "precios": {
       "nuevo": {
-        "minimo": 48,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-split-fiction-ns2-aventura-185199564.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A202414221-split-fiction-gkc-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 38,
@@ -14828,19 +14851,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A202414221-split-fiction-gkc-nintendo-switch-2/",
+          "nombre": "Split Fiction GKC Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-split-fiction-ns2-aventura-185199564.html",
           "nombre": "Nintendo Switch 2 Split Fiction (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A202414221-split-fiction-gkc-nintendo-switch-2/",
-          "nombre": "Split Fiction GKC Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -14864,8 +14887,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 48,
-          "fecha": "2026-12-18T15:35Z",
+          "precio": 39.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.9
         },
@@ -14881,6 +14904,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 48,
+        "ahora": 39.9,
+        "pct": 17,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -15518,9 +15548,9 @@
     "nsuid": "70010000100028",
     "precios": {
       "nuevo": {
-        "minimo": 64.95,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/dragon-quest-i-ii-hd-2d-remake-switch-2/104560"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200044550-dragon-quest-i-and-ii-hd-2d-remake-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 33.5,
@@ -15533,6 +15563,22 @@
         "precioNormal": 69.99
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200044550-dragon-quest-i-and-ii-hd-2d-remake-nintendo-switch-2/",
+          "nombre": "Dragon Quest I & II HD-2D Remake Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543",
+          "nombre": "DRAGON QUEST I & II HD-2D Remake Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "Xtralife",
           "tipo": "nuevo",
@@ -15547,22 +15593,6 @@
           "precio": 68.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-remake-accion-157423759.html",
           "nombre": "Nintendo Switch 2 Dragon Quest I & II HD-2D Remake (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 69.99,
-          "url": "https://www.game.es/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/246543",
-          "nombre": "DRAGON QUEST I & II HD-2D Remake Nintendo Switch 2",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 71.99,
-          "url": "https://www.elcorteingles.es/videojuegos/A200044550-dragon-quest-i-and-ii-hd-2d-remake-nintendo-switch-2/",
-          "nombre": "Dragon Quest I & II HD-2D Remake Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -15596,8 +15626,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 64.95,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 39.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 64.95
         },
@@ -15615,11 +15645,11 @@
         }
       },
       "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 45.49,
-        "pct": 35,
-        "fecha": "2026-12-17T14:11Z"
+        "tipo": "nuevo",
+        "antes": 64.95,
+        "ahora": 39.9,
+        "pct": 39,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -15649,9 +15679,9 @@
     "nsuid": "70010000097828",
     "precios": {
       "nuevo": {
-        "minimo": 54.95,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/octopath-traveler-0-switch-2-version/105603"
+        "minimo": 29.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/octopath-traveler-0-nintendo-switch-2/249485"
       },
       "usado": {
         "minimo": 34.99,
@@ -15665,19 +15695,19 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/octopath-traveler-0-nintendo-switch-2/249485",
+          "nombre": "Octopath Traveler 0 Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 54.95,
           "url": "https://www.xtralife.com/producto/octopath-traveler-0-switch-2-version/105603",
           "nombre": "Octopath Traveler 0 - Switch 2 Version",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 59.99,
-          "url": "https://www.game.es/octopath-traveler-0-nintendo-switch-2/249485",
-          "nombre": "Octopath Traveler 0 Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -15710,8 +15740,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 54.95,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 54.95
         },
@@ -15763,9 +15793,9 @@
     "nsuid": "70010000098991",
     "precios": {
       "nuevo": {
-        "minimo": 68.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200070704-dragon-quest-vii-reimagined-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 40,
@@ -15779,17 +15809,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 68.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html",
-          "nombre": "Nintendo Switch 2 Dragon Quest VII: Reimagined (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 69.9,
+          "precio": 39.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200070704-dragon-quest-vii-reimagined-nintendo-switch-2/",
           "nombre": "Dragon Quest VII: Reimagined Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -15797,9 +15819,17 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 69.99,
+          "precio": 39.99,
           "url": "https://www.game.es/dragon-quest-vii-reimagined-nintendo-switch-2/251071",
           "nombre": "Dragon Quest VII: Reimagined Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 68.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html",
+          "nombre": "Nintendo Switch 2 Dragon Quest VII: Reimagined (Game Key Card)",
           "consultado": "2026-12-20"
         },
         {
@@ -15824,8 +15854,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 68.99,
-          "fecha": "2026-12-17T09:52Z",
+          "precio": 39.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.9
         },
@@ -15843,11 +15873,11 @@
         }
       },
       "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 45.49,
-        "pct": 35,
-        "fecha": "2026-12-17T14:11Z"
+        "tipo": "nuevo",
+        "antes": 68.99,
+        "ahora": 39.9,
+        "pct": 42,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -16159,9 +16189,9 @@
     "nsuid": "70010000102646",
     "precios": {
       "nuevo": {
-        "minimo": 47.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200048339-dragon-ball-sparking-zero-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 38.5,
@@ -16175,19 +16205,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200048339-dragon-ball-sparking-zero-nintendo-switch-2/",
+          "nombre": "Dragon Ball: Sparking zero Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 47.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html",
           "nombre": "Nintendo Switch 2 Dragon Ball: Sparking! Zero (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200048339-dragon-ball-sparking-zero-nintendo-switch-2/",
-          "nombre": "Dragon Ball: Sparking zero Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -16220,8 +16250,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 47.99,
-          "fecha": "2026-12-18T09:00Z",
+          "precio": 39.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.9
         },
@@ -16483,9 +16513,9 @@
     "nsuid": "70010000098467",
     "precios": {
       "nuevo": {
-        "minimo": 36.95,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/little-nightmares-iii-switch-2/103745"
+        "minimo": 24.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200045444-little-nightmares-iii-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 25.99,
@@ -16497,6 +16527,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-III-2898361.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 24.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200045444-little-nightmares-iii-nintendo-switch-2/",
+          "nombre": "Little Nightmares III Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "Xtralife",
           "tipo": "nuevo",
@@ -16518,14 +16556,6 @@
           "tipo": "nuevo",
           "precio": 39.99,
           "url": "https://www.game.es/little-nightmares-iii-nintendo-switch-2/247726",
-          "nombre": "Little Nightmares III Nintendo Switch 2",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 41.99,
-          "url": "https://www.elcorteingles.es/videojuegos/A200045444-little-nightmares-iii-nintendo-switch-2/",
           "nombre": "Little Nightmares III Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
@@ -16559,8 +16589,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 36.95,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 24.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 36.95
         },
@@ -16576,6 +16606,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 36.95,
+        "ahora": 24.9,
+        "pct": 33,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -19174,9 +19211,9 @@
     "nsuid": "70010000112478",
     "precios": {
       "nuevo": {
-        "minimo": 57.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/"
       },
       "usado": {
         "minimo": 35,
@@ -19190,19 +19227,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/",
+          "nombre": "Final Fantasy VII Rebirth Nintendo Switch 2 (GKC)",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 57.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html",
           "nombre": "Nintendo Switch 2 Final Fantasy VII Rebirth (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/",
-          "nombre": "Final Fantasy VII Rebirth Nintendo Switch 2 (GKC)",
           "consultado": "2026-12-20"
         },
         {
@@ -19236,8 +19273,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 57.3,
-          "fecha": "2026-12-17T17:03Z",
+          "precio": 29.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.9
         },
@@ -19289,9 +19326,9 @@
     "nsuid": "70010000111120",
     "precios": {
       "nuevo": {
-        "minimo": 63.3,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html"
+        "minimo": 49.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200291736-digimon-story-time-stranger-nintendo-switch-2-gkc/"
       },
       "usado": {
         "minimo": 42.95,
@@ -19304,6 +19341,14 @@
         "precioNormal": 99.99
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200291736-digimon-story-time-stranger-nintendo-switch-2-gkc/",
+          "nombre": "Digimon Story: Time Stranger Nintendo Switch 2 (GKC)",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -19320,14 +19365,6 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DIGIMON STORY: TIME STRANGER, Aventura",
           "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 69.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200291736-digimon-story-time-stranger-nintendo-switch-2-gkc/",
-          "nombre": "Digimon Story: Time Stranger Nintendo Switch 2 (GKC)",
           "consultado": "2026-12-20"
         },
         {
@@ -19377,6 +19414,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 63.3,
+        "ahora": 49.9,
+        "pct": 21,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -21189,7 +21233,7 @@
     "nsuid": "70010000097771",
     "precios": {
       "nuevo": {
-        "minimo": 39.99,
+        "minimo": 29.99,
         "tienda": "GAME",
         "url": "https://www.game.es/dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva-nintendo-switch-2/262492"
       },
@@ -21203,7 +21247,7 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 39.99,
+          "precio": 29.99,
           "url": "https://www.game.es/dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva-nintendo-switch-2/262492",
           "nombre": "Dragon Quest XI S: Ecos De Un Pasado Perdido Edición Definitiva Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -21221,8 +21265,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         },
@@ -21684,9 +21728,9 @@
     "nsuid": "70010000120611",
     "precios": {
       "nuevo": {
-        "minimo": 26.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-little-nightmares-ii-enhanced-edition-ns2-aventura-175526106.html"
+        "minimo": 19.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200502785-little-nightmares-ii-enhanced-edition-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -21695,19 +21739,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 19.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200502785-little-nightmares-ii-enhanced-edition-nintendo-switch-2/",
+          "nombre": "Little Nightmares II Enhanced Edition Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 26.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-little-nightmares-ii-enhanced-edition-ns2-aventura-175526106.html",
           "nombre": "Nintendo Switch 2 Little Nightmares II Enhanced Edition (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 29.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200502785-little-nightmares-ii-enhanced-edition-nintendo-switch-2/",
-          "nombre": "Little Nightmares II Enhanced Edition Nintendo Switch 2",
           "consultado": "2026-12-20"
         }
       ],
@@ -21722,8 +21766,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 24.99,
-          "fecha": "2026-12-19T08:00Z",
+          "precio": 19.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.9
         },
@@ -21733,6 +21777,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 26.99,
+        "ahora": 19.9,
+        "pct": 26,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -22245,7 +22296,7 @@
       "minimos": {
         "nuevo": {
           "precio": 24.9,
-          "fecha": "2026-12-20T23:01Z",
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -22261,7 +22312,7 @@
         "antes": 39.9,
         "ahora": 24.9,
         "pct": 38,
-        "fecha": "2026-12-20T23:01Z"
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -23438,7 +23489,7 @@
     "nsuid": "70010000110124",
     "precios": {
       "nuevo": {
-        "minimo": 69.99,
+        "minimo": 34.99,
         "tienda": "GAME",
         "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
       },
@@ -23455,7 +23506,7 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 69.99,
+          "precio": 34.99,
           "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872",
           "nombre": "EA Sports FC 27 Nintendo Switch 2",
           "consultado": "2026-12-20"
@@ -23481,8 +23532,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 34.99,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         },
@@ -23498,6 +23549,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 69.99,
+        "ahora": 34.99,
+        "pct": 50,
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -23768,9 +23826,9 @@
     "nsuid": "70010000121957",
     "precios": {
       "nuevo": {
-        "minimo": 38.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hasbro-games-junior-collection-game-key-card-1669492.html"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201075931-hasbro-games-junior-collection-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 30,
@@ -23784,19 +23842,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201075931-hasbro-games-junior-collection-nintendo-switch-2/",
+          "nombre": "Hasbro Games Junior Collection Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 38.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hasbro-games-junior-collection-game-key-card-1669492.html",
           "nombre": "Nintendo Switch 2 Hasbro Games Junior Collection (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 39.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A201075931-hasbro-games-junior-collection-nintendo-switch-2/",
-          "nombre": "Hasbro Games Junior Collection Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -23821,8 +23879,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 38.8,
-          "fecha": "2026-12-17T17:03Z",
+          "precio": 29.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -24962,9 +25020,9 @@
     "nsuid": "70010000108549",
     "precios": {
       "nuevo": {
-        "minimo": 48.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201408763-octopath-traveler-ii-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -24974,19 +25032,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201408763-octopath-traveler-ii-nintendo-switch-2/",
+          "nombre": "Octopath Traveler II Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html",
           "nombre": "Nintendo Switch 2 OCTOPATH TRAVELER II (Game Key Card)",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A201408763-octopath-traveler-ii-nintendo-switch-2/",
-          "nombre": "Octopath Traveler II Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -25720,7 +25778,7 @@
       "minimos": {
         "nuevo": {
           "precio": 29.9,
-          "fecha": "2026-12-20T23:01Z",
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -25742,7 +25800,7 @@
         "antes": 39.9,
         "ahora": 29.9,
         "pct": 25,
-        "fecha": "2026-12-20T23:01Z"
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -26272,9 +26330,9 @@
     "nsuid": "70010000100033",
     "precios": {
       "nuevo": {
-        "minimo": 40.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A201391634-the-crew-motorfest-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 39.99,
@@ -26287,6 +26345,14 @@
         "precioNormal": 49.99
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 29.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201391634-the-crew-motorfest-nintendo-switch-2/",
+          "nombre": "The Crew Motorfest Nintendo Switch 2",
+          "consultado": "2026-12-20"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
@@ -26301,14 +26367,6 @@
           "precio": 46.95,
           "url": "https://www.xtralife.com/producto/the-crew-motorfest-edicion-nintendo-switch-2-gkc/113392",
           "nombre": "The Crew Motorfest Edición Nintendo Switch 2 - GKC",
-          "consultado": "2026-12-20"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 49.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A201391634-the-crew-motorfest-nintendo-switch-2/",
-          "nombre": "The Crew Motorfest Nintendo Switch 2",
           "consultado": "2026-12-20"
         },
         {
@@ -26341,8 +26399,8 @@
       "actualizado": "2026-12-20",
       "minimos": {
         "nuevo": {
-          "precio": 40.4,
-          "fecha": "2026-12-17T17:03Z",
+          "precio": 29.9,
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 46.95
         },
@@ -26637,7 +26695,7 @@
       "minimos": {
         "nuevo": {
           "precio": 34.9,
-          "fecha": "2026-12-20T23:01Z",
+          "fecha": "2026-12-20T23:21Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 44.9
         },
@@ -26659,7 +26717,7 @@
         "antes": 43.9,
         "ahora": 34.9,
         "pct": 21,
-        "fecha": "2026-12-20T23:01Z"
+        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
