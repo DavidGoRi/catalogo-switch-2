@@ -1949,9 +1949,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 54.98,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1333207715"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630"
       },
       "digital": {
         "precio": 59.99,
@@ -1985,10 +1985,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1333207715",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
+          "precio": 54.98,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -2644,7 +2644,11 @@
         "tienda": "GAME",
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 59.97,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
+      },
       "digital": {
         "precio": 79.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html",
@@ -2666,6 +2670,15 @@
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-tears-of-the-kingdom-edicion-nintendo-switch-2-aventura-154058238.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Tears of the Kingdom. Edición Nintendo Switch 2",
           "consultado": "2026-12-21"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 59.97,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (54.95 €)",
+          "consultado": "2026-12-21"
         }
       ],
       "digitalOferta": {
@@ -2684,6 +2697,12 @@
           "fecha": "2026-12-16T15:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
+        },
+        "usado": {
+          "precio": 58.49,
+          "fecha": "2026-12-16T19:04Z",
+          "desde": "2026-12-16T19:04Z",
+          "maximo": 61
         },
         "digital": {
           "precio": 79.99,
@@ -3097,9 +3116,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 40,
+        "minimo": 39.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716"
+        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285"
       },
       "digital": {
         "precio": 69.99,
@@ -3177,10 +3196,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 40,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716",
+          "precio": 39.95,
+          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285",
           "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -3245,7 +3264,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.9,
+        "minimo": 49.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
       },
@@ -3299,10 +3318,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.9,
+          "precio": 49.95,
           "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (49.9 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -15414,9 +15433,9 @@
         "url": "https://www.xtralife.com/producto/wild-hearts-s-switch-2/103743"
       },
       "usado": {
-        "minimo": 29.95,
+        "minimo": 25,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/wild-hearts-s-nintendo-switch-2-1287296067"
+        "url": "https://es.wallapop.com/item/switch-2-wild-hearts-s-1336832401"
       },
       "digital": {
         "precio": 7.99,
@@ -15461,10 +15480,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.95,
-          "url": "https://es.wallapop.com/item/wild-hearts-s-nintendo-switch-2-1287296067",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (20 €)",
+          "precio": 25,
+          "url": "https://es.wallapop.com/item/switch-2-wild-hearts-s-1336832401",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -15486,8 +15505,8 @@
           "maximo": 44.95
         },
         "usado": {
-          "precio": 29.95,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 25,
+          "fecha": "2026-12-21T17:19Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.95
         },
@@ -16255,7 +16274,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-persona-3-reload-aventura-161453520.html"
       },
       "usado": {
-        "minimo": 39,
+        "minimo": 36.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/juego-switch-2-persona-3-reload-1334177579"
       },
@@ -16276,10 +16295,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39,
+          "precio": 36.5,
           "url": "https://es.wallapop.com/item/juego-switch-2-persona-3-reload-1334177579",
           "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (30 €)",
+          "nota": "mediana de 2 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -16300,8 +16319,8 @@
           "maximo": 63.22
         },
         "usado": {
-          "precio": 39,
-          "fecha": "2026-12-19T10:30Z",
+          "precio": 36.5,
+          "fecha": "2026-12-21T17:19Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 43
         },
@@ -16917,8 +16936,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1331563119",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -21597,9 +21616,9 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-onimusha-way-of-the-sword-game-key-card-1669619.html"
       },
       "usado": {
-        "minimo": 57.5,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133"
+        "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1327421413"
       },
       "digital": {
         "precio": 55.99,
@@ -21634,10 +21653,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.5,
-          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-switch-2-1297461133",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (59.99 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1327421413",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -27432,6 +27451,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
+          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-21"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
