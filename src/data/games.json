@@ -12578,28 +12578,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 18.48,
+        "precio": 12.93,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Urban-Myth-Dissolution-Center-Nintendo-Switch-2-Edition-3231374.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 18.48
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 18.48,
+        "precio": 12.93,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Urban-Myth-Dissolution-Center-Nintendo-Switch-2-Edition-3231374.html",
         "precioMejora": 0.99,
+        "precioNormal": 18.48,
         "nombre": "Urban Myth Dissolution Center – Nintendo Switch 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 18.48,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 12.93,
+          "fecha": "2026-12-21T23:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 18.48
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 18.48,
+        "ahora": 12.93,
+        "pct": 30,
+        "fecha": "2026-12-21T23:14Z"
       }
     },
     "fisico": false
@@ -19970,9 +19979,8 @@
       },
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html",
-        "precioNormal": 49.99
+        "precio": 49.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html"
       },
       "ofertas": [
         {
@@ -19996,9 +20004,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html",
-        "precioNormal": 49.99,
         "nombre": "FATAL FRAME II: Crimson Butterfly REMAKE　 ",
         "consultado": "2026-12-21"
       },
@@ -20014,7 +20021,7 @@
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 29.99
+          "maximo": 49.99
         }
       }
     },

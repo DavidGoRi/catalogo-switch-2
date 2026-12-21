@@ -459,7 +459,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### FATAL FRAME II: Crimson Butterfly REMAKE
 - ⭐ Nuevo — El Corte Inglés — 44,90 € — https://www.elcorteingles.es/videojuegos/A200270314-fatal-frame-ii-crimson-butterfly-remake-nintendo-switch-2/
 - Nuevo — MediaMarkt · vendido por Electro MGD — 59,11 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fatal-frame-ii-crimson-butterfly-remake-anime-168280213.html (vendedor externo del marketplace)
-- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html
+- ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html
 
 ### FINAL FANTASY RESONANCE
 - ⭐ Nuevo — MediaMarkt — 57,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-resonance-nintendo-switch-2-accion-179667394.html
@@ -1538,7 +1538,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Unrailed-2-Back-on-Track-Nintendo-Switch-2-Edition-3100812.html
 
 ### Urban Myth Dissolution Center – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 18,48 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Urban-Myth-Dissolution-Center-Nintendo-Switch-2-Edition-3231374.html (pack de mejora: 0,99 €)
+- ⭐ Digital — eShop — 12,93 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Urban-Myth-Dissolution-Center-Nintendo-Switch-2-Edition-3231374.html (pack de mejora: 0,99 €)
 
 ### Village in the Shade
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A201384227-village-in-the-shade-deluxe-edition-nintendo-switch-2/
