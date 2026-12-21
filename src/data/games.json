@@ -19300,6 +19300,15 @@
           "consultado": "2026-12-21"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
+          "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-21"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 57.99,
@@ -19307,15 +19316,6 @@
           "nombre": "Nintendo Switch 2 Final Fantasy VII Rebirth (Game Key Card)",
           "consultado": "2026-12-20",
           "desactualizado": true
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 59.99,
-          "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
-          "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-21"
         },
         {
           "tienda": "Wallapop",
