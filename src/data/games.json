@@ -14362,20 +14362,20 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
+          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-21"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 44.95,
           "url": "https://www.xtralife.com/producto/raidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition/104021",
           "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 49.99,
-          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
-          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-21"
         },
         {
