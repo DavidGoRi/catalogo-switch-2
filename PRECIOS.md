@@ -18,7 +18,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
+| GAME | ok | 292 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
 | El Corte Inglés | ok | 247 fichas de Switch 2 en el sitemap; 116 fichas consultadas | 116 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | ok | 482 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 170 |
@@ -306,9 +306,9 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Digimon Story Time Stranger
 - ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200291736-digimon-story-time-stranger-nintendo-switch-2-gkc/
+- Nuevo — GAME — 49,99 € — https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/256816
 - Nuevo — GAME — 54,99 € — https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/268609
 - Nuevo — MediaMarkt · vendido por Electro MGD — 58,51 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html (vendedor externo del marketplace)
-- Nuevo — GAME — 69,99 € — https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/256816
 - ⭐ Usado — Wallapop — 42,95 € — https://es.wallapop.com/item/videojuego-digimon-story-time-stranger-nintendo-switch-2-1321390820 (mediana de 8 anuncios; enlace al más cercano (42.95 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Digimon-Story-Time-Stranger-3016718.html
 
@@ -713,7 +713,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 59,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html
 
 ### Little Nightmares Enhanced Edition - Complete Edition
-- ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993
+- ⭐ Nuevo — GAME — 19,99 € — https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993
 - ⭐ Digital — eShop — 7,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html
 
 ### Little Nightmares II Enhanced Edition

@@ -16897,7 +16897,7 @@
     "nsuid": "70010000095786",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
+        "minimo": 19.99,
         "tienda": "GAME",
         "url": "https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993"
       },
@@ -16911,7 +16911,7 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 29.99,
+          "precio": 19.99,
           "url": "https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993",
           "nombre": "Little Nightmares Enhanced Edition Complete Edition Nintendo Switch 2",
           "consultado": "2026-12-21"
@@ -16929,8 +16929,8 @@
       "actualizado": "2026-12-21",
       "minimos": {
         "nuevo": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 19.99,
+          "fecha": "2026-12-21T11:07Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         },
@@ -19352,6 +19352,14 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/256816",
+          "nombre": "Digimon Story: Time Stranger Nintendo Switch 2",
+          "consultado": "2026-12-21"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
           "precio": 54.99,
           "url": "https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/268609",
           "nombre": "Digimon Story: Time Stranger Nintendo Switch 2",
@@ -19365,14 +19373,6 @@
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-digimon-story-time-stranger-aventura-172072984.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DIGIMON STORY: TIME STRANGER, Aventura",
           "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 69.99,
-          "url": "https://www.game.es/digimon-story-time-stranger-nintendo-switch-2/256816",
-          "nombre": "Digimon Story: Time Stranger Nintendo Switch 2",
           "consultado": "2026-12-21"
         },
         {
