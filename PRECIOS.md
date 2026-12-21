@@ -707,8 +707,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Lies of P: Complete Edition
 - ⭐ Nuevo — El Corte Inglés — 54,90 € — https://www.elcorteingles.es/videojuegos/A201081663-lies-of-p-complete-edition-nintendo-switch-2/
+- Nuevo — GAME — 54,99 € — https://www.game.es/lies-of-p-complete-edition-nintendo-switch-2/263253
 - Nuevo — MediaMarkt · vendido por Todoconsolas — 60,92 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-lies-of-p-complete-edition-ns2-juego-de-rol-179667295.html (vendedor externo del marketplace)
-- Nuevo — GAME — 69,99 € — https://www.game.es/lies-of-p-complete-edition-nintendo-switch-2/263253
 - ⭐ Usado — Wallapop — 51,99 € — https://es.wallapop.com/item/lies-of-p-complete-edition-switch-2-1309454483 (mediana de 5 anuncios; enlace al más cercano (51.99 €))
 - ⭐ Digital — eShop — 59,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html
 
