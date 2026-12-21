@@ -22545,20 +22545,20 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/263742",
+          "nombre": "Shinobi Art of Vengeance Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-21"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 42.95,
           "url": "https://www.xtralife.com/producto/shinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-switch-2/112125",
           "nombre": "Shinobi: Art of Vengeance Edición Deluxe Edición Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 44.99,
-          "url": "https://www.game.es/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/263742",
-          "nombre": "Shinobi Art of Vengeance Deluxe Edition Nintendo Switch 2",
           "agotado": true,
           "consultado": "2026-12-21"
         },

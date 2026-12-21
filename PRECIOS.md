@@ -1161,8 +1161,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Sin precios encontrados
 
 ### SHINOBI: Art of Vengeance
+- Nuevo — GAME — 29,99 € — https://www.game.es/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/263742
 - Nuevo — Xtralife — 42,95 € — https://www.xtralife.com/producto/shinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-switch-2/112125
-- Nuevo — GAME — 44,99 € — https://www.game.es/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/263742
 - ⭐ ⚠️ Nuevo — MediaMarkt · vendido por Electro MGD — 52,10 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-shinobi-art-of-vengeance-deluxe-edition-1669149.html (vendedor externo del marketplace)
 - ⭐ ⚠️ Usado — Wallapop — 42,00 € — https://es.wallapop.com/item/shinobi-art-of-vengeance-deluxe-edition-switch-2-1334783783 (mediana de 4 anuncios; enlace al más cercano (42 €))
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SHINOBI-Art-of-Vengeance-3124965.html
