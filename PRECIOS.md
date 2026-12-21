@@ -113,7 +113,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 28,79 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html (pack de mejora: 3,00 €)
 
 ### Beyblade X Evobattle – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 58,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html (pack de mejora: 9,75 €)
+- ⭐ Digital — eShop — 35,39 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html (pack de mejora: 9,75 €)
 
 ### Beyond the Dark: Nightwatch
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Beyond-the-Dark-Nightwatch-3218745.html

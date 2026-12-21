@@ -6314,28 +6314,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 58.99,
+        "precio": 35.39,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html",
-        "precioMejora": 9.75
+        "precioMejora": 9.75,
+        "precioNormal": 58.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 58.99,
+        "precio": 35.39,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html",
         "precioMejora": 9.75,
+        "precioNormal": 58.99,
         "nombre": "BEYBLADE X EVOBATTLE Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 58.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 35.39,
+          "fecha": "2026-12-21T08:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 58.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 58.99,
+        "ahora": 35.39,
+        "pct": 40,
+        "fecha": "2026-12-21T08:05Z"
       }
     },
     "fisico": false
