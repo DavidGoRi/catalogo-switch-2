@@ -24492,7 +24492,7 @@
     "nsuid": "70010000130303",
     "precios": {
       "nuevo": {
-        "minimo": 34.9,
+        "minimo": 24.9,
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/"
       },
@@ -24509,7 +24509,7 @@
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 34.9,
+          "precio": 24.9,
           "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/",
           "nombre": "The Walking Dead Streets of Survival Nintendo Switch 2",
           "consultado": "2026-12-21"
@@ -24535,8 +24535,8 @@
       "actualizado": "2026-12-21",
       "minimos": {
         "nuevo": {
-          "precio": 34.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 24.9,
+          "fecha": "2026-12-21T10:38Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 34.9
         },
@@ -24552,6 +24552,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 34.9,
+        "ahora": 24.9,
+        "pct": 29,
+        "fecha": "2026-12-21T10:38Z"
       }
     },
     "fisico": true,
