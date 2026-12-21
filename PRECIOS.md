@@ -638,8 +638,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### It Takes Two
 - ⭐ Nuevo — MediaMarkt — 26,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-it-takes-two-ns2-aventura-185199529.html
+- Nuevo — Xtralife — 28,95 € — https://www.xtralife.com/producto/it-takes-two-switch-2-game-key-card/114152
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/
-- Nuevo — Xtralife — 39,95 € — https://www.xtralife.com/producto/it-takes-two-switch-2-game-key-card/114152
 - ⭐ Usado — Wallapop — 32,95 € — https://es.wallapop.com/item/it-takes-two-nintendo-switch-2-1312916570 (mediana de 5 anuncios; enlace al más cercano (32.95 €))
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/It-Takes-Two-3222039.html
 
