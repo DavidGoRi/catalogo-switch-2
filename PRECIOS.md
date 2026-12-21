@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 293 fichas de Switch 2 en el sitemap; 134 fichas consultadas | 122 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
+| El Corte Inglés | ok | 247 fichas de Switch 2 en el sitemap; 116 fichas consultadas | 116 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
 | eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
@@ -468,8 +468,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### FINAL FANTASY VII REBIRTH
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/
-- Nuevo — GAME — 29,99 € — https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912
 - ⚠️ Nuevo — MediaMarkt — 57,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html
+- Nuevo — GAME — 59,99 € — https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912
 - ⭐ ⚠️ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/final-fantasy-vii-rebirth-nintendo-switch-2-1334995321 (mediana de 8 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 8,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html
 
@@ -1066,7 +1066,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 26,24 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Ratatan-3194253.html
 
 ### Ravenswatch – Nintendo Switch 2 Edition
-- ⭐ ⚠️ Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-ravenswatch-ns2-accion-190214760.html
+- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/
+- ⚠️ Nuevo — MediaMarkt — 49,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-ravenswatch-ns2-accion-190214760.html
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html
 
 ### Rayman Legends Retold

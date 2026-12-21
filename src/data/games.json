@@ -13298,9 +13298,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-ravenswatch-ns2-accion-190214760.html"
+        "minimo": 49.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -13308,6 +13308,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A203792391-ravenswatch-nintendo-switch-2/",
+          "nombre": "Ravenswatch Nintendo Switch 2",
+          "consultado": "2026-12-21"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
@@ -19378,15 +19386,6 @@
           "consultado": "2026-12-21"
         },
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 29.99,
-          "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
-          "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-21"
-        },
-        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 57.99,
@@ -19394,6 +19393,15 @@
           "nombre": "Nintendo Switch 2 Final Fantasy VII Rebirth (Game Key Card)",
           "consultado": "2026-12-20",
           "desactualizado": true
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
+          "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-21"
         },
         {
           "tienda": "Wallapop",
