@@ -14362,20 +14362,20 @@
       },
       "ofertas": [
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 29.99,
-          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
-          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-21"
-        },
-        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 44.95,
           "url": "https://www.xtralife.com/producto/raidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition/104021",
           "nombre": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
+          "consultado": "2026-12-21"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/244906",
+          "nombre": "RAIDOU Remastered The Mystery of the Soulless Army Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-21"
         },
         {
@@ -14596,7 +14596,7 @@
         },
         "usado": {
           "precio": 29.95,
-          "fecha": "2026-12-21T02:41Z",
+          "fecha": "2026-12-21T02:53Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 32
         },
@@ -15804,7 +15804,7 @@
         },
         "usado": {
           "precio": 32,
-          "fecha": "2026-12-21T02:41Z",
+          "fecha": "2026-12-21T02:53Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 35
         },
@@ -16582,7 +16582,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200045444-little-nightmares-iii-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 24.99,
+        "minimo": 25.99,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/little-nightmares-iii-nintendo-switch-2-1244973177"
       },
@@ -16636,10 +16636,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 24.99,
+          "precio": 25.99,
           "url": "https://es.wallapop.com/item/little-nightmares-iii-nintendo-switch-2-1244973177",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -17570,9 +17570,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200269230-marvel-cosmic-invasion-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 32,
+        "minimo": 34.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773"
+        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903"
       },
       "digital": {
         "precio": 17.99,
@@ -17609,10 +17609,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 32,
-          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (32 €)",
+          "precio": 34.95,
+          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-switch-1302961903",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -18253,7 +18253,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200278418-lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 51.95,
+        "minimo": 54.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1321149189"
       },
@@ -18326,10 +18326,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 51.95,
+          "precio": 54.9,
           "url": "https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switch2-1321149189",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (54.9 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (54.9 €)",
           "consultado": "2026-12-21"
         }
       ],
