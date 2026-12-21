@@ -2067,9 +2067,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 69.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A202319891-metroid-ravenous-nintendo-switch-2/"
+        "minimo": 59.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/metroid-ravenous-switch-2/271214"
       },
       "usado": null,
       "digital": {
@@ -2077,6 +2077,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Metroid-Ravenous-3188729.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
+          "url": "https://www.game.es/metroid-ravenous-switch-2/271214",
+          "nombre": "Metroid Ravenous - Switch 2",
+          "consultado": "2026-12-21"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -2105,8 +2113,8 @@
       "actualizado": "2026-12-21",
       "minimos": {
         "nuevo": {
-          "precio": 69.9,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 59.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.9
         },
@@ -2116,6 +2124,13 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 69.9,
+        "ahora": 59.99,
+        "pct": 14,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": true,
@@ -4111,26 +4126,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/No-Man-s-Sky-Nintendo-Switch-2-Edition-2843501.html"
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/No-Man-s-Sky-Nintendo-Switch-2-Edition-2843501.html",
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/No-Man-s-Sky-Nintendo-Switch-2-Edition-2843501.html",
+        "precioNormal": 49.99,
         "nombre": "No Man's Sky – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 19.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 19.99,
+        "pct": 60,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": false
@@ -6097,26 +6121,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Divinity-Original-Sin-2-Nintendo-Switch-2-Edition-2988295.html"
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Divinity-Original-Sin-2-Nintendo-Switch-2-Edition-2988295.html",
+        "precioNormal": 49.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Divinity-Original-Sin-2-Nintendo-Switch-2-Edition-2988295.html",
+        "precioNormal": 49.99,
         "nombre": "Divinity: Original Sin 2 - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 19.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 19.99,
+        "pct": 60,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": false
@@ -10153,26 +10186,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 28.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/SOMA-Nintendo-Switch-2-Edition-3146678.html"
+        "precio": 5.79,
+        "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/SOMA-Nintendo-Switch-2-Edition-3146678.html",
+        "precioNormal": 28.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 28.99,
+        "precio": 5.79,
         "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/SOMA-Nintendo-Switch-2-Edition-3146678.html",
+        "precioNormal": 28.99,
         "nombre": "SOMA – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 28.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 5.79,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 28.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 28.99,
+        "ahora": 5.79,
+        "pct": 80,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": false
@@ -10638,26 +10680,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Pipistrello-and-the-Cursed-Yoyo-Nintendo-Switch-2-Edition-3178835.html"
+        "precio": 13.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Pipistrello-and-the-Cursed-Yoyo-Nintendo-Switch-2-Edition-3178835.html",
+        "precioNormal": 19.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 13.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Pipistrello-and-the-Cursed-Yoyo-Nintendo-Switch-2-Edition-3178835.html",
+        "precioNormal": 19.99,
         "nombre": "Pipistrello and the Cursed Yoyo – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 13.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 13.99,
+        "pct": 30,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": false
@@ -11852,28 +11903,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 35.91,
+        "precio": 28.72,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Viractal-Will-You-Trust-Your-Party-Nintendo-Switch-2-Edition-3201421.html",
-        "precioMejora": 10.92
+        "precioMejora": 10.92,
+        "precioNormal": 35.91
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 35.91,
+        "precio": 28.72,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Viractal-Will-You-Trust-Your-Party-Nintendo-Switch-2-Edition-3201421.html",
         "precioMejora": 10.92,
+        "precioNormal": 35.91,
         "nombre": "Viractal: Will You Trust Your Party? Nintendo Switch 2 Edition",
         "consultado": "2026-12-21"
       },
       "actualizado": "2026-12-21",
       "minimos": {
         "digital": {
-          "precio": 35.91,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 28.72,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 35.91
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 35.91,
+        "ahora": 28.72,
+        "pct": 20,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": false
@@ -17914,8 +17974,9 @@
         "url": "https://es.wallapop.com/item/chromagun-2-dye-hard-nintendo-switch-2-nuevo-1329115117"
       },
       "digital": {
-        "precio": 19.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ChromaGun-2-Dye-Hard-2969559.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ChromaGun-2-Dye-Hard-2969559.html",
+        "precioNormal": 19.99
       },
       "ofertas": [
         {
@@ -17940,8 +18001,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 19.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ChromaGun-2-Dye-Hard-2969559.html",
+        "precioNormal": 19.99,
         "nombre": "ChromaGun 2: Dye Hard",
         "consultado": "2026-12-21"
       },
@@ -17960,11 +18022,18 @@
           "maximo": 21
         },
         "digital": {
-          "precio": 19.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 14.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 19.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 19.99,
+        "ahora": 14.99,
+        "pct": 25,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": true,
@@ -20773,8 +20842,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bandit-Trap-3070564.html"
+        "precio": 7.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bandit-Trap-3070564.html",
+        "precioNormal": 14.99
       },
       "ofertas": [
         {
@@ -20797,8 +20867,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 7.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bandit-Trap-3070564.html",
+        "precioNormal": 14.99,
         "nombre": "Bandit Trap",
         "consultado": "2026-12-21"
       },
@@ -20811,11 +20882,18 @@
           "maximo": 49.9
         },
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 7.49,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 7.49,
+        "pct": 50,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": true,
@@ -20972,8 +21050,9 @@
         "url": "https://es.wallapop.com/item/precintado-bluey-s-quest-gold-pen-switch-2-1327823606"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Quest-For-The-Gold-Pen-3056376.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Quest-For-The-Gold-Pen-3056376.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -21005,8 +21084,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Quest-For-The-Gold-Pen-3056376.html",
+        "precioNormal": 39.99,
         "nombre": "Bluey's Quest For The Gold Pen",
         "consultado": "2026-12-21"
       },
@@ -21025,8 +21105,8 @@
           "maximo": 28
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
@@ -24958,8 +25038,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
+        "precio": 39.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -24982,8 +25063,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html",
+        "precioNormal": 49.99,
         "nombre": "BRIGANDINE ABYSS",
         "consultado": "2026-12-21"
       },
@@ -24996,11 +25078,18 @@
           "maximo": 49.99
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 39.99,
+          "fecha": "2026-12-21T14:09Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 39.99,
+        "pct": 20,
+        "fecha": "2026-12-21T14:09Z"
       }
     },
     "fisico": true,
