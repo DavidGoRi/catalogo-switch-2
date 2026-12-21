@@ -480,8 +480,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.48,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.47,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -500,9 +500,9 @@
           "consultado": "2026-12-21"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.48,
+          "precio": 59.47,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -987,9 +987,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 64.5,
+        "minimo": 69,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1277715086"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637"
       },
       "digital": {
         "precio": 69.99,
@@ -1041,10 +1041,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 64.5,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1277715086",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (60 €)",
+          "precio": 69,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -1186,8 +1186,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-1336519413",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -1647,9 +1647,9 @@
         "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650"
       },
       "usado": {
-        "minimo": 53.5,
+        "minimo": 52,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312"
+        "url": "https://es.wallapop.com/item/nuevo-fire-emblem-fortune-s-weave-switch-2-1336229599"
       },
       "digital": {
         "precio": 69.99,
@@ -1692,10 +1692,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 53.5,
-          "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (54.99 €)",
+          "precio": 52,
+          "url": "https://es.wallapop.com/item/nuevo-fire-emblem-fortune-s-weave-switch-2-1336229599",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (52 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -2680,7 +2680,7 @@
         "url": "https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-nintendo-switch-2/243849"
       },
       "usado": {
-        "minimo": 63,
+        "minimo": 64,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-es-1333391415"
       },
@@ -2734,10 +2734,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 63,
+          "precio": 64,
           "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-es-1333391415",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (63 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (63 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -2762,7 +2762,7 @@
           "precio": 60,
           "fecha": "2026-12-16T17:03Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 63
+          "maximo": 64
         },
         "digital": {
           "precio": 79.99,
@@ -3126,8 +3126,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-1323295716",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -14616,7 +14616,7 @@
       "usado": {
         "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-1335866010"
+        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296"
       },
       "digital": {
         "precio": 27.99,
@@ -14652,7 +14652,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 45,
-          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-1335866010",
+          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1326569296",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-21"
@@ -14751,6 +14751,14 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 59.99,
+          "url": "https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/247990",
+          "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
+          "consultado": "2026-12-21"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 59.99,
           "url": "https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/270332",
           "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
           "agotado": true,
@@ -14762,14 +14770,6 @@
           "precio": 66.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-elden-ring-tarnished-edition-nintendo-switch-2-accion-179667281.html",
           "nombre": "Nintendo Switch 2 Elden Ring. Tarnished Edition (Game Key Card)",
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 79.99,
-          "url": "https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/247990",
-          "nombre": "Elden Ring Tarnished Edition Nintendo Switch 2",
           "consultado": "2026-12-21"
         },
         {
@@ -16044,7 +16044,7 @@
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 72.32,
+          "precio": 64.35,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-adventures-of-elliot-the-millennium-tales-para-nintendo-switch-estandar-aventura-177671215.html",
           "nombre": "Juego Nintendo Switch 2  - The Adventures of Elliot: The Millennium Tales, para Nintendo Switch, Estándar, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -16225,19 +16225,19 @@
           "consultado": "2026-12-21"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/dragon-ball-sparking-zero-nintendo-switch-2/249459",
+          "nombre": "Dragon Ball: Sparking! Zero Nintendo Switch 2",
+          "consultado": "2026-12-21"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 48.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html",
           "nombre": "Nintendo Switch 2 Dragon Ball: Sparking! Zero (Game Key Card)",
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 49.99,
-          "url": "https://www.game.es/dragon-ball-sparking-zero-nintendo-switch-2/249459",
-          "nombre": "Dragon Ball: Sparking! Zero Nintendo Switch 2",
           "consultado": "2026-12-21"
         },
         {
@@ -16548,6 +16548,14 @@
           "consultado": "2026-12-21"
         },
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.game.es/little-nightmares-iii-nintendo-switch-2/247726",
+          "nombre": "Little Nightmares III Nintendo Switch 2",
+          "consultado": "2026-12-21"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 36.95,
@@ -16561,14 +16569,6 @@
           "precio": 38.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-little-nightmares-iii-aventura-159463456.html",
           "nombre": "Nintendo Switch 2  Little Nightmares III (Game Key Card)",
-          "consultado": "2026-12-21"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/little-nightmares-iii-nintendo-switch-2/247726",
-          "nombre": "Little Nightmares III Nintendo Switch 2",
           "consultado": "2026-12-21"
         },
         {
@@ -18103,8 +18103,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 77.32,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 77.31,
+        "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -18115,9 +18115,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 77.32,
+          "precio": 77.31,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -18136,8 +18136,8 @@
       "actualizado": "2026-12-21",
       "minimos": {
         "nuevo": {
-          "precio": 77.32,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 77.31,
+          "fecha": "2026-12-21T11:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
@@ -18951,7 +18951,7 @@
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 51.29,
+          "precio": 51.27,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 REANIMAL, Terror",
           "nota": "vendedor externo del marketplace",
@@ -19649,9 +19649,9 @@
           "consultado": "2026-12-21"
         },
         {
-          "tienda": "MediaMarkt · vendido por LEASI ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 68.22,
+          "precio": 66.96,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-para-nintendo-switch-2-edicion-estandar-genero-deportes-deportes-177671211.html",
           "nombre": "Juego Nintendo Switch 2  - WWE 2K26, para Nintendo Switch 2, Edición Estándar, Género Deportes, Deportes",
           "nota": "vendedor externo del marketplace",
@@ -22656,9 +22656,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-hell-is-us-ns2-accion-182960093.html"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 48,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hell-is-us-nintendo-switch-2-1331472232"
+        "url": "https://es.wallapop.com/item/hell-is-us-switch-2-precintado-es-1316444140"
       },
       "digital": {
         "precio": 59.99,
@@ -22684,10 +22684,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
-          "url": "https://es.wallapop.com/item/hell-is-us-nintendo-switch-2-1331472232",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (42 €)",
+          "precio": 48,
+          "url": "https://es.wallapop.com/item/hell-is-us-switch-2-precintado-es-1316444140",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (48 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -22711,7 +22711,7 @@
           "precio": 45,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 45
+          "maximo": 48
         },
         "digital": {
           "precio": 59.99,
@@ -22754,9 +22754,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 47.98,
+        "minimo": 47.43,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922"
+        "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305"
       },
       "digital": {
         "precio": 59.99,
@@ -22774,10 +22774,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 47.98,
-          "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323955922",
+          "precio": 47.43,
+          "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305",
           "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (47.95 €)",
+          "nota": "mediana de 10 anuncios; enlace al más cercano (46.9 €)",
           "consultado": "2026-12-21"
         }
       ],
@@ -26451,9 +26451,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 25,
+        "minimo": 24.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-precintado-1336234865"
+        "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634"
       },
       "digital": {
         "precio": 22.49,
@@ -26489,10 +26489,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 25,
-          "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-precintado-1336234865",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (25 €)",
+          "precio": 24.99,
+          "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-21"
         }
       ],
