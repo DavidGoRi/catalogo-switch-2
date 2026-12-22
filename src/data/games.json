@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -704,7 +704,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38.45,
+        "minimo": 38.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
       },
@@ -740,10 +740,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38.45,
+          "precio": 38.9,
           "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (38.9 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (38.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -925,7 +925,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 72.99,
+          "precio": 73.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-deportes-162755105.html",
           "nombre": "Nintendo Switch 2 Mario Tennis Fever",
           "consultado": "2026-12-22"
@@ -1021,9 +1021,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 64.5,
+        "minimo": 69,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637"
       },
       "digital": {
         "precio": 69.99,
@@ -1075,10 +1075,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 64.5,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (60 €)",
+          "precio": 69,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1464,9 +1464,9 @@
         "url": "https://www.game.es/splatoon-raiders-switch-2/264915"
       },
       "usado": {
-        "minimo": 41.5,
+        "minimo": 43,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047"
+        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632"
       },
       "digital": {
         "precio": 49.99,
@@ -1508,10 +1508,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 41.5,
-          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
+          "precio": 43,
+          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (43 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2003,8 +2003,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337137576",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2558,7 +2558,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 73.99,
+        "minimo": 71.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html"
       },
@@ -2576,7 +2576,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 73.99,
+          "precio": 71.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Breath of the Wild Switch 2 Edition",
           "consultado": "2026-12-22"
@@ -2603,8 +2603,8 @@
       "actualizado": "2026-12-22",
       "minimos": {
         "nuevo": {
-          "precio": 72.99,
-          "fecha": "2026-12-17T15:03Z",
+          "precio": 71.99,
+          "fecha": "2026-12-22T15:02Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 79.99
         },
@@ -2661,7 +2661,7 @@
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
       "usado": {
-        "minimo": 54.98,
+        "minimo": 54.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
       },
@@ -2682,7 +2682,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 72.99,
+          "precio": 71.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-tears-of-the-kingdom-edicion-nintendo-switch-2-aventura-154058238.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Tears of the Kingdom. Edición Nintendo Switch 2",
           "consultado": "2026-12-22"
@@ -2690,10 +2690,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 54.98,
+          "precio": 54.95,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (54.95 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2787,19 +2787,19 @@
           "consultado": "2026-12-22"
         },
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 73.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html",
+          "nombre": "Nintendo Switch 2 Kirby y la tierra olvidada + El mundo astral Switch 2 Edition",
+          "consultado": "2026-12-22"
+        },
+        {
           "tienda": "Xtralife",
           "tipo": "nuevo",
           "precio": 74.99,
           "url": "https://www.xtralife.com/producto/kirby-and-the-forgotten-land-switch-2/103684",
           "nombre": "Kirby and the Forgotten Land - Switch 2",
-          "consultado": "2026-12-22"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 74.99,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html",
-          "nombre": "Nintendo Switch 2 Kirby y la tierra olvidada + El mundo astral Switch 2 Edition",
           "consultado": "2026-12-22"
         },
         {
@@ -2917,7 +2917,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 73.99,
+          "precio": 72.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html",
           "nombre": "Nintendo Switch 2 Super Mario Party Jamboree + Jamboree TV Switch 2 Edition",
           "consultado": "2026-12-22"
@@ -2944,8 +2944,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch-2-1336227829",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3438,7 +3438,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 72.99,
+          "precio": 71.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-bros-wonder-nintendo-1619456.html",
           "nombre": "Nintendo Switch 2 Super Mario Bros. Wonder Nintendo",
           "consultado": "2026-12-22"
@@ -3624,7 +3624,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 64.99,
+        "minimo": 66.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-xenoblade-chronicles-definitive-edition-1668357.html"
       },
@@ -3642,7 +3642,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 64.99,
+          "precio": 66.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-xenoblade-chronicles-definitive-edition-1668357.html",
           "nombre": "Nintendo Switch 2 Xenoblade Chronicles: Definitive Edition",
           "consultado": "2026-12-22"
@@ -3686,13 +3686,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 82.6,
-        "ahora": 64.99,
-        "pct": 21,
-        "fecha": "2026-12-18T13:35Z"
       }
     },
     "fisico": true
@@ -3823,7 +3816,11 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A200382824-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2/"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 52.95,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-switch-2-1252633223"
+      },
       "digital": {
         "precio": 64.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-X-Definitive-Edition-Nintendo-Switch-2-Edition-3026104.html",
@@ -3854,6 +3851,15 @@
           "url": "https://www.game.es/xenoblade-chronicles-x-definitive-edition-nsw2-edition-nintendo-switch-2/257621",
           "nombre": "Xenoblade Chronicles X Definitive Edition NSW2 Edition Nintendo Switch 2",
           "consultado": "2026-12-22"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 52.95,
+          "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-switch-2-1252633223",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (50.99 €)",
+          "consultado": "2026-12-22"
         }
       ],
       "digitalOferta": {
@@ -3872,6 +3878,12 @@
           "fecha": "2026-12-16T10:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.9
+        },
+        "usado": {
+          "precio": 50.95,
+          "fecha": "2026-12-15T19:05Z",
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 52.95
         },
         "digital": {
           "precio": 64.99,
@@ -14813,8 +14825,8 @@
           "tipo": "usado",
           "precio": 45,
           "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1336214825",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -21268,7 +21280,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-1336939321"
+        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957"
       },
       "digital": {
         "precio": 22.49,
@@ -21280,7 +21292,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-1336939321",
+          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-22"
@@ -22359,7 +22371,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-resonance-nintendo-switch-2-accion-179667394.html"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 47,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1334368485"
       },
@@ -22388,10 +22400,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
+          "precio": 47,
           "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1334368485",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22938,7 +22950,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 46.9,
+        "minimo": 45.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305"
       },
@@ -22958,10 +22970,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 46.9,
+          "precio": 45.95,
           "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (46.9 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (46.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22982,8 +22994,8 @@
           "maximo": 59.9
         },
         "usado": {
-          "precio": 46.9,
-          "fecha": "2026-12-21T13:02Z",
+          "precio": 45.95,
+          "fecha": "2026-12-22T15:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48
         },
@@ -26519,7 +26531,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html"
       },
       "usado": {
-        "minimo": 32,
+        "minimo": 30,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-1336751586"
       },
@@ -26564,10 +26576,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 32,
+          "precio": 30,
           "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-1336751586",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -26589,8 +26601,8 @@
           "maximo": 46.95
         },
         "usado": {
-          "precio": 32,
-          "fecha": "2026-12-21T12:03Z",
+          "precio": 30,
+          "fecha": "2026-12-22T15:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         },
