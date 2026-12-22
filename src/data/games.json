@@ -15420,7 +15420,6 @@
           "precio": 39.99,
           "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/245485",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
@@ -16910,9 +16909,9 @@
     "nsuid": "70010000098920",
     "precios": {
       "nuevo": {
-        "minimo": 63.3,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html"
+        "minimo": 49.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237"
       },
       "usado": null,
       "digital": {
@@ -16927,7 +16926,6 @@
           "precio": 49.99,
           "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237",
           "nombre": "Disgaea 7 Complete Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
@@ -16953,8 +16951,8 @@
       "actualizado": "2026-12-22",
       "minimos": {
         "nuevo": {
-          "precio": 63.3,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 49.99,
+          "fecha": "2026-12-22T09:20Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 63.3
         },
@@ -16966,11 +16964,11 @@
         }
       },
       "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 55.99,
-        "pct": 20,
-        "fecha": "2026-12-17T14:11Z"
+        "tipo": "nuevo",
+        "antes": 63.3,
+        "ahora": 49.99,
+        "pct": 21,
+        "fecha": "2026-12-22T09:20Z"
       }
     },
     "fisico": true,
