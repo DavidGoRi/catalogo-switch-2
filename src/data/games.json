@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -163,8 +163,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -704,7 +704,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38.45,
+        "minimo": 38.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
       },
@@ -740,10 +740,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38.45,
+          "precio": 38.9,
           "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (38.9 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (38.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1866,7 +1866,7 @@
         "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
       },
       "usado": {
-        "minimo": 49.23,
+        "minimo": 48.45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213"
       },
@@ -1894,10 +1894,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.23,
+          "precio": 48.45,
           "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (48.45 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (48.45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -16974,8 +16974,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 18,
-          "nota": "mediana de 18 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -17976,8 +17976,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1331474848",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -19337,8 +19337,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1336853081",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22952,7 +22952,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 45.95,
+        "minimo": 46.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305"
       },
@@ -22972,10 +22972,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45.95,
+          "precio": 46.9,
           "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (46.9 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (46.9 €)",
           "consultado": "2026-12-22"
         }
       ],
