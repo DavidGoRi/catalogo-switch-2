@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -1464,9 +1464,9 @@
         "url": "https://www.game.es/splatoon-raiders-switch-2/264915"
       },
       "usado": {
-        "minimo": 43,
+        "minimo": 41.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632"
+        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047"
       },
       "digital": {
         "precio": 49.99,
@@ -1508,10 +1508,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 43,
-          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (43 €)",
+          "precio": 41.5,
+          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1690,7 +1690,7 @@
         "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650"
       },
       "usado": {
-        "minimo": 52.97,
+        "minimo": 50.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470"
       },
@@ -1744,10 +1744,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.97,
+          "precio": 50.95,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (50.95 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (50.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1768,8 +1768,8 @@
           "maximo": 69.99
         },
         "usado": {
-          "precio": 52,
-          "fecha": "2026-12-20T14:03Z",
+          "precio": 50.95,
+          "fecha": "2026-12-22T14:02Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 55
         },
@@ -2003,8 +2003,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337137576",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2661,7 +2661,7 @@
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
       "usado": {
-        "minimo": 54.95,
+        "minimo": 54.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
       },
@@ -2690,10 +2690,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 54.95,
+          "precio": 54.98,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (54.95 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3214,8 +3214,8 @@
           "tipo": "usado",
           "precio": 39.9,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3280,7 +3280,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 49.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
       },
@@ -3334,10 +3334,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
+          "precio": 49.9,
           "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (49.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -4089,9 +4089,9 @@
         "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699"
       },
       "usado": {
-        "minimo": 37.5,
+        "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301"
+        "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1337167697"
       },
       "digital": {
         "precio": 34.99,
@@ -4120,10 +4120,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 37.5,
-          "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
+          "precio": 40,
+          "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1337167697",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -4639,9 +4639,9 @@
           "consultado": "2026-12-22"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 55.8,
+          "precio": 55.79,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 HIGH ON LIFE, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -16654,8 +16654,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-1333810281",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -21174,19 +21174,19 @@
           "consultado": "2026-12-22"
         },
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 27.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-quest-for-the-gold-pen-aventura-165065961.html",
+          "nombre": "Nintendo Switch 2 Bluey´s Quest for the Gold Pen",
+          "consultado": "2026-12-22"
+        },
+        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 29.99,
           "url": "https://www.game.es/blueys-quest-for-the-gold-pen-nintendo-switch-2/253068",
           "nombre": "Bluey´s Quest for the Gold Pen Nintendo Switch 2",
-          "consultado": "2026-12-22"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 34.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-quest-for-the-gold-pen-aventura-165065961.html",
-          "nombre": "Nintendo Switch 2 Bluey´s Quest for the Gold Pen",
           "consultado": "2026-12-22"
         },
         {
@@ -23832,7 +23832,7 @@
     "nsuid": "70010000112752",
     "precios": {
       "nuevo": {
-        "minimo": 38.99,
+        "minimo": 19.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-happy-snaps-ed-deluxe-nintendo-switch-2-aventura-175526522.html"
       },
@@ -23846,7 +23846,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 38.99,
+          "precio": 19.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-happy-snaps-ed-deluxe-nintendo-switch-2-aventura-175526522.html",
           "nombre": "Nintendo Switch 2 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
           "consultado": "2026-12-22"
@@ -23864,8 +23864,8 @@
       "actualizado": "2026-12-22",
       "minimos": {
         "nuevo": {
-          "precio": 23.99,
-          "fecha": "2026-12-21T16:03Z",
+          "precio": 19.99,
+          "fecha": "2026-12-22T14:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 41.99
         },
@@ -23913,7 +23913,7 @@
     "nsuid": "70010000130220",
     "precios": {
       "nuevo": {
-        "minimo": 39.99,
+        "minimo": 35.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-tormented-souls-ii-ns2-terror-181192403.html"
       },
@@ -23931,7 +23931,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 39.99,
+          "precio": 35.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-tormented-souls-ii-ns2-terror-181192403.html",
           "nombre": "Nintendo Switch 2 Tormented Souls II (Game Key Card)",
           "consultado": "2026-12-22"
@@ -23958,8 +23958,8 @@
       "actualizado": "2026-12-22",
       "minimos": {
         "nuevo": {
-          "precio": 36.99,
-          "fecha": "2026-12-21T09:14Z",
+          "precio": 35.99,
+          "fecha": "2026-12-22T14:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         },
@@ -25136,15 +25136,11 @@
     "nsuid": "70010000124238",
     "precios": {
       "nuevo": {
-        "minimo": 40.99,
+        "minimo": 37.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html",
@@ -25154,7 +25150,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 40.99,
+          "precio": 37.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html",
           "nombre": "Nintendo Switch 2 Brigandine Abyss. Deluxe Edition (Game Key Card)",
           "consultado": "2026-12-22"
@@ -25165,15 +25161,6 @@
           "precio": 49.99,
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
-          "consultado": "2026-12-22"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -25193,12 +25180,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 39.99,
@@ -26696,8 +26677,8 @@
           "tipo": "usado",
           "precio": 25,
           "url": "https://es.wallapop.com/item/minecraft-para-nintendo-switch-precintado-1336234865",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (25 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-22"
         }
       ],
