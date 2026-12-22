@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -163,8 +163,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -239,7 +239,7 @@
         "url": "https://www.amazon.es/Donkey-Kong-Bananza-Switch-2/dp/B0F2N91DQ8/ref=gamingstoreuk-deals?sr=1-9-967ec381-7c59-47b0-b66a-4be2a4ef940d"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 57,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010"
       },
@@ -301,10 +301,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
+          "precio": 57,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -514,8 +514,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.42,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.41,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -534,9 +534,9 @@
           "consultado": "2026-12-22"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.42,
+          "precio": 59.41,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -941,7 +941,7 @@
         {
           "tienda": "MediaMarkt · vendido por ASD ES",
           "tipo": "nuevo",
-          "precio": 97.68,
+          "precio": 94.01,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-para-nintendo-switch-2-estandar-genero-deportes-deportes-177670056.html",
           "nombre": "Juego Nintendo Switch 2  - Mario Tennis Fever, para Nintendo Switch 2, Estándar, Género Deportes, Deportes",
           "nota": "vendedor externo del marketplace",
@@ -14902,7 +14902,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 50,
+        "minimo": 51,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-switch-2-nuevo-es-1325518926"
       },
@@ -14947,10 +14947,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 50,
+          "precio": 51,
           "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-switch-2-nuevo-es-1325518926",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -15753,9 +15753,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-remake-accion-157423759.html"
       },
       "usado": {
-        "minimo": 33.5,
+        "minimo": 32.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-switch-2-1323377644"
+        "url": "https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2-1337290238"
       },
       "digital": {
         "precio": 45.49,
@@ -15807,10 +15807,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 33.5,
-          "url": "https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-switch-2-1323377644",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (32 €)",
+          "precio": 32.5,
+          "url": "https://es.wallapop.com/item/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2-1337290238",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (32.5 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -15832,8 +15832,8 @@
           "maximo": 64.95
         },
         "usado": {
-          "precio": 33.5,
-          "fecha": "2026-12-20T15:02Z",
+          "precio": 32.5,
+          "fecha": "2026-12-22T18:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 40
         },
@@ -16557,8 +16557,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -16973,8 +16973,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-22"
         }
       ],
