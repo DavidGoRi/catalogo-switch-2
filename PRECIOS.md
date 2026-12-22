@@ -2,9 +2,9 @@
 
 Última consulta: 2026-12-22. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **183** de 360
+- Con precio nuevo: **184** de 361
 - Con precio usado: **100**
-- Con precio digital (eShop): **337**
+- Con precio digital (eShop): **338**
 - Sin ningún precio: **20**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
@@ -18,11 +18,11 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 310 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 138 |
+| GAME | ok | 310 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 139 |
 | El Corte Inglés | ok | 247 fichas de Switch 2 en el sitemap; 116 fichas consultadas | 116 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
-| eShop Nintendo | ok | 821 fichas de Switch 2 en el catálogo de Nintendo España | 337 |
+| eShop Nintendo | ok | 822 fichas de Switch 2 en el catálogo de Nintendo España | 338 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 100 |
 
@@ -1284,6 +1284,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A202026621-stardew-valley-nintendo-switch-2/
 - Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-stardew-valley-1672222.html
 - ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Stardew-Valley-Nintendo-Switch-2-Edition-3044087.html
+
+### STARDUST: Wish of Witch
+- ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/stardust-wish-of-witch-nintendo-switch-2/269114
+- ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/STARDUST-Wish-of-Witch-3251334.html
 
 ### Starsand Island
 - ⭐ Digital — eShop — 27,92 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Starsand-Island-3173808.html

@@ -27745,5 +27745,74 @@
         }
       }
     }
+  },
+  {
+    "id": "stardust-wish-of-witch",
+    "titulo": "STARDUST: Wish of Witch",
+    "tipo": "Juego de Switch 2",
+    "multiplataforma": true,
+    "generos": [
+      "Aventura",
+      "Estrategia",
+      "Rol"
+    ],
+    "descripcion": "Versión para Nintendo Switch 2 publicada por Silver Lining Interactive. Género: aventura, estrategia, rol. Clasificación PEGI 12. Tiene edición física en tiendas españolas.",
+    "desarrollador": "",
+    "editor": "Silver Lining Interactive",
+    "fechaLanzamiento": "2026-12-14",
+    "estado": "Disponible",
+    "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dqdcfwlxm91vpzq75xx5",
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cexythjdhazrmzluw5nz"
+    ],
+    "nsuid": "70010000137960",
+    "fisico": true,
+    "precios": {
+      "nuevo": {
+        "minimo": 49.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/stardust-wish-of-witch-nintendo-switch-2/269114"
+      },
+      "usado": null,
+      "digital": {
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/STARDUST-Wish-of-Witch-3251334.html",
+        "precioNormal": 24.99
+      },
+      "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/stardust-wish-of-witch-nintendo-switch-2/269114",
+          "nombre": "STARDUST Wish of Witch Nintendo Switch 2",
+          "consultado": "2026-12-22"
+        }
+      ],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/STARDUST-Wish-of-Witch-3251334.html",
+        "precioNormal": 24.99,
+        "nombre": "STARDUST: Wish of Witch",
+        "consultado": "2026-12-22"
+      },
+      "actualizado": "2026-12-22",
+      "minimos": {
+        "nuevo": {
+          "precio": 49.99,
+          "fecha": "2026-12-22T16:41Z",
+          "desde": "2026-12-22T16:41Z",
+          "maximo": 49.99
+        },
+        "digital": {
+          "precio": 19.99,
+          "fecha": "2026-12-22T16:41Z",
+          "desde": "2026-12-22T16:41Z",
+          "maximo": 19.99
+        }
+      }
+    }
   }
 ]
