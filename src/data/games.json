@@ -131,6 +131,15 @@
           "precio": 79.99,
           "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
           "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-22"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 79.99,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -1958,7 +1967,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337055848"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337137576"
       },
       "digital": {
         "precio": 59.99,
@@ -1993,7 +2002,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337055848",
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337137576",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
@@ -2935,8 +2944,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch-2-1336227829",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3011,7 +3020,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-pal-1336815031"
       },
       "digital": {
         "precio": 69.99,
@@ -3047,7 +3056,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-pal-1336815031",
           "anuncios": 19,
           "nota": "mediana de 19 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
@@ -3620,9 +3629,9 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-xenoblade-chronicles-definitive-edition-1668357.html"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1337029653"
+        "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1333091054"
       },
       "digital": {
         "precio": 69.99,
@@ -3641,10 +3650,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
-          "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1337029653",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (45 €)",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1333091054",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -14804,8 +14813,8 @@
           "tipo": "usado",
           "precio": 45,
           "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1336214825",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -16101,9 +16110,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1334066810"
       },
       "digital": {
         "precio": 39.99,
@@ -16131,10 +16140,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.45,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (59.9 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1334066810",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22929,7 +22938,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 46.9,
+        "minimo": 47.43,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305"
       },
@@ -22949,10 +22958,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 46.9,
+          "precio": 47.43,
           "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-switch-2-1323967305",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (46.9 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (46.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -25332,7 +25341,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 48.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
+      },
       "digital": {
         "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
@@ -25362,6 +25375,15 @@
           "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
           "nombre": "Octopath Traveler Nintendo Switch 2",
           "consultado": "2026-12-22"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 48.5,
+          "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
+          "consultado": "2026-12-22"
         }
       ],
       "digitalOferta": {
@@ -25380,6 +25402,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.99
+        },
+        "usado": {
+          "precio": 48.5,
+          "fecha": "2026-12-16T11:03Z",
+          "desde": "2026-12-16T11:03Z",
+          "maximo": 50
         },
         "digital": {
           "precio": 35.99,
