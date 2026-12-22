@@ -230,9 +230,9 @@
         "url": "https://www.amazon.es/Donkey-Kong-Bananza-Switch-2/dp/B0F2N91DQ8/ref=gamingstoreuk-deals?sr=1-9-967ec381-7c59-47b0-b66a-4be2a4ef940d"
       },
       "usado": {
-        "minimo": 59,
+        "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-precintado-1326356653"
+        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010"
       },
       "digital": {
         "precio": 69.99,
@@ -292,10 +292,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 59,
-          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-precintado-1326356653",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (59 €)",
+          "precio": 55,
+          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -505,8 +505,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.44,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 59.43,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html"
       },
       "usado": null,
@@ -525,9 +525,9 @@
           "consultado": "2026-12-22"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 59.44,
+          "precio": 59.43,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-survival-kids-aventura-162755079.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SURVIVAL KIDS (GAME KEY CARD), Aventura",
           "nota": "vendedor externo del marketplace",
@@ -1012,9 +1012,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 69,
+        "minimo": 64.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124"
       },
       "digital": {
         "precio": 69.99,
@@ -1066,10 +1066,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 69,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
+          "precio": 64.5,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1612,8 +1612,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1681,9 +1681,9 @@
         "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650"
       },
       "usado": {
-        "minimo": 54.99,
+        "minimo": 52.97,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312"
+        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470"
       },
       "digital": {
         "precio": 69.99,
@@ -1735,10 +1735,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 54.99,
-          "url": "https://es.wallapop.com/item/precintado-fire-emblem-fortune-s-weave-switch-2-1330126312",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (54.99 €)",
+          "precio": 52.97,
+          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (50.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1857,9 +1857,9 @@
         "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
       },
       "usado": {
-        "minimo": 48.45,
+        "minimo": 47.73,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213"
+        "url": "https://es.wallapop.com/item/switch-2-nintendo-switch-sports-resort-14958-1313306373"
       },
       "digital": {
         "precio": 49.99,
@@ -1885,10 +1885,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 48.45,
-          "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (48.45 €)",
+          "precio": 47.73,
+          "url": "https://es.wallapop.com/item/switch-2-nintendo-switch-sports-resort-14958-1313306373",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (47 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2652,7 +2652,7 @@
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
       "usado": {
-        "minimo": 59.97,
+        "minimo": 54.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
       },
@@ -2681,10 +2681,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 59.97,
+          "precio": 54.95,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (54.95 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2706,8 +2706,8 @@
           "maximo": 69.99
         },
         "usado": {
-          "precio": 58.49,
-          "fecha": "2026-12-16T19:04Z",
+          "precio": 54.95,
+          "fecha": "2026-12-22T12:03Z",
           "desde": "2026-12-16T19:04Z",
           "maximo": 61
         },
@@ -3009,7 +3009,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 41,
+        "minimo": 40,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819"
       },
@@ -3046,10 +3046,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 41,
+          "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
-          "anuncios": 20,
-          "nota": "mediana de 20 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -14765,9 +14765,9 @@
         "url": "https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622"
       },
       "usado": {
-        "minimo": 44.99,
+        "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1138376577"
+        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1336214825"
       },
       "digital": {
         "precio": 27.99,
@@ -14802,10 +14802,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 44.99,
-          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1138376577",
+          "precio": 45,
+          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1336214825",
           "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (44.99 €)",
+          "nota": "mediana de 15 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -15139,8 +15139,8 @@
           "tipo": "usado",
           "precio": 25,
           "url": "https://es.wallapop.com/item/yakuza-0-director-s-cut-nintendo-switch-2-1262550282",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (25 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -16101,9 +16101,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 57.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
       },
       "digital": {
         "precio": 39.99,
@@ -16131,10 +16131,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-switch-2-precintado-1335681776",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "precio": 57.45,
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -19122,9 +19122,9 @@
           "consultado": "2026-12-22"
         },
         {
-          "tienda": "MediaMarkt · vendido por M24",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 51.22,
+          "precio": 51.21,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 REANIMAL, Terror",
           "nota": "vendedor externo del marketplace",
@@ -26962,9 +26962,9 @@
           "consultado": "2026-12-22"
         },
         {
-          "tienda": "MediaMarkt · vendido por Todoconsolas",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 36.22,
+          "precio": 40.2,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-lego-harry-potter-collection-ns2-accion-185199553.html",
           "nombre": "Juego Nintendo Switch 2  - LEGO Harry Potter Collection NS2, Acción",
           "nota": "vendedor externo del marketplace",
