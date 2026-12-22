@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-22"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-22"
         },
         {
@@ -239,7 +239,7 @@
         "url": "https://www.amazon.es/Donkey-Kong-Bananza-Switch-2/dp/B0F2N91DQ8/ref=gamingstoreuk-deals?sr=1-9-967ec381-7c59-47b0-b66a-4be2a4ef940d"
       },
       "usado": {
-        "minimo": 57,
+        "minimo": 55,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010"
       },
@@ -301,10 +301,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57,
+          "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1336918010",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -905,9 +905,9 @@
         "url": "https://www.game.es/mario-tennis-fever-nintendo-switch-2/251057"
       },
       "usado": {
-        "minimo": 49.98,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1323252982"
+        "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585"
       },
       "digital": {
         "precio": 69.99,
@@ -950,10 +950,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.98,
-          "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1323252982",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1334297585",
           "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (49.95 €)",
+          "nota": "mediana de 12 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1021,9 +1021,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 69,
+        "minimo": 64.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124"
       },
       "digital": {
         "precio": 69.99,
@@ -1075,10 +1075,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 69,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
+          "precio": 64.5,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1337086124",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1190,9 +1190,9 @@
         "url": "https://www.game.es/yoshi-and-the-mysterious-book-switch-2/263747"
       },
       "usado": {
-        "minimo": 52.45,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-nuevo-1334920017"
+        "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-1336519413"
       },
       "digital": {
         "precio": 59.99,
@@ -1227,10 +1227,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.45,
-          "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-nuevo-1334920017",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (54.9 €)",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/yoshi-and-the-mysterious-book-switch-2-1336519413",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1348,9 +1348,9 @@
         "url": "https://www.game.es/star-fox-switch-2/263748"
       },
       "usado": {
-        "minimo": 47.99,
+        "minimo": 48,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/star-fox-nintendo-switch-2-1278095376"
+        "url": "https://es.wallapop.com/item/star-fox-2-nintendo-switch-precintado-pal-esp-1275716883"
       },
       "digital": {
         "precio": 49.99,
@@ -1400,10 +1400,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 47.99,
-          "url": "https://es.wallapop.com/item/star-fox-nintendo-switch-2-1278095376",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (47.99 €)",
+          "precio": 48,
+          "url": "https://es.wallapop.com/item/star-fox-2-nintendo-switch-precintado-pal-esp-1275716883",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (48 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1621,8 +1621,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -1965,9 +1965,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
       },
       "usado": {
-        "minimo": 52,
+        "minimo": 54.98,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630"
       },
       "digital": {
         "precio": 59.99,
@@ -2001,10 +2001,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1334930965",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (52 €)",
+          "precio": 54.98,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -2661,7 +2661,7 @@
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
       "usado": {
-        "minimo": 54.95,
+        "minimo": 59.97,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
       },
@@ -2690,10 +2690,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 54.95,
+          "precio": 59.97,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (54.95 €)",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (54.95 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3020,7 +3020,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-pal-1336815031"
       },
       "digital": {
         "precio": 69.99,
@@ -3056,7 +3056,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1335467819",
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-pal-1336815031",
           "anuncios": 19,
           "nota": "mediana de 19 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-22"
@@ -3214,8 +3214,8 @@
           "tipo": "usado",
           "precio": 39.9,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -3280,7 +3280,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 49.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
       },
@@ -3334,10 +3334,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
+          "precio": 49.9,
           "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (49.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -15025,7 +15025,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-split-fiction-ns2-aventura-185199564.html"
       },
       "usado": {
-        "minimo": 40,
+        "minimo": 41.99,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-1334814186"
       },
@@ -15053,10 +15053,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 40,
+          "precio": 41.99,
           "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-1334814186",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (41.99 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (41.99 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -15080,7 +15080,7 @@
           "precio": 38,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 41.5
+          "maximo": 41.99
         },
         "digital": {
           "precio": 49.99,
@@ -16123,7 +16123,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 59.9,
+        "minimo": 57.45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
       },
@@ -16153,10 +16153,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 59.9,
+          "precio": 57.45,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (59.9 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -16974,8 +16974,8 @@
           "tipo": "usado",
           "precio": 20,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-switch-2-1334888716",
-          "anuncios": 18,
-          "nota": "mediana de 18 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (20 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22209,9 +22209,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragons-dogma-2-dark-arisen-ns2-accion-181190122.html"
       },
       "usado": {
-        "minimo": 49,
+        "minimo": 47,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragons-dogma-2-dark-arisen-switch-2-nuevo-1336984013"
+        "url": "https://es.wallapop.com/item/dragon-s-dogma-ii-dark-arisen-switch-2-nuevo-es-1335914350"
       },
       "digital": {
         "precio": 39.99,
@@ -22240,10 +22240,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49,
-          "url": "https://es.wallapop.com/item/dragons-dogma-2-dark-arisen-switch-2-nuevo-1336984013",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (49 €)",
+          "precio": 47,
+          "url": "https://es.wallapop.com/item/dragon-s-dogma-ii-dark-arisen-switch-2-nuevo-es-1335914350",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -22265,8 +22265,8 @@
           "maximo": 66.32
         },
         "usado": {
-          "precio": 47.45,
-          "fecha": "2026-12-18T16:03Z",
+          "precio": 47,
+          "fecha": "2026-12-22T20:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.95
         },
@@ -22373,7 +22373,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-resonance-nintendo-switch-2-accion-179667394.html"
       },
       "usado": {
-        "minimo": 47,
+        "minimo": 45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1334368485"
       },
@@ -22402,10 +22402,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 47,
+          "precio": 45,
           "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1334368485",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-22"
         }
       ],
@@ -23694,7 +23694,7 @@
         "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
       },
       "usado": {
-        "minimo": 39.98,
+        "minimo": 39.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/ea-sports-fc-27-nintendo-switch-2-precintado-1336651034"
       },
@@ -23714,10 +23714,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.98,
+          "precio": 39.95,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-nintendo-switch-2-precintado-1336651034",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (39.95 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (39.95 €)",
           "consultado": "2026-12-22"
         }
       ],
