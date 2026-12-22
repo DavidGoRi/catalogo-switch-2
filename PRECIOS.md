@@ -1303,7 +1303,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Stellar-Blade-Complete-Edition-3183514.html
 
 ### Storm Lancers – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 9,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html
+- ⭐ Digital — eShop — 2,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html
 
 ### Story of Seasons: Grand Bazaar – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 34,90 € — https://www.elcorteingles.es/videojuegos/A200045457-story-of-seasons-grand-bazaar-nintendo-switch-2/

@@ -6117,26 +6117,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 9.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html"
+        "precio": 2.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html",
+        "precioNormal": 9.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 9.99,
+        "precio": 2.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html",
+        "precioNormal": 9.99,
         "nombre": "Storm Lancers – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-22"
       },
       "actualizado": "2026-12-22",
       "minimos": {
         "digital": {
-          "precio": 9.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 2.99,
+          "fecha": "2026-12-22T08:19Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 9.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 9.99,
+        "ahora": 2.99,
+        "pct": 70,
+        "fecha": "2026-12-22T08:19Z"
       }
     },
     "fisico": false
