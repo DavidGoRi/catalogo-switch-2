@@ -2,9 +2,9 @@
 
 Última consulta: 2026-12-23. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **184** de 361
+- Con precio nuevo: **185** de 362
 - Con precio usado: **102**
-- Con precio digital (eShop): **338**
+- Con precio digital (eShop): **339**
 - Sin ningún precio: **20**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
@@ -19,12 +19,12 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 307 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 138 |
-| El Corte Inglés | ok | 247 fichas de Switch 2 en el sitemap; 116 fichas consultadas | 116 |
+| El Corte Inglés | ok | 249 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
-| eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 338 |
+| eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 339 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 102 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
 
 ## Enlaces por juego
 
@@ -631,6 +631,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200805235-indiana-jones-y-el-gran-circulo-nintendo-switch-2/
 - ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1336853081 (mediana de 8 anuncios; enlace al más cercano (65 €))
 - ⭐ Digital — eShop — 55,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Indiana-Jones-y-el-Gran-Circulo--3016547.html
+
+### Injustice 3
+- ⭐ Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A204233902-injustice-3-edicion-estandar-nintendo-switch-2/
+- ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Injustice-3-3264283.html
 
 ### inKONBINI: One Store. Many Stories
 - ⭐ ⚠️ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-inkonbini-one-store-many-stories-1678605.html

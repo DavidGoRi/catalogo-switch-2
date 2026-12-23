@@ -28017,5 +28017,70 @@
         }
       }
     }
+  },
+  {
+    "id": "injustice-3",
+    "titulo": "Injustice 3",
+    "tipo": "Juego de Switch 2",
+    "multiplataforma": true,
+    "generos": [
+      "Lucha"
+    ],
+    "descripcion": "Versión para Nintendo Switch 2 publicada por WB Games. Género: lucha. Clasificación PEGI 16 Provisional. Tiene edición física en tiendas españolas.",
+    "desarrollador": "",
+    "editor": "WB Games",
+    "fechaLanzamiento": "2027-04-27",
+    "estado": "Próximamente",
+    "portada": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/em1gsnxoc0u3b7xb7pjw",
+    "capturas": [
+      "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/yk4nozumgugiakfc53kt"
+    ],
+    "nsuid": "70010000114586",
+    "fisico": true,
+    "precios": {
+      "nuevo": {
+        "minimo": 79.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204233902-injustice-3-edicion-estandar-nintendo-switch-2/"
+      },
+      "usado": null,
+      "digital": {
+        "precio": 79.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Injustice-3-3264283.html"
+      },
+      "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 79.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204233902-injustice-3-edicion-estandar-nintendo-switch-2/",
+          "nombre": "Injustice 3 Edición Estándar Nintendo Switch 2",
+          "consultado": "2026-12-23"
+        }
+      ],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 79.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Injustice-3-3264283.html",
+        "nombre": "Injustice™ 3",
+        "consultado": "2026-12-23"
+      },
+      "actualizado": "2026-12-23",
+      "minimos": {
+        "nuevo": {
+          "precio": 79.9,
+          "fecha": "2026-12-23T01:59Z",
+          "desde": "2026-12-23T01:59Z",
+          "maximo": 79.9
+        },
+        "digital": {
+          "precio": 79.99,
+          "fecha": "2026-12-23T01:59Z",
+          "desde": "2026-12-23T01:59Z",
+          "maximo": 79.99
+        }
+      }
+    }
   }
 ]
