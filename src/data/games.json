@@ -5034,8 +5034,9 @@
         "url": "https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html"
+        "precio": 17.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html",
+        "precioNormal": 29.99
       },
       "ofertas": [
         {
@@ -5092,8 +5093,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 17.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html",
+        "precioNormal": 29.99,
         "nombre": "Hades II – Nintendo Switch 2 Edition",
         "consultado": "2026-12-23"
       },
@@ -5112,11 +5114,18 @@
           "maximo": 40
         },
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 17.99,
+          "fecha": "2026-12-23T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 17.99,
+        "pct": 40,
+        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": true
@@ -5682,26 +5691,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 4.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html"
+        "precio": 3.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html",
+        "precioNormal": 4.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 4.99,
+        "precio": 3.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html",
+        "precioNormal": 4.99,
         "nombre": "Brotato - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 4.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 3.49,
+          "fecha": "2026-12-23T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 4.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 4.99,
+        "ahora": 3.49,
+        "pct": 30,
+        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false
@@ -7718,8 +7736,9 @@
         "url": "https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-2-1304716551"
       },
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html"
+        "precio": 10.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html",
+        "precioNormal": 14.99
       },
       "ofertas": [
         {
@@ -7735,8 +7754,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 10.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html",
+        "precioNormal": 14.99,
         "nombre": "Minishoot' Adventures – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
@@ -7749,11 +7769,18 @@
           "maximo": 95
         },
         "digital": {
-          "precio": 14.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 10.49,
+          "fecha": "2026-12-23T14:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 14.99,
+        "ahora": 10.49,
+        "pct": 30,
+        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false
@@ -13658,26 +13685,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 4.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html"
+        "precio": 3.49,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html",
+        "precioNormal": 4.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 4.99,
+        "precio": 3.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html",
+        "precioNormal": 4.99,
         "nombre": "Minami Lane - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 4.99,
-          "fecha": "2026-12-16T14:14Z",
+          "precio": 3.49,
+          "fecha": "2026-12-23T14:05Z",
           "desde": "2026-12-16T14:14Z",
           "maximo": 4.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 4.99,
+        "ahora": 3.49,
+        "pct": 30,
+        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false

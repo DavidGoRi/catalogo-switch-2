@@ -172,7 +172,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Sin precios encontrados
 
 ### Brotato – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 4,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html
+- ⭐ Digital — eShop — 3,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html
 
 ### Bubble Bobble 4 Friends: The Baron is Back! – Nintendo Switch 2 Edition + Stardrop Mountain
 - ⭐ Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-bubble-bobble-4-friends-the-baron-is-back-stardrop-mountain-1677102.html
@@ -536,7 +536,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 44,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-hades-2-aventura-162755155.html
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200067439-hades-ii-nintendo-switch-2-edition/
 - ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855 (mediana de 7 anuncios; enlace al más cercano (40 €))
-- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html
+- ⭐ Digital — eShop — 17,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html
 
 ### Harvest Moon: Echoes of Teradea – Nintendo Switch 2 Edition
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200952068-harvest-moon-echoes-of-teradea-nintendo-switch-2/
@@ -825,7 +825,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 16,39 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Mina-the-Hollower-Nintendo-Switch-2-Edition-3106244.html
 
 ### Minami Lane – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 4,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html
+- ⭐ Digital — eShop — 3,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html
 
 ### Minecraft
 - ⭐ Nuevo — MediaMarkt — 28,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
@@ -843,7 +843,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Minishoot' Adventures – Nintendo Switch 2 Edition
 - ⭐ Usado — Wallapop — 95,00 € — https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-2-1304716551 (mediana de 3 anuncios; enlace al más cercano (95 €))
-- ⭐ Digital — eShop — 14,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html
+- ⭐ Digital — eShop — 10,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html
 
 ### MIO: Memories in Orbit
 - ⭐ Nuevo — MediaMarkt — 47,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mio-memories-in-orbit-ns2-accion-181192392.html
