@@ -15674,7 +15674,7 @@
         },
         "usado": {
           "precio": 35,
-          "fecha": "2026-12-23T21:48Z",
+          "fecha": "2026-12-23T22:09Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.9
         },
@@ -16428,7 +16428,7 @@
       "usado": {
         "minimo": 39.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1336609655"
+        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010"
       },
       "digital": {
         "precio": 34.99,
@@ -16500,7 +16500,7 @@
           "precio": 36,
           "fecha": "2026-12-20T17:03Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 40
+          "maximo": 39.99
         },
         "digital": {
           "precio": 34.99,
@@ -27515,15 +27515,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
-          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-23"
-        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
