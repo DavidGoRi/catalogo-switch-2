@@ -163,8 +163,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -598,7 +598,7 @@
         "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054"
       },
       "usado": {
-        "minimo": 59,
+        "minimo": 46,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192"
       },
@@ -627,10 +627,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 59,
+          "precio": 46,
           "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (46 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (46 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -16426,7 +16426,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
       },
       "usado": {
-        "minimo": 40,
+        "minimo": 39.99,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1336609655"
       },
@@ -16472,10 +16472,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 40,
-          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1336609655",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (40 €)",
+          "precio": 39.99,
+          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -27515,6 +27515,15 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
       },
       "ofertas": [
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/monster-hunter-wilds-deluxe-edition-nintendo-switch-2/269115",
+          "nombre": "Monster Hunter Wilds Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-23"
+        },
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
