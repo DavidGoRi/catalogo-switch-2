@@ -1043,17 +1043,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-23"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-23"
         },
         {
@@ -1580,9 +1580,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 44.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/orbitals-nintendo-switch-2/270639"
+        "minimo": 47.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-orbitals-ns2-aventura-179667326.html"
       },
       "usado": {
         "minimo": 40,
@@ -1600,6 +1600,7 @@
           "precio": 44.99,
           "url": "https://www.game.es/orbitals-nintendo-switch-2/270639",
           "nombre": "Orbitals Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-23"
         },
         {
@@ -1650,7 +1651,7 @@
           "precio": 44.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 44.99
+          "maximo": 47.99
         },
         "usado": {
           "precio": 39.99,
