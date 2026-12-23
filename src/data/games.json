@@ -23057,7 +23057,7 @@
     "nsuid": "70010000123389",
     "precios": {
       "nuevo": {
-        "minimo": 59.9,
+        "minimo": 44.9,
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
@@ -23074,7 +23074,7 @@
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
-          "precio": 59.9,
+          "precio": 44.9,
           "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/",
           "nombre": "Stellar Blade Complete Edition Nintendo Switch 2",
           "consultado": "2026-12-23"
@@ -23100,8 +23100,8 @@
       "actualizado": "2026-12-23",
       "minimos": {
         "nuevo": {
-          "precio": 59.9,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 44.9,
+          "fecha": "2026-12-23T08:32Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.9
         },
@@ -23117,6 +23117,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 59.9,
+        "ahora": 44.9,
+        "pct": 25,
+        "fecha": "2026-12-23T08:32Z"
       }
     },
     "fisico": true,
