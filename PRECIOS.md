@@ -2,8 +2,8 @@
 
 Última consulta: 2026-12-23. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **186** de 362
-- Con precio usado: **101**
+- Con precio nuevo: **185** de 362
+- Con precio usado: **103**
 - Con precio digital (eShop): **339**
 - Sin ningún precio: **19**
 
@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 307 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 138 |
 | El Corte Inglés | ok | 249 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 482 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 172 |
+| MediaMarkt | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 171 |
 | eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 339 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 101 |
+| Wallapop | ok | 331 búsquedas | 103 |
 
 ## Enlaces por juego
 
@@ -251,6 +251,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — Xtralife — 39,95 € — https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622
 - Nuevo — MediaMarkt — 49,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-cyberpunk-2077-ultimate-edition-accion-154057942.html
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A55510828-cyberpunk-2077-ultimate-edition-nintendo-switch-2/
+- Nuevo — MediaMarkt — 66,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-cyberpunk-2077-ultimate-edition-accion-154057942.html
 - ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461 (mediana de 11 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html
 
@@ -365,7 +366,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200048339-dragon-ball-sparking-zero-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/dragon-ball-sparking-zero-nintendo-switch-2/249459
 - Nuevo — GAME — 44,99 € — https://www.game.es/dragon-ball-sparking-zero-nintendo-switch-2/258166
-- ⭐ Usado — Wallapop — 38,00 € — https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-esp-1330139412 (mediana de 10 anuncios; enlace al más cercano (37 €))
+- Nuevo — MediaMarkt — 48,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html
+- ⭐ Usado — Wallapop — 39,50 € — https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010 (mediana de 12 anuncios; enlace al más cercano (39.99 €))
 - ⭐ Digital — eShop — 34,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html
 
 ### DRAGON QUEST I & II HD-2D Remake
@@ -479,7 +481,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### FINAL FANTASY VII REMAKE INTERGRADE
 - ⭐ Nuevo — GAME — 24,99 € — https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819
-- ⭐ Usado — Wallapop — 29,95 € — https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-nuevo-1333610526 (mediana de 14 anuncios; enlace al más cercano (29.9 €))
+- ⭐ Usado — Wallapop — 29,90 € — https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-nuevo-1333610526 (mediana de 13 anuncios; enlace al más cercano (29.9 €))
 - ⭐ Digital — eShop — 9,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html
 
 ### Fire Emblem: Fortune's Weave

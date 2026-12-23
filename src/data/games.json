@@ -1435,7 +1435,7 @@
         },
         "usado": {
           "precio": 42.5,
-          "fecha": "2026-12-23T11:03Z",
+          "fecha": "2026-12-23T11:10Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 53
         },
@@ -14715,7 +14715,7 @@
         "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819"
       },
       "usado": {
-        "minimo": 29.95,
+        "minimo": 29.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-nuevo-1333610526"
       },
@@ -14736,10 +14736,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.95,
+          "precio": 29.9,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-nuevo-1333610526",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (29.9 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (29.9 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -16432,9 +16432,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
       },
       "usado": {
-        "minimo": 38,
+        "minimo": 39.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-esp-1330139412"
+        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010"
       },
       "digital": {
         "precio": 34.99,
@@ -16478,10 +16478,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38,
-          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-esp-1330139412",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (37 €)",
+          "precio": 39.5,
+          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -17660,7 +17660,7 @@
         },
         "usado": {
           "precio": 20.99,
-          "fecha": "2026-12-23T11:03Z",
+          "fecha": "2026-12-23T11:10Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39
         },
