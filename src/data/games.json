@@ -1051,8 +1051,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
           "consultado": "2026-12-23"
         },
         {
@@ -1349,9 +1349,9 @@
         "url": "https://www.game.es/star-fox-switch-2/263748"
       },
       "usado": {
-        "minimo": 47.99,
+        "minimo": 44,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/star-fox-nintendo-switch-2-1278095376"
+        "url": "https://es.wallapop.com/item/star-fox-para-nintendo-switch-2-1334651935"
       },
       "digital": {
         "precio": 49.99,
@@ -1402,10 +1402,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 47.99,
-          "url": "https://es.wallapop.com/item/star-fox-nintendo-switch-2-1278095376",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (47.99 €)",
+          "precio": 44,
+          "url": "https://es.wallapop.com/item/star-fox-para-nintendo-switch-2-1334651935",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -1426,8 +1426,8 @@
           "maximo": 49.99
         },
         "usado": {
-          "precio": 45,
-          "fecha": "2026-12-18T13:13Z",
+          "precio": 44,
+          "fecha": "2026-12-23T07:40Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 53
         },
@@ -1872,7 +1872,7 @@
         "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
       },
       "usado": {
-        "minimo": 48.45,
+        "minimo": 49.23,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213"
       },
@@ -1900,10 +1900,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 48.45,
+          "precio": 49.23,
           "url": "https://es.wallapop.com/item/nuevo-nintendo-switch-sports-resort-sw2-1335070213",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (48.45 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (48.45 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -2903,7 +2903,7 @@
       "usado": {
         "minimo": 54.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1336069812"
+        "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1330150437"
       },
       "digital": {
         "precio": 79.99,
@@ -2959,7 +2959,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 54.99,
-          "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1336069812",
+          "url": "https://es.wallapop.com/item/precintado-super-mario-party-jamboree-switch-2-1330150437",
           "anuncios": 11,
           "nota": "mediana de 11 anuncios; enlace al más cercano (54.99 €)",
           "consultado": "2026-12-23"
@@ -3148,7 +3148,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 39.95,
+        "minimo": 39.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281"
       },
@@ -3231,10 +3231,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.95,
+          "precio": 39.9,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -16175,7 +16175,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 59.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
       },
@@ -16206,10 +16206,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 57.45,
+          "precio": 59.9,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (59.9 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -18042,8 +18042,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1330244928",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-23"
         }
       ],
@@ -19492,7 +19492,7 @@
       "usado": {
         "minimo": 35,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-ps5-1326699148"
+        "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-switch-2-1333451444"
       },
       "digital": {
         "precio": 8.99,
@@ -19530,7 +19530,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 35,
-          "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-ps5-1326699148",
+          "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-switch-2-1333451444",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-23"
