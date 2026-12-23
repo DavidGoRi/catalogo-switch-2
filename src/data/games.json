@@ -1043,17 +1043,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-23"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-23"
         },
         {
@@ -13712,10 +13712,30 @@
     "precios": {
       "nuevo": null,
       "usado": null,
-      "digital": null,
+      "digital": {
+        "precio": 24.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lake-Nintendo-Switch-2-Edition-3266098.html",
+        "precioMejora": 4.99
+      },
       "ofertas": [],
+      "digitalOferta": {
+        "tienda": "eShop Nintendo",
+        "tipo": "digital",
+        "precio": 24.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lake-Nintendo-Switch-2-Edition-3266098.html",
+        "precioMejora": 4.99,
+        "nombre": "Lake – Nintendo Switch™ 2 Edition",
+        "consultado": "2026-12-23"
+      },
       "actualizado": "2026-12-23",
-      "minimos": {}
+      "minimos": {
+        "digital": {
+          "precio": 24.99,
+          "fecha": "2026-12-23T10:33Z",
+          "desde": "2026-12-23T10:33Z",
+          "maximo": 24.99
+        }
+      }
     },
     "fisico": false
   },

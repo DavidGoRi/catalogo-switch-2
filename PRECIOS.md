@@ -4,8 +4,8 @@
 
 - Con precio nuevo: **185** de 362
 - Con precio usado: **102**
-- Con precio digital (eShop): **338**
-- Sin ningún precio: **20**
+- Con precio digital (eShop): **339**
+- Sin ningún precio: **19**
 
 ⭐ = precio elegido como mejor en su categoría. ⚠️ = precio sin verificar (añadido a mano), no actualizado en la última consulta (la tienda falló) o de una fecha anterior.
 En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razonables; el enlace lleva al anuncio más cercano a esa mediana.
@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 307 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 138 |
 | El Corte Inglés | ok | 249 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 482 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 171 |
-| eShop Nintendo | ok | 823 fichas de Switch 2 en el catálogo de Nintendo España | 338 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
+| eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 339 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 102 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
 
 ## Enlaces por juego
 
@@ -688,7 +688,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 8,05 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html (pack de mejora: 3,99 €)
 
 ### Lake – Nintendo Switch 2 Edition
-- Sin precios encontrados
+- ⭐ Digital — eShop — 24,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lake-Nintendo-Switch-2-Edition-3266098.html (pack de mejora: 4,99 €)
 
 ### Layers of Fear: The Final Masterpiece Edition
 - ⭐ Nuevo — MediaMarkt — 55,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-layers-of-fear-the-final-masterpiece-edition-ns2-aventura-175438264.html
@@ -1030,8 +1030,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Pokémon Pokopia
 - ⭐ Nuevo — MediaMarkt — 69,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html
-- Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592
 - Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-switch-2/259562
+- Nuevo — GAME — 69,99 € — https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200269741-pokemon-pokopia-nintendo-switch-2-gkc/
 - Nuevo — MediaMarkt · vendido por ShopInpex — 82,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-ns2-accion-169671351.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por ASD ES — 110,39 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-para-nintendo-switch-2-estandar-genero-aventura-simulaciones-177670058.html (vendedor externo del marketplace)
