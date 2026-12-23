@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 307 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 137 |
 | El Corte Inglés | ok | 249 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 171 |
+| MediaMarkt | ok | 482 fichas de Switch 2 en el sitemap; 284 fichas consultadas | 171 |
 | eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 339 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 100 |
+| Wallapop | ok | 331 búsquedas | 100 |
 
 ## Enlaces por juego
 
@@ -628,7 +628,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Indiana Jones y el Gran Círculo
 - ⭐ Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200805235-indiana-jones-y-el-gran-circulo-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1336853081 (mediana de 8 anuncios; enlace al más cercano (65 €))
+- ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1336853081 (mediana de 9 anuncios; enlace al más cercano (65 €))
 - ⭐ Digital — eShop — 55,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Indiana-Jones-y-el-Gran-Circulo--3016547.html
 
 ### Injustice 3
@@ -1455,7 +1455,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - ⭐ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337055848 (mediana de 12 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337434148 (mediana de 14 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
