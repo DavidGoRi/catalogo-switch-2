@@ -21,7 +21,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 307 fichas de Switch 2 en el sitemap; 150 fichas consultadas | 138 |
 | El Corte Inglés | ok | 247 fichas de Switch 2 en el sitemap; 116 fichas consultadas | 116 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 170 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 170 |
 | eShop Nintendo | ok | 824 fichas de Switch 2 en el catálogo de Nintendo España | 338 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | ok | 331 búsquedas | 102 |
@@ -967,7 +967,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⚠️ Nuevo — MediaMarkt — 47,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-orbitals-ns2-aventura-179667326.html
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200988751-orbitals-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/orbitals-nintendo-switch-2/263097
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903 (mediana de 9 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903 (mediana de 10 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Orbitals-3017490.html
 
 ### Order of the Sinking Star
@@ -1453,7 +1453,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - ⚠️ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 54,95 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630 (mediana de 15 anuncios; enlace al más cercano (54.95 €))
+- ⭐ Usado — Wallapop — 54,98 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630 (mediana de 16 anuncios; enlace al más cercano (54.95 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
