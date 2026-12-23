@@ -6746,28 +6746,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 15.99,
+        "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 15.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 15.99,
+        "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html",
         "precioMejora": 0.99,
+        "precioNormal": 15.99,
         "nombre": "Overrogue Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 15.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 7.99,
+          "fecha": "2026-12-23T23:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 15.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 15.99,
+        "ahora": 7.99,
+        "pct": 50,
+        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -6854,28 +6863,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 15.99,
+        "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Isekai-Rondo-Nintendo-Switch-2-Edition-3004413.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 15.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 15.99,
+        "precio": 7.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Isekai-Rondo-Nintendo-Switch-2-Edition-3004413.html",
         "precioMejora": 0.99,
+        "precioNormal": 15.99,
         "nombre": "Isekai Rondo Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 15.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 7.99,
+          "fecha": "2026-12-23T23:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 15.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 15.99,
+        "ahora": 7.99,
+        "pct": 50,
+        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -11487,28 +11505,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 20.99,
+        "precio": 12.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Spirit-Valor-Nintendo-Switch-2-Edition-3201320.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 20.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 20.99,
+        "precio": 12.59,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Spirit-Valor-Nintendo-Switch-2-Edition-3201320.html",
         "precioMejora": 0.99,
+        "precioNormal": 20.99,
         "nombre": "Spirit Valor Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 20.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 12.59,
+          "fecha": "2026-12-23T23:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 20.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 20.99,
+        "ahora": 12.59,
+        "pct": 40,
+        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -11950,28 +11977,37 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 20.99,
+        "precio": 10.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-I-II-Nintendo-Switch-2-Edition-3213158.html",
-        "precioMejora": 0.99
+        "precioMejora": 0.99,
+        "precioNormal": 20.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 20.99,
+        "precio": 10.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-I-II-Nintendo-Switch-2-Edition-3213158.html",
         "precioMejora": 0.99,
+        "precioNormal": 20.99,
         "nombre": "Alphadia I & II Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-23"
       },
       "actualizado": "2026-12-23",
       "minimos": {
         "digital": {
-          "precio": 20.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 10.49,
+          "fecha": "2026-12-23T23:09Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 20.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 20.99,
+        "ahora": 10.49,
+        "pct": 50,
+        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false

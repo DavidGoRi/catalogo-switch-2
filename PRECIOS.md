@@ -56,7 +56,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 18,89 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html (pack de mejora: 0,99 €)
 
 ### Alphadia I & II – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-I-II-Nintendo-Switch-2-Edition-3213158.html (pack de mejora: 0,99 €)
+- ⭐ Digital — eShop — 10,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-I-II-Nintendo-Switch-2-Edition-3213158.html (pack de mejora: 0,99 €)
 
 ### Alphadia III – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-III-Nintendo-Switch-2-Edition-3248584.html
@@ -642,7 +642,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/inKONBINI-One-Store-Many-Stories-3091932.html
 
 ### Isekai Rondo – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Isekai-Rondo-Nintendo-Switch-2-Edition-3004413.html (pack de mejora: 0,99 €)
+- ⭐ Digital — eShop — 7,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Isekai-Rondo-Nintendo-Switch-2-Edition-3004413.html (pack de mejora: 0,99 €)
 
 ### Isekai Villain – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Isekai-Villain-Nintendo-Switch-2-Edition-3110090.html (pack de mejora: 0,99 €)
@@ -996,7 +996,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html (pack de mejora: 6,99 €)
 
 ### Overrogue – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 15,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html (pack de mejora: 0,99 €)
+- ⭐ Digital — eShop — 7,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html (pack de mejora: 0,99 €)
 
 ### Party Party Time 3 – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 6,00 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Party-Party-Time-3-Nintendo-Switch-2-Edition-3202766.html (pack de mejora: 1,00 €)
@@ -1243,7 +1243,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 19,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sonic-Racing-CrossWorlds-Nintendo-Switch-2-Edition-2979727.html (pack de mejora: 1,00 €)
 
 ### Spirit Valor – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Spirit-Valor-Nintendo-Switch-2-Edition-3201320.html (pack de mejora: 0,99 €)
+- ⭐ Digital — eShop — 12,59 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Spirit-Valor-Nintendo-Switch-2-Edition-3201320.html (pack de mejora: 0,99 €)
 
 ### Splatoon Raiders
 - ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/splatoon-raiders-switch-2/264915
