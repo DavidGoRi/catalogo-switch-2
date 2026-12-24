@@ -1458,9 +1458,9 @@
         "url": "https://www.game.es/splatoon-raiders-switch-2/264915"
       },
       "usado": {
-        "minimo": 41.5,
+        "minimo": 43,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047"
+        "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632"
       },
       "digital": {
         "precio": 49.99,
@@ -1502,10 +1502,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 41.5,
-          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1324413047",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (40 €)",
+          "precio": 43,
+          "url": "https://es.wallapop.com/item/splatoon-raiders-nintendo-switch-2-1309115632",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (43 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -1998,8 +1998,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337601008",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -2663,11 +2663,7 @@
         "tienda": "GAME",
         "url": "https://www.game.es/the-legend-of-zelda-tears-of-the-kingdom-nsw2-edition-nintendo-switch-2/243845"
       },
-      "usado": {
-        "minimo": 59.97,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360"
-      },
+      "usado": null,
       "digital": {
         "precio": 79.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html",
@@ -2689,15 +2685,6 @@
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-tears-of-the-kingdom-edicion-nintendo-switch-2-aventura-154058238.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Tears of the Kingdom. Edición Nintendo Switch 2",
           "consultado": "2026-12-24"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 59.97,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (54.95 €)",
-          "consultado": "2026-12-24"
         }
       ],
       "digitalOferta": {
@@ -2716,12 +2703,6 @@
           "fecha": "2026-12-16T15:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
-        },
-        "usado": {
-          "precio": 54.95,
-          "fecha": "2026-12-22T12:03Z",
-          "desde": "2026-12-16T19:04Z",
-          "maximo": 61
         },
         "digital": {
           "precio": 79.99,
@@ -16178,7 +16159,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1337457205"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1337543158"
       },
       "digital": {
         "precio": 39.99,
@@ -16206,7 +16187,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1337457205",
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1337543158",
           "anuncios": 9,
           "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-24"
@@ -16610,8 +16591,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -22465,7 +22446,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A201011169-final-fantasy-resonance-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 49,
+        "minimo": 49.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327"
       },
@@ -22494,10 +22475,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49,
+          "precio": 49.5,
           "url": "https://es.wallapop.com/item/switch-2-final-fantasy-resonance-03078-1313295327",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (49 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (49 €)",
           "consultado": "2026-12-24"
         }
       ],
