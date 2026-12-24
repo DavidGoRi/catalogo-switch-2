@@ -5491,13 +5491,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 72.26
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 72.26,
-        "ahora": 43.35,
-        "pct": 40,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": false
@@ -8500,13 +8493,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 21.79
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 21.79,
-        "ahora": 8.71,
-        "pct": 60,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": false
@@ -9050,13 +9036,6 @@
           "desde": "2026-12-15T20:20Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 27.99,
-        "pct": 60,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": false,
@@ -14154,13 +14133,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 4.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 4.99,
-        "ahora": 3.49,
-        "pct": 30,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": false
@@ -15273,13 +15245,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 49.99,
-        "ahora": 7.99,
-        "pct": 84,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": true,
@@ -18444,13 +18409,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 52.49,
-        "pct": 25,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": true,
@@ -25812,13 +25770,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 24.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 24.99,
-        "ahora": 17.49,
-        "pct": 30,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": true,
@@ -25983,13 +25934,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 69.99,
-        "ahora": 41.99,
-        "pct": 40,
-        "fecha": "2026-12-17T23:26Z"
       }
     },
     "fisico": true,
