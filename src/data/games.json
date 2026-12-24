@@ -1949,8 +1949,8 @@
     "precios": {
       "nuevo": {
         "minimo": 59.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
+        "tienda": "GAME",
+        "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627"
       },
       "usado": {
         "minimo": 55,
@@ -1973,7 +1973,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 59.99,
+          "precio": 64.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Ocarina of Time",
           "consultado": "2026-12-24"
@@ -1991,8 +1991,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337601008",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -2554,7 +2554,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 71.99,
+        "minimo": 73.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html"
       },
@@ -2572,7 +2572,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 71.99,
+          "precio": 73.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html",
           "nombre": "Nintendo Switch 2 The Legend of Zelda: Breath of the Wild Switch 2 Edition",
           "consultado": "2026-12-24"
@@ -2860,8 +2860,8 @@
     "precios": {
       "nuevo": {
         "minimo": 69.99,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/super-mario-party-jamboree-switch-2/103682"
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html"
       },
       "usado": {
         "minimo": 57.5,
@@ -2894,7 +2894,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 71.99,
+          "precio": 69.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html",
           "nombre": "Nintendo Switch 2 Super Mario Party Jamboree + Jamboree TV Switch 2 Edition",
           "consultado": "2026-12-24"
@@ -3110,7 +3110,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 39.95,
+        "minimo": 39.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281"
       },
@@ -3190,10 +3190,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.95,
+          "precio": 39.9,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-switch-2-precintado-1334009281",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -3689,7 +3689,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 64.99,
+        "minimo": 67.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-xenoblade-chronicles-2-ns2-aventura-179667364.html"
       },
@@ -3703,7 +3703,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 64.99,
+          "precio": 67.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-xenoblade-chronicles-2-ns2-aventura-179667364.html",
           "nombre": "Nintendo Switch 2 Xenoblade Chronicles 2",
           "consultado": "2026-12-24"
@@ -7902,7 +7902,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 39.99,
+        "minimo": 36.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-human-fall-flat-1670772.html"
       },
@@ -7926,7 +7926,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 39.99,
+          "precio": 36.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-human-fall-flat-1670772.html",
           "nombre": "Nintendo Switch 2 Human Fall Flat",
           "consultado": "2026-12-24"
@@ -13738,7 +13738,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 40.99,
+        "minimo": 39.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bubble-bobble-4-friends-the-baron-is-back-stardrop-mountain-1677102.html"
       },
@@ -13748,7 +13748,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 40.99,
+          "precio": 39.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bubble-bobble-4-friends-the-baron-is-back-stardrop-mountain-1677102.html",
           "nombre": "Nintendo Switch 2 Bubble Bobble 4 Friends: The Baron is Back! + Stardrop Mountain",
           "consultado": "2026-12-24"
@@ -14459,8 +14459,8 @@
           "tipo": "usado",
           "precio": 29,
           "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1303888089",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (29 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (29 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -14902,8 +14902,8 @@
           "tipo": "usado",
           "precio": 25,
           "url": "https://es.wallapop.com/item/yakuza-0-director-s-cut-nintendo-switch-2-1262550282",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (25 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -16125,9 +16125,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
       },
       "usado": {
-        "minimo": 39.5,
+        "minimo": 37,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010"
+        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-esp-1330139412"
       },
       "digital": {
         "precio": 34.99,
@@ -16171,10 +16171,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.5,
-          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (39.99 €)",
+          "precio": 37,
+          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-esp-1330139412",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (37 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -18807,9 +18807,9 @@
           "consultado": "2026-12-24"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 51.11,
+          "precio": 51.1,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 REANIMAL, Terror",
           "nota": "vendedor externo del marketplace",
@@ -20254,9 +20254,9 @@
     "nsuid": "70010000115246",
     "precios": {
       "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200277888-r-type-dimensions-iii-nintendo-switch-2/"
+        "minimo": 47.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-r-type-dimensions-iii-game-key-card-1617428.html"
       },
       "usado": null,
       "digital": {
@@ -20265,19 +20265,19 @@
       },
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 47.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-r-type-dimensions-iii-game-key-card-1617428.html",
+          "nombre": "Nintendo Switch 2 R-Type Dimensions III (Game Key Card)",
+          "consultado": "2026-12-24"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 49.9,
           "url": "https://www.elcorteingles.es/videojuegos/A200277888-r-type-dimensions-iii-nintendo-switch-2/",
           "nombre": "R-Type Dimensions III Nintendo Switch 2",
-          "consultado": "2026-12-24"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 49.99,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-r-type-dimensions-iii-game-key-card-1617428.html",
-          "nombre": "Nintendo Switch 2 R-Type Dimensions III (Game Key Card)",
           "consultado": "2026-12-24"
         }
       ],
@@ -20594,9 +20594,9 @@
     "nsuid": "70010000098652",
     "precios": {
       "nuevo": {
-        "minimo": 49.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A201081660-bandit-trap-nintendo-switch-2/"
+        "minimo": 47.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bandit-trap-1611862.html"
       },
       "usado": null,
       "digital": {
@@ -20606,19 +20606,19 @@
       },
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 47.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bandit-trap-1611862.html",
+          "nombre": "Nintendo Switch 2 Bandit Trap",
+          "consultado": "2026-12-24"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 49.9,
           "url": "https://www.elcorteingles.es/videojuegos/A201081660-bandit-trap-nintendo-switch-2/",
           "nombre": "Bandit Trap Nintendo Switch 2",
-          "consultado": "2026-12-24"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 49.99,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-bandit-trap-1611862.html",
-          "nombre": "Nintendo Switch 2 Bandit Trap",
           "consultado": "2026-12-24"
         }
       ],
@@ -26080,9 +26080,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html"
       },
       "usado": {
-        "minimo": 25,
+        "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nuevo-the-crew-motorfest-nintendo-switch-2-1337232592"
+        "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1337806630"
       },
       "digital": {
         "precio": 34.99,
@@ -26125,10 +26125,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 25,
-          "url": "https://es.wallapop.com/item/nuevo-the-crew-motorfest-nintendo-switch-2-1337232592",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (20 €)",
+          "precio": 30,
+          "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1337806630",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -26231,8 +26231,8 @@
           "tipo": "usado",
           "precio": 24.99,
           "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -27378,14 +27378,6 @@
           "precio": 79.9,
           "url": "https://www.elcorteingles.es/videojuegos/A204233902-injustice-3-edicion-estandar-nintendo-switch-2/",
           "nombre": "Injustice 3 Edición Estándar Nintendo Switch 2",
-          "consultado": "2026-12-24"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 79.99,
-          "url": "https://www.game.es/injustice-3-nintendo-switch-2/271006",
-          "nombre": "Injustice 3 Nintendo Switch 2",
           "consultado": "2026-12-24"
         },
         {
