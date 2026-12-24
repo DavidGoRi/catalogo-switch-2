@@ -101,7 +101,7 @@
       "usado": {
         "minimo": 65,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638"
+        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1337652766"
       },
       "digital": {
         "precio": 79.99,
@@ -162,9 +162,9 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 65,
-          "url": "https://es.wallapop.com/item/precintado-nuevo-mario-kart-world-switch-2-1336579638",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
+          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1337652766",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -1015,9 +1015,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 67,
+        "minimo": 69,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-precintado-nintendo-switch-2-1337702773"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637"
       },
       "digital": {
         "precio": 69.99,
@@ -1069,10 +1069,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-precintado-nintendo-switch-2-1337702773",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (65 €)",
+          "precio": 69,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-nuevo-1310849637",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -4635,9 +4635,9 @@
           "consultado": "2026-12-24"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.69,
+          "precio": 55.68,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 HIGH ON LIFE, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -5320,9 +5320,9 @@
           "consultado": "2026-12-24"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.2,
+          "precio": 55.19,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DAVE THE DIVER - COMPLETE EDITION, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -11254,8 +11254,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 56.05,
-        "tienda": "MediaMarkt · vendido por Electro MGD",
+        "minimo": 56.04,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html"
       },
       "usado": {
@@ -11279,9 +11279,9 @@
           "consultado": "2026-12-24"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 56.05,
+          "precio": 56.04,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 ABSOLUM, Acción",
           "nota": "vendedor externo del marketplace",
@@ -16412,7 +16412,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
       },
       "usado": {
-        "minimo": 39.99,
+        "minimo": 39.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010"
       },
@@ -16458,10 +16458,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.99,
+          "precio": 39.5,
           "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (39.99 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-24"
         }
       ],
@@ -17774,20 +17774,19 @@
           "consultado": "2026-12-24"
         },
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-marvel-cosmic-invasion-accion-166737143.html",
+          "nombre": "Nintendo Switch 2 MARVEL Cosmic Invasion",
+          "consultado": "2026-12-24"
+        },
+        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 39.99,
           "url": "https://www.game.es/marvel-cosmic-invasion-nintendo-switch-2/253724",
           "nombre": "MARVEL Cosmic Invasion Nintendo Switch 2",
-          "consultado": "2026-12-24"
-        },
-        {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
-          "tipo": "nuevo",
-          "precio": 46.1,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-marvel-cosmic-invasion-accion-166737143.html",
-          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 MARVEL COSMIC INVASION, Acción",
-          "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-24"
         },
         {
@@ -18354,8 +18353,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 77.19,
-        "tienda": "MediaMarkt · vendido por M24",
+        "minimo": 77.2,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -18366,9 +18365,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por M24",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 77.19,
+          "precio": 77.2,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -18777,9 +18776,9 @@
           "consultado": "2026-12-24"
         },
         {
-          "tienda": "MediaMarkt · vendido por infopavon",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 86.22,
+          "precio": 86.21,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DYNASTY WARRIORS: ORIGINS, Acción",
           "nota": "vendedor externo del marketplace",
@@ -20876,7 +20875,7 @@
         },
         "usado": {
           "precio": 13.5,
-          "fecha": "2026-12-24T12:55Z",
+          "fecha": "2026-12-24T13:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 15
         },
@@ -27970,7 +27969,6 @@
           "precio": 79.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-injustice-3-game-key-card-1682387.html",
           "nombre": "Nintendo Switch 2 INJUSTICE 3 (Game Key Card)",
-          "agotado": true,
           "consultado": "2026-12-24"
         }
       ],
