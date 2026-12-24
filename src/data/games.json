@@ -11033,9 +11033,8 @@
         "url": "https://es.wallapop.com/item/precintado-absolum-nintendo-switch-2-edition-1311608504"
       },
       "digital": {
-        "precio": 14.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html",
-        "precioNormal": 24.99
+        "precio": 24.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html"
       },
       "ofertas": [
         {
@@ -11069,9 +11068,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 14.99,
+        "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html",
-        "precioNormal": 24.99,
         "nombre": "Absolum - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-24"
       },
@@ -11093,7 +11091,7 @@
           "precio": 14.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 14.99
+          "maximo": 24.99
         }
       }
     },
