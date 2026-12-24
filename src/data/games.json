@@ -8187,11 +8187,11 @@
         }
       },
       "bajada": {
-        "tipo": "digital",
-        "antes": 19.99,
-        "ahora": 5.99,
-        "pct": 70,
-        "fecha": "2026-12-17T00:25Z"
+        "tipo": "nuevo",
+        "antes": 39.99,
+        "ahora": 36.99,
+        "pct": 8,
+        "fecha": "2026-12-21T09:14Z"
       }
     },
     "fisico": true
