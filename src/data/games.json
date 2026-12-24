@@ -2317,9 +2317,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 69.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/the-duskbloods-nintendo-switch-2/270949"
+        "minimo": 69.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204223106-the-duskbloods-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -2327,6 +2327,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Duskbloods-2789410.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 69.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204223106-the-duskbloods-nintendo-switch-2/",
+          "nombre": "The Duskbloods Nintendo Switch 2",
+          "consultado": "2026-12-24"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -2356,8 +2364,8 @@
       "actualizado": "2026-12-24",
       "minimos": {
         "nuevo": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 69.9,
+          "fecha": "2026-12-24T01:50Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
         },
@@ -22612,13 +22620,21 @@
     "nsuid": "70010000120142",
     "precios": {
       "nuevo": {
-        "minimo": 59.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/lords-of-the-fallen-ii-nintendo-switch-2/270962"
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204224033-lords-of-the-fallen-ii-nintendo-switch-2/"
       },
       "usado": null,
       "digital": null,
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204224033-lords-of-the-fallen-ii-nintendo-switch-2/",
+          "nombre": "Lords of the Fallen II Nintendo Switch 2",
+          "consultado": "2026-12-24"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -22631,8 +22647,8 @@
       "actualizado": "2026-12-24",
       "minimos": {
         "nuevo": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 59.9,
+          "fecha": "2026-12-24T01:50Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
@@ -24838,9 +24854,9 @@
     "nsuid": "70010000128120",
     "precios": {
       "nuevo": {
-        "minimo": 59.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/spyro-a-realm-beyond-nintendo-switch-2/270944"
+        "minimo": 59.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A204223112-spyro-a-realm-beyond-nintendo-switch-2/"
       },
       "usado": null,
       "digital": {
@@ -24848,6 +24864,14 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Spyro-A-Realm-Beyond-3115567.html"
       },
       "ofertas": [
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A204223112-spyro-a-realm-beyond-nintendo-switch-2/",
+          "nombre": "Spyro: A Realm Beyond Nintendo Switch 2",
+          "consultado": "2026-12-24"
+        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -24877,8 +24901,8 @@
       "actualizado": "2026-12-24",
       "minimos": {
         "nuevo": {
-          "precio": 59.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 59.9,
+          "fecha": "2026-12-24T01:50Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         },

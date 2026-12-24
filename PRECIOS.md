@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 306 fichas de Switch 2 en el sitemap; 149 fichas consultadas | 136 |
-| El Corte Inglés | ok | 249 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
+| El Corte Inglés | ok | 252 fichas de Switch 2 en el sitemap; 120 fichas consultadas | 120 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 173 |
 | eShop Nintendo | ok | 829 fichas de Switch 2 en el catálogo de Nintendo España | 340 |
@@ -748,7 +748,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 32,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LOLLIPOP-CHAINSAW-RePOP-Nintendo-Switch-2-Edition-3092763.html (pack de mejora: 4,99 €)
 
 ### Lords of the Fallen II
-- ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/lords-of-the-fallen-ii-nintendo-switch-2/270962
+- ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A204224033-lords-of-the-fallen-ii-nintendo-switch-2/
+- Nuevo — GAME — 59,99 € — https://www.game.es/lords-of-the-fallen-ii-nintendo-switch-2/270962
 
 ### Lorelei and the Laser Eyes – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 11,49 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Lorelei-and-the-Laser-Eyes-Nintendo-Switch-2-Edition-3080549.html
@@ -1260,7 +1261,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SPLIT-FICTION-2792072.html
 
 ### Spyro: A Realm Beyond
-- ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/spyro-a-realm-beyond-nintendo-switch-2/270944
+- ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A204223112-spyro-a-realm-beyond-nintendo-switch-2/
+- Nuevo — GAME — 59,99 € — https://www.game.es/spyro-a-realm-beyond-nintendo-switch-2/270944
 - ⚠️ Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-spyro-a-realm-beyond-1681721.html
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Spyro-A-Realm-Beyond-3115567.html
 
@@ -1421,7 +1423,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 15,60 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html
 
 ### The Duskbloods
-- ⭐ Nuevo — GAME — 69,99 € — https://www.game.es/the-duskbloods-nintendo-switch-2/270949
+- ⭐ Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A204223106-the-duskbloods-nintendo-switch-2/
+- Nuevo — GAME — 69,99 € — https://www.game.es/the-duskbloods-nintendo-switch-2/270949
 - ⚠️ Nuevo — MediaMarkt — 69,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-duskbloods-game-key-card-1681861.html
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Duskbloods-2789410.html
 
