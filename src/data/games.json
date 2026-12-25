@@ -1849,9 +1849,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629"
+        "minimo": 49.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 50,
@@ -1864,19 +1864,19 @@
       },
       "ofertas": [
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 49.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/",
+          "nombre": "Nintendo Switch Sports Resort Nintendo Switch 2",
+          "consultado": "2026-12-25"
+        },
+        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
           "url": "https://www.game.es/nintendo-switch-sports-resort-switch-2/268629",
           "nombre": "Nintendo Switch Sports Resort - Switch 2",
-          "consultado": "2026-12-25"
-        },
-        {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 59.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/",
-          "nombre": "Nintendo Switch Sports Resort Nintendo Switch 2",
           "consultado": "2026-12-25"
         },
         {
@@ -1900,8 +1900,8 @@
       "actualizado": "2026-12-25",
       "minimos": {
         "nuevo": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 49.9,
+          "fecha": "2026-12-25T23:04Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         },

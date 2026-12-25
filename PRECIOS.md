@@ -922,8 +922,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 9,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Nintendo-Switch-2-Welcome-Tour-2789271.html
 
 ### Nintendo Switch Sports Resort
-- ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/nintendo-switch-sports-resort-switch-2/268629
-- Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/
+- ⭐ Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/
+- Nuevo — GAME — 49,99 € — https://www.game.es/nintendo-switch-sports-resort-switch-2/268629
 - ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/precintado-nintendo-switch-sports-resort-nsw2-1336939724 (mediana de 7 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 49,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Nintendo-Switch-Sports-Resort-3115652.html
 
