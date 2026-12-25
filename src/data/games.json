@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-25"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-25"
         },
         {
@@ -729,8 +729,8 @@
           "tipo": "usado",
           "precio": 39.99,
           "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-precintado-1335053357",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (39.99 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-25"
         }
       ],
@@ -1991,8 +1991,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337979247",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-25"
         }
       ],
@@ -2880,8 +2880,8 @@
     "precios": {
       "nuevo": {
         "minimo": 69.99,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/super-mario-party-jamboree-switch-2/103682"
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html"
       },
       "usado": {
         "minimo": 57.5,
@@ -2914,7 +2914,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 72.99,
+          "precio": 69.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html",
           "nombre": "Nintendo Switch 2 Super Mario Party Jamboree + Jamboree TV Switch 2 Edition",
           "consultado": "2026-12-25"
@@ -4705,7 +4705,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-hollow-knight-silksong-and-hollow-knight-silksong-nintendo-switch-2-accion-177395290.html"
       },
       "usado": {
-        "minimo": 41,
+        "minimo": 41.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/hollow-knight-silksong-switch-2-precintado-es-1328286049"
       },
@@ -4734,10 +4734,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 41,
+          "precio": 41.5,
           "url": "https://es.wallapop.com/item/hollow-knight-silksong-switch-2-precintado-es-1328286049",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (41 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (41 €)",
           "consultado": "2026-12-25"
         }
       ],
@@ -7600,9 +7600,9 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 95,
+        "minimo": 100,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-2-1304716551"
+        "url": "https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-1325454654"
       },
       "digital": {
         "precio": 10.49,
@@ -7613,10 +7613,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 95,
-          "url": "https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-2-1304716551",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (95 €)",
+          "precio": 100,
+          "url": "https://es.wallapop.com/item/minishoot-adventures-nintendo-switch-1325454654",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (90 €)",
           "consultado": "2026-12-25"
         }
       ],
@@ -7635,7 +7635,7 @@
           "precio": 92.5,
           "fecha": "2026-12-18T23:48Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 95
+          "maximo": 100
         },
         "digital": {
           "precio": 10.49,
@@ -16040,7 +16040,7 @@
       "usado": {
         "minimo": 36,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1333056829"
+        "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch2-1326472907"
       },
       "digital": {
         "precio": 34.99,
@@ -16085,7 +16085,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 36,
-          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch-2-1333056829",
+          "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-nintendo-switch2-1326472907",
           "anuncios": 12,
           "nota": "mediana de 12 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-25"
@@ -16980,7 +16980,7 @@
       "usado": {
         "minimo": 25,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-yakuza-kiwami-2-nintendo-switch-2-1315325486"
+        "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634"
       },
       "digital": {
         "precio": 14.99,
@@ -17027,7 +17027,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 25,
-          "url": "https://es.wallapop.com/item/precintado-yakuza-kiwami-2-nintendo-switch-2-1315325486",
+          "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634",
           "anuncios": 4,
           "nota": "mediana de 4 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-25"
@@ -18734,9 +18734,9 @@
           "consultado": "2026-12-25"
         },
         {
-          "tienda": "MediaMarkt · vendido por M24",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 51.08,
+          "precio": 51.07,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 REANIMAL, Terror",
           "nota": "vendedor externo del marketplace",
@@ -25975,7 +25975,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-1336751586"
+        "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1337806630"
       },
       "digital": {
         "precio": 34.99,
@@ -26019,7 +26019,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-1336751586",
+          "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1337806630",
           "anuncios": 3,
           "nota": "mediana de 3 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-25"
@@ -26124,8 +26124,8 @@
           "tipo": "usado",
           "precio": 24.99,
           "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-25"
         }
       ],
