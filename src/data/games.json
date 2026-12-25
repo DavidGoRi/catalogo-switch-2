@@ -2750,9 +2750,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 69.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-nintendo-switch-2/243849"
+        "minimo": 74.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html"
       },
       "usado": {
         "minimo": 64.99,
@@ -2780,6 +2780,7 @@
           "precio": 69.99,
           "url": "https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-nintendo-switch-2/243849",
           "nombre": "Kirby y la Tierra Olvidada - NSW2 Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-25"
         },
         {
@@ -2831,7 +2832,7 @@
           "precio": 69.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 69.99
+          "maximo": 74.99
         },
         "usado": {
           "precio": 60,
