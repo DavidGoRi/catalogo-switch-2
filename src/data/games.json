@@ -17283,9 +17283,9 @@
     "nsuid": "70010000098413",
     "precios": {
       "nuevo": {
-        "minimo": 22.99,
+        "minimo": 24.99,
         "tienda": "GAME",
-        "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/260129"
+        "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/249538"
       },
       "usado": {
         "minimo": 20.99,
@@ -17303,6 +17303,7 @@
           "precio": 22.99,
           "url": "https://www.game.es/mortal-kombat-legacy-kollection-nintendo-switch-2/260129",
           "nombre": "Mortal Kombat: Legacy Kollection Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-25"
         },
         {
