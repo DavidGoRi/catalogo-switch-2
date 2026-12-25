@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-25"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-25"
         },
         {
@@ -3421,6 +3421,7 @@
           "precio": 69.99,
           "url": "https://www.game.es/super-mario-bros-wonder-nintendo-switch-2-edition-nintendo-switch-2/256319",
           "nombre": "Super Mario Bros Wonder Nintendo Switch 2 Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-25"
         },
         {
@@ -21379,13 +21380,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 69.9,
-        "ahora": 54.9,
-        "pct": 21,
-        "fecha": "2026-12-18T12:04Z"
       }
     },
     "fisico": true,
