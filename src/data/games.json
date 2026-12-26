@@ -1023,6 +1023,15 @@
           "precio": 69.99,
           "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
           "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-26"
         },
         {
