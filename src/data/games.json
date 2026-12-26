@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-26"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-26"
         },
         {
@@ -20818,7 +20818,7 @@
       "usado": {
         "minimo": 32,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-1336939321"
+        "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957"
       },
       "digital": {
         "precio": 22.49,
@@ -20830,7 +20830,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 32,
-          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-nintendo-switch-1336939321",
+          "url": "https://es.wallapop.com/item/mouse-p-i-for-hire-switch-2-1289820957",
           "anuncios": 6,
           "nota": "mediana de 6 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-26"
