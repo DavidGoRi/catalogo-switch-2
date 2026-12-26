@@ -12608,8 +12608,9 @@
       },
       "usado": null,
       "digital": {
-        "precio": 24.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Slormancer-Nintendo-Switch-2-Edition-3238967.html"
+        "precio": 16.24,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Slormancer-Nintendo-Switch-2-Edition-3238967.html",
+        "precioNormal": 24.99
       },
       "ofertas": [
         {
@@ -12624,8 +12625,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 24.99,
+        "precio": 16.24,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Slormancer-Nintendo-Switch-2-Edition-3238967.html",
+        "precioNormal": 24.99,
         "nombre": "The Slormancer – Nintendo Switch 2 Edition",
         "consultado": "2026-12-26"
       },
@@ -12638,11 +12640,18 @@
           "maximo": 39.99
         },
         "digital": {
-          "precio": 24.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 16.24,
+          "fecha": "2026-12-26T07:08Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 24.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 24.99,
+        "ahora": 16.24,
+        "pct": 35,
+        "fecha": "2026-12-26T07:08Z"
       }
     },
     "fisico": true
@@ -24792,6 +24801,15 @@
           "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
           "nombre": "Octopath Traveler Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 48.5,
+          "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-26"
         }
       ],
