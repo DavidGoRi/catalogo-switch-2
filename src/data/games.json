@@ -24771,7 +24771,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 48.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
+      },
       "digital": {
         "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
@@ -24829,6 +24833,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.99
+        },
+        "usado": {
+          "precio": 48.5,
+          "fecha": "2026-12-16T11:03Z",
+          "desde": "2026-12-16T11:03Z",
+          "maximo": 50
         },
         "digital": {
           "precio": 35.99,
