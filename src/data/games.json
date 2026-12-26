@@ -591,9 +591,9 @@
         "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054"
       },
       "usado": {
-        "minimo": 60,
+        "minimo": 53,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1337986511"
+        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192"
       },
       "digital": {
         "precio": 69.99,
@@ -620,10 +620,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 60,
-          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1337986511",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (60 €)",
+          "precio": 53,
+          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1304050192",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (46 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -1010,7 +1010,7 @@
       "usado": {
         "minimo": 69,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-1286963098"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826"
       },
       "digital": {
         "precio": 69.99,
@@ -1063,7 +1063,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 69,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-switch-2-1286963098",
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-26"
@@ -1948,9 +1948,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627"
+        "minimo": 59.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html"
       },
       "usado": {
         "minimo": 55,
@@ -1963,19 +1963,19 @@
       },
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 59.9,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html",
+          "nombre": "Nintendo Switch 2 The Legend of Zelda: Ocarina of Time",
+          "consultado": "2026-12-26"
+        },
+        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 59.99,
           "url": "https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627",
           "nombre": "The Legend of Zelda Ocarina of Time - Switch 2",
-          "consultado": "2026-12-26"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 64.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html",
-          "nombre": "Nintendo Switch 2 The Legend of Zelda: Ocarina of Time",
           "consultado": "2026-12-26"
         },
         {
@@ -1991,8 +1991,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337601008",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -2751,8 +2751,8 @@
     "precios": {
       "nuevo": {
         "minimo": 74.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html"
+        "tienda": "Xtralife",
+        "url": "https://www.xtralife.com/producto/kirby-and-the-forgotten-land-switch-2/103684"
       },
       "usado": {
         "minimo": 64.99,
@@ -2794,7 +2794,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 74.99,
+          "precio": 79.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html",
           "nombre": "Nintendo Switch 2 Kirby y la tierra olvidada + El mundo astral Switch 2 Edition",
           "consultado": "2026-12-26"
@@ -15020,9 +15020,9 @@
     "nsuid": "70010000095418",
     "precios": {
       "nuevo": {
-        "minimo": 38.9,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html"
+        "minimo": 39.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200045045-hogwarts-legacy-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 35,
@@ -15045,14 +15045,6 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 38.9,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html",
-          "nombre": "Nintendo Switch 2 Hogwarts Legacy (Game Key Card)",
-          "consultado": "2026-12-26"
-        },
-        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 39.9,
@@ -15067,6 +15059,14 @@
           "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/245485",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 40.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html",
+          "nombre": "Nintendo Switch 2 Hogwarts Legacy (Game Key Card)",
           "consultado": "2026-12-26"
         },
         {
@@ -15638,14 +15638,14 @@
     "nsuid": "70010000098991",
     "precios": {
       "nuevo": {
-        "minimo": 34,
+        "minimo": 38.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html"
       },
       "usado": {
-        "minimo": 38,
+        "minimo": 39.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1331042002"
+        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1319520710"
       },
       "digital": {
         "precio": 45.49,
@@ -15656,7 +15656,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 34,
+          "precio": 38.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html",
           "nombre": "Nintendo Switch 2 Dragon Quest VII: Reimagined (Game Key Card)",
           "consultado": "2026-12-26"
@@ -15680,10 +15680,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38,
-          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1331042002",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (38 €)",
+          "precio": 39.95,
+          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1319520710",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (39.95 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -15716,13 +15716,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 38.99,
-        "ahora": 34,
-        "pct": 13,
-        "fecha": "2026-12-23T11:42Z"
       }
     },
     "fisico": true,
@@ -15790,8 +15783,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1337457205",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -16595,8 +16588,8 @@
           "tipo": "usado",
           "precio": 19,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184",
-          "anuncios": 19,
-          "nota": "mediana de 19 anuncios; enlace al más cercano (19 €)",
+          "anuncios": 20,
+          "nota": "mediana de 20 anuncios; enlace al más cercano (19 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -17558,9 +17551,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200263717-assassins-creed-shadows-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 29.97,
+        "minimo": 29.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/assassins-creed-shadows-switch-2-precintado-1338089530"
+        "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952"
       },
       "digital": {
         "precio": 59.99,
@@ -17587,10 +17580,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.97,
-          "url": "https://es.wallapop.com/item/assassins-creed-shadows-switch-2-precintado-1338089530",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (29.95 €)",
+          "precio": 29.99,
+          "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (29.99 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -18000,9 +17993,9 @@
     "nsuid": "70010000099706",
     "precios": {
       "nuevo": {
-        "minimo": 42.9,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-1616778.html"
+        "minimo": 44.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200278418-lego-batman-el-legado-del-caballero-oscuro-nintendo-switch-2/"
       },
       "usado": {
         "minimo": 51.95,
@@ -18015,14 +18008,6 @@
         "precioNormal": 69.99
       },
       "ofertas": [
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 42.9,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-1616778.html",
-          "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro",
-          "consultado": "2026-12-26"
-        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -18038,6 +18023,14 @@
           "url": "https://www.game.es/lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-nintendo-switch-2/268606",
           "nombre": "LEGO Batman El Legado del Caballero Oscuro Deluxe Edition Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 55.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-1616778.html",
+          "nombre": "Nintendo Switch 2 LEGO Batman El Legado del Caballero Oscuro",
           "consultado": "2026-12-26"
         },
         {
@@ -18587,7 +18580,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mio-memories-in-orbit-ns2-accion-181192392.html"
       },
       "usado": {
-        "minimo": 44.95,
+        "minimo": 44.98,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-mio-memories-in-orbit-switch-2-1300382241"
       },
@@ -18616,10 +18609,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 44.95,
+          "precio": 44.98,
           "url": "https://es.wallapop.com/item/precintado-mio-memories-in-orbit-switch-2-1300382241",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (44.95 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (44.95 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -18964,9 +18957,9 @@
     "nsuid": "70010000112478",
     "precios": {
       "nuevo": {
-        "minimo": 27.9,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html"
+        "minimo": 29.9,
+        "tienda": "El Corte Inglés",
+        "url": "https://www.elcorteingles.es/videojuegos/A200291734-final-fantasy-vii-rebirth-nintendo-switch-2-gkc/"
       },
       "usado": {
         "minimo": 32,
@@ -18979,14 +18972,6 @@
         "precioNormal": 59.99
       },
       "ofertas": [
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 27.9,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html",
-          "nombre": "Nintendo Switch 2 Final Fantasy VII Rebirth (Game Key Card)",
-          "consultado": "2026-12-26"
-        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -19002,6 +18987,14 @@
           "url": "https://www.game.es/final-fantasy-vii-rebirth-nintendo-switch-2/262912",
           "nombre": "Final Fantasy VII Rebirth  Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 29.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-vii-rebirth-accion-172072994.html",
+          "nombre": "Nintendo Switch 2 Final Fantasy VII Rebirth (Game Key Card)",
           "consultado": "2026-12-26"
         },
         {
@@ -19043,13 +19036,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 29.9,
-        "ahora": 27.9,
-        "pct": 7,
-        "fecha": "2026-12-24T14:03Z"
       }
     },
     "fisico": true,
@@ -24770,11 +24756,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
-      "usado": {
-        "minimo": 48.5,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
-      },
+      "usado": null,
       "digital": {
         "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
@@ -24805,15 +24787,6 @@
           "nombre": "Octopath Traveler Nintendo Switch 2",
           "agotado": true,
           "consultado": "2026-12-26"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 48.5,
-          "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
-          "consultado": "2026-12-26"
         }
       ],
       "digitalOferta": {
@@ -24832,12 +24805,6 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.99
-        },
-        "usado": {
-          "precio": 48.5,
-          "fecha": "2026-12-16T11:03Z",
-          "desde": "2026-12-16T11:03Z",
-          "maximo": 50
         },
         "digital": {
           "precio": 35.99,
@@ -25961,7 +25928,7 @@
     "nsuid": "70010000100033",
     "precios": {
       "nuevo": {
-        "minimo": 24.9,
+        "minimo": 27.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html"
       },
@@ -25979,7 +25946,7 @@
         {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
-          "precio": 24.9,
+          "precio": 27.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html",
           "nombre": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
           "consultado": "2026-12-26"
@@ -26013,8 +25980,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/the-crew-motorfest-nintendo-switch-2-1337806630",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -26991,11 +26958,7 @@
         "tienda": "El Corte Inglés",
         "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/"
       },
-      "usado": {
-        "minimo": 57.5,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-elder-scrolls-iv-oblivion-remastered-switch-2-1338099153"
-      },
+      "usado": null,
       "digital": {
         "precio": 38.49,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html",
@@ -27008,15 +26971,6 @@
           "precio": 59.9,
           "url": "https://www.elcorteingles.es/videojuegos/A201384221-the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/",
           "nombre": "The Elder Scrolls IV: Oblivion Remastered Nintendo Switch 2",
-          "consultado": "2026-12-26"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 57.5,
-          "url": "https://es.wallapop.com/item/the-elder-scrolls-iv-oblivion-remastered-switch-2-1338099153",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -27036,12 +26990,6 @@
           "fecha": "2026-12-16T09:04Z",
           "desde": "2026-12-16T09:04Z",
           "maximo": 59.9
-        },
-        "usado": {
-          "precio": 57.5,
-          "fecha": "2026-12-25T22:03Z",
-          "desde": "2026-12-25T22:03Z",
-          "maximo": 57.5
         },
         "digital": {
           "precio": 38.49,
