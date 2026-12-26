@@ -1003,7 +1003,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 69.9,
+        "minimo": 69.99,
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
@@ -1018,19 +1018,19 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 69.9,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html",
-          "nombre": "Nintendo Switch 2 Pokémon Pokopia (Game Key Card)",
-          "consultado": "2026-12-26"
-        },
-        {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
           "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
           "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 69.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html",
+          "nombre": "Nintendo Switch 2 Pokémon Pokopia (Game Key Card)",
           "consultado": "2026-12-26"
         },
         {
@@ -1064,8 +1064,8 @@
           "tipo": "usado",
           "precio": 69,
           "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -3046,8 +3046,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1311855735",
-          "anuncios": 23,
-          "nota": "mediana de 23 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 24,
+          "nota": "mediana de 24 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -4612,9 +4612,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.61,
+          "precio": 55.6,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 HIGH ON LIFE, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -5276,9 +5276,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 55.1,
+          "precio": 55.09,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DAVE THE DIVER - COMPLETE EDITION, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -10993,7 +10993,7 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 55.97,
+        "minimo": 56.11,
         "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html"
       },
@@ -11019,7 +11019,7 @@
         {
           "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 55.97,
+          "precio": 56.11,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-absolum-ns2-accion-175526046.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 ABSOLUM, Acción",
           "nota": "vendedor externo del marketplace",
@@ -15783,8 +15783,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1337457205",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -16503,9 +16503,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por Blan SRL ES",
           "tipo": "nuevo",
-          "precio": 74.62,
+          "precio": 74.61,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DISGAEA 7 COMPLETE - DELUXE EDITION, Anime",
           "nota": "vendedor externo del marketplace",
@@ -17582,8 +17582,8 @@
           "tipo": "usado",
           "precio": 29.99,
           "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (29.99 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (29.99 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -17919,7 +17919,7 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 77.13,
+        "minimo": 77.11,
         "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
@@ -17933,7 +17933,7 @@
         {
           "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 77.13,
+          "precio": 77.11,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -17952,8 +17952,8 @@
       "actualizado": "2026-12-26",
       "minimos": {
         "nuevo": {
-          "precio": 77.13,
-          "fecha": "2026-12-25T23:34Z",
+          "precio": 77.11,
+          "fecha": "2026-12-26T09:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
@@ -18709,9 +18709,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 51.05,
+          "precio": 51.04,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 REANIMAL, Terror",
           "nota": "vendedor externo del marketplace",
@@ -21552,8 +21552,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/juego-nintendo-switch-2-rayman-legends-retold-1337601076",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-26"
         }
       ],
