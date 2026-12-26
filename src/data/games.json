@@ -129,17 +129,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-26"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2026-12-26"
         },
         {
@@ -1991,8 +1991,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1337979247",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -2920,6 +2920,15 @@
           "consultado": "2026-12-26"
         },
         {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 79.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A55299918-super-mario-party-jamboree-nintendo-switch-2/",
+          "nombre": "Super Mario Party Jamboree Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2026-12-26"
+        },
+        {
           "tienda": "MediaMarkt · vendido por MS2 Digital",
           "tipo": "nuevo",
           "precio": 106.25,
@@ -3046,8 +3055,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1311855735",
-          "anuncios": 23,
-          "nota": "mediana de 23 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 24,
+          "nota": "mediana de 24 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -3121,7 +3130,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200067440-metroid-prime-4-beyond-nintendo-switch-2-edition/"
       },
       "usado": {
-        "minimo": 39.9,
+        "minimo": 39.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285"
       },
@@ -3201,10 +3210,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.9,
+          "precio": 39.95,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-nuevo-1312938285",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -16563,7 +16572,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 19,
+        "minimo": 19.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184"
       },
@@ -16584,7 +16593,7 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 19,
+          "precio": 19.5,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184",
           "anuncios": 18,
           "nota": "mediana de 18 anuncios; enlace al más cercano (19 €)",
@@ -24687,6 +24696,15 @@
           "precio": 37.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ii-ns2-juego-de-rol-181190130.html",
           "nombre": "Nintendo Switch 2 OCTOPATH TRAVELER II (Game Key Card)",
+          "consultado": "2026-12-26"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.elcorteingles.es/videojuegos/A201408763-octopath-traveler-ii-nintendo-switch-2/",
+          "nombre": "Octopath Traveler II Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-26"
         },
         {
