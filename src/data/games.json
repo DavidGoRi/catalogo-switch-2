@@ -153,7 +153,7 @@
         {
           "tienda": "MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos)",
           "tipo": "nuevo",
-          "precio": 93.47,
+          "precio": 93.46,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
           "nombre": "Juego Nintendo Switch 2  - Mario Kart World, Carreras",
           "nota": "vendedor externo del marketplace",
@@ -1022,17 +1022,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-26"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
-          "nombre": "Pokémon Pokopia Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
+          "nombre": "Pokémon Pokopia - Switch 2",
           "consultado": "2026-12-26"
         },
         {
@@ -3279,7 +3279,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200264142-animal-crossing-new-horizons-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 49.9,
+        "minimo": 49.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162"
       },
@@ -3324,10 +3324,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.9,
+          "precio": 49.95,
           "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-switch-2-precintado-1334010162",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (49.9 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (49.9 €)",
           "consultado": "2026-12-26"
         }
       ],
@@ -4622,9 +4622,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 55.6,
+          "precio": 55.59,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-high-on-life-aventura-173966254.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 HIGH ON LIFE, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -5262,8 +5262,8 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 55.07,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 55.06,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html"
       },
       "usado": {
@@ -5287,9 +5287,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 55.07,
+          "precio": 55.06,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DAVE THE DIVER - COMPLETE EDITION, Aventura",
           "nota": "vendedor externo del marketplace",
@@ -12722,7 +12722,7 @@
       "minimos": {
         "usado": {
           "precio": 24.99,
-          "fecha": "2026-12-26T16:50Z",
+          "fecha": "2026-12-26T17:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 28.49
         },
@@ -16155,7 +16155,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698"
+        "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-2-1330124011"
       },
       "digital": {
         "precio": 35.99,
@@ -16183,7 +16183,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-switch-2-1335449698",
+          "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-2-1330124011",
           "anuncios": 15,
           "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-26"
@@ -17916,8 +17916,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 77.1,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 77.09,
+        "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -17928,9 +17928,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 77.1,
+          "precio": 77.09,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -17949,8 +17949,8 @@
       "actualizado": "2026-12-26",
       "minimos": {
         "nuevo": {
-          "precio": 77.1,
-          "fecha": "2026-12-26T13:03Z",
+          "precio": 77.09,
+          "fecha": "2026-12-26T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
@@ -23604,8 +23604,8 @@
     "nsuid": "70010000116713",
     "precios": {
       "nuevo": {
-        "minimo": 48.37,
-        "tienda": "MediaMarkt · vendido por M24",
+        "minimo": 48.36,
+        "tienda": "MediaMarkt · vendido por Electro MGD",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-disney-epic-mickey-rebrushed-game-key-card-1664050.html"
       },
       "usado": null,
@@ -23624,9 +23624,9 @@
           "consultado": "2026-12-26"
         },
         {
-          "tienda": "MediaMarkt · vendido por M24",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 48.37,
+          "precio": 48.36,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-disney-epic-mickey-rebrushed-game-key-card-1664050.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DISNEY EPIC MICKEY: REBRUSHED, Plataformas",
           "nota": "vendedor externo del marketplace",
@@ -23644,8 +23644,8 @@
       "actualizado": "2026-12-26",
       "minimos": {
         "nuevo": {
-          "precio": 48.37,
-          "fecha": "2026-12-26T12:03Z",
+          "precio": 48.36,
+          "fecha": "2026-12-26T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.5
         },
