@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 137 |
 | El Corte Inglés | ok | 250 fichas de Switch 2 en el sitemap; 119 fichas consultadas | 119 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 173 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 173 |
 | eShop Nintendo | ok | 830 fichas de Switch 2 en el catálogo de Nintendo España | 340 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 102 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 102 |
 
 ## Enlaces por juego
 
