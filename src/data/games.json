@@ -5262,9 +5262,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/dave-the-diver-complete-edition-nintendo-switch-2/258776"
+        "minimo": 55.07,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dave-the-diver-complete-edition-nintendo-switch-2-ed-estandar-aventura-173965897.html"
       },
       "usado": {
         "minimo": 43.95,
@@ -5283,6 +5283,7 @@
           "precio": 49.99,
           "url": "https://www.game.es/dave-the-diver-complete-edition-nintendo-switch-2/258776",
           "nombre": "Dave the Diver Complete Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-26"
         },
         {
@@ -5319,7 +5320,7 @@
           "precio": 49.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 49.99
+          "maximo": 55.07
         },
         "usado": {
           "precio": 43.95,
