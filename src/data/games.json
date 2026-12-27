@@ -10512,13 +10512,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 29.99,
-        "ahora": 11.99,
-        "pct": 60,
-        "fecha": "2026-12-20T14:36Z"
       }
     },
     "fisico": false
