@@ -990,7 +990,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 18,19 € — https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html
 
 ### Overcooked! 2 – Nintendo Switch 2 Edition
-- ⭐ Digital — eShop — 20,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html (pack de mejora: 6,99 €)
+- ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html (pack de mejora: 9,99 €)
 
 ### Overrogue – Nintendo Switch 2 Edition
 - ⭐ Digital — eShop — 7,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html (pack de mejora: 0,99 €)
@@ -1266,9 +1266,9 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 10,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html
 
 ### Star Fox
-- Nuevo — GAME — 39,99 € — https://www.game.es/star-fox-nintendo-switch-2/261234
 - ⭐ Nuevo — MediaMarkt — 47,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-star-fox-nintendo-switch-2-aventura-177395191.html
 - Nuevo — GAME — 49,99 € — https://www.game.es/star-fox-switch-2/263748
+- Nuevo — GAME — 49,99 € — https://www.game.es/star-fox-nintendo-switch-2/261234
 - Nuevo — Xtralife — 52,95 € — https://www.xtralife.com/producto/star-fox-switch-2-edition/111034
 - Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200846533-star-fox-nintendo-switch-2/
 - ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/star-fox-para-nintendo-switch-2-1338451901 (mediana de 5 anuncios; enlace al más cercano (40 €))
@@ -1354,7 +1354,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A200483118-super-meat-boy-3d-nintendo-switch-2/
 - Nuevo — GAME — 49,99 € — https://www.game.es/super-meat-boy-3d-nintendo-switch-2/259514
 - ⭐ Usado — Wallapop — 29,95 € — https://es.wallapop.com/item/precintado-super-meat-boy-3d-switch-2-1337310981 (mediana de 6 anuncios; enlace al más cercano (29.99 €))
-- ⭐ Digital — eShop — 17,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html
+- ⭐ Digital — eShop — 24,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html
 
 ### Supermarket Simulator
 - ⭐ Nuevo — MediaMarkt — 31,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-supermarket-simulator-ns2-simulaciones-182960070.html

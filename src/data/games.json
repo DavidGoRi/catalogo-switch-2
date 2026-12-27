@@ -1355,15 +1355,6 @@
       },
       "ofertas": [
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
-          "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2026-12-27"
-        },
-        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 47.99,
@@ -1377,6 +1368,15 @@
           "precio": 49.99,
           "url": "https://www.game.es/star-fox-switch-2/263748",
           "nombre": "Star Fox - Switch 2",
+          "consultado": "2026-12-27"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 49.99,
+          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
+          "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-27"
         },
         {
@@ -4951,13 +4951,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 60.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 60.99,
-        "ahora": 30.49,
-        "pct": 50,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": false
@@ -5370,19 +5363,17 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 20.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html",
-        "precioMejora": 6.99,
-        "precioNormal": 29.99
+        "precioMejora": 9.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 20.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html",
-        "precioMejora": 6.99,
-        "precioNormal": 29.99,
+        "precioMejora": 9.99,
         "nombre": "Overcooked! 2 – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-27"
       },
@@ -5392,7 +5383,7 @@
           "precio": 20.99,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 20.99
+          "maximo": 29.99
         }
       }
     },
@@ -11351,13 +11342,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 64.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 64.99,
-        "ahora": 51.99,
-        "pct": 20,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true
@@ -16429,13 +16413,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 36.95,
-        "ahora": 24.9,
-        "pct": 33,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -19136,13 +19113,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 63.3,
-        "ahora": 49.9,
-        "pct": 21,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -19821,9 +19791,8 @@
         "url": "https://es.wallapop.com/item/precintado-super-meat-boy-3d-switch-2-1337310981"
       },
       "digital": {
-        "precio": 17.49,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html",
-        "precioNormal": 24.99
+        "precio": 24.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html"
       },
       "ofertas": [
         {
@@ -19863,9 +19832,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 17.49,
+        "precio": 24.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html",
-        "precioNormal": 24.99,
         "nombre": "Super Meat Boy 3D",
         "consultado": "2026-12-27"
       },
@@ -19887,7 +19855,7 @@
           "precio": 17.49,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 17.49
+          "maximo": 24.99
         }
       },
       "bajada": {
@@ -20976,13 +20944,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 39.99,
-        "ahora": 29.99,
-        "pct": 25,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -21463,13 +21424,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 29.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 26.99,
-        "ahora": 19.9,
-        "pct": 26,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -22003,13 +21957,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 39.9,
-        "ahora": 24.9,
-        "pct": 38,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -23208,13 +23155,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 69.99,
-        "ahora": 34.99,
-        "pct": 50,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
@@ -26259,13 +26199,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 43.9,
-        "ahora": 34.9,
-        "pct": 21,
-        "fecha": "2026-12-20T23:21Z"
       }
     },
     "fisico": true,
