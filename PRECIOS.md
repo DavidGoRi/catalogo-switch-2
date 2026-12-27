@@ -318,7 +318,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Disgaea 7 Complete
 - ⭐ Nuevo — GAME — 49,99 € — https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237
-- Nuevo — MediaMarkt · vendido por Blan SRL ES — 74,55 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html (vendedor externo del marketplace)
+- Nuevo — MediaMarkt · vendido por Electro MGD — 74,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html (vendedor externo del marketplace)
 - ⭐ Digital — eShop — 55,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html
 
 ### Disgaea Mayhem
@@ -353,7 +353,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — Xtralife — 69,99 € — https://www.xtralife.com/producto/donkey-kong-bananza-switch-2/103625
 - Nuevo — MediaMarkt — 69,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-donkey-kong-bananza-accion-162650281.html
 - Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A55299908-donkey-kong-bananza-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1338233909 (mediana de 11 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 57,00 € — https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1338233909 (mediana de 10 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Donkey-Kong-Bananza-2785804.html
 
 ### Drag x Drive
@@ -406,7 +406,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### DYNASTY WARRIORS: ORIGINS
 - ⭐ Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A200263716-dynasty-warriors-origins-nintendo-switch-2/
 - Nuevo — GAME — 69,99 € — https://www.game.es/dynasty-warriors-origins-nintendo-switch-2/252894
-- Nuevo — MediaMarkt · vendido por infopavon — 86,72 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html (vendedor externo del marketplace)
+- Nuevo — MediaMarkt · vendido por Electro MGD — 86,71 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 44,00 € — https://es.wallapop.com/item/dynasty-warriors-origins-nintendo-switch-2-1297600061 (mediana de 6 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 52,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/DYNASTY-WARRIORS-ORIGINS-2987854.html
 
@@ -771,7 +771,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 79,99 € — https://www.game.es/mario-kart-world-nintendo-switch-2/243842
 - ⭐ Nuevo — Xtralife — 79,99 € — https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221
 - Nuevo — El Corte Inglés — 89,90 € — https://www.elcorteingles.es/videojuegos/A55299893-mario-kart-world-nintendo-switch-2/
-- Nuevo — MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos) — 93,43 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html (vendedor externo del marketplace)
+- Nuevo — MediaMarkt · vendido por Electro MGD — 93,42 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/mario-kart-8-deluxe-nintendo-switch-1336563897 (mediana de 4 anuncios; enlace al más cercano (65 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Kart-World-2790000.html
 
@@ -832,7 +832,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 28,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/minecraft-edicion-nintendo-switch-2/266289
-- ⭐ Usado — Wallapop — 24,49 € — https://es.wallapop.com/item/minecraft-switch-2-pal-espana-nuevo-precintado-1337504825 (mediana de 14 anuncios; enlace al más cercano (24 €))
+- ⭐ Usado — Wallapop — 24,99 € — https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634 (mediana de 13 anuncios; enlace al más cercano (24.99 €))
 - ⭐ Digital — eShop — 22,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html
 
 ### Minecraft Dungeons II
