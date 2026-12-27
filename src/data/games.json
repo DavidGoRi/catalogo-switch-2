@@ -94,9 +94,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 79.99,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
+        "minimo": 74.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-mario-kart-world-1598255.html"
       },
       "usado": {
         "minimo": 65,
@@ -115,6 +115,14 @@
           "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/246601",
           "nombre": "Mario Kart World Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-27"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 74.99,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-mario-kart-world-1598255.html",
+          "nombre": "Nintendo Switch 2 Mario Kart World",
           "consultado": "2026-12-27"
         },
         {
@@ -197,6 +205,13 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 79.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 79.99,
+        "ahora": 74.99,
+        "pct": 6,
+        "fecha": "2026-12-27T11:03Z"
       }
     },
     "fisico": true,
@@ -1422,7 +1437,7 @@
         },
         "usado": {
           "precio": 41,
-          "fecha": "2026-12-27T11:00Z",
+          "fecha": "2026-12-27T11:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 53
         },
@@ -15992,7 +16007,7 @@
         },
         "usado": {
           "precio": 36,
-          "fecha": "2026-12-27T11:00Z",
+          "fecha": "2026-12-27T11:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 43
         },
