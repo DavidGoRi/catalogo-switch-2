@@ -1340,9 +1340,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 39.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/star-fox-nintendo-switch-2/261234"
+        "minimo": 47.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-star-fox-nintendo-switch-2-aventura-177395191.html"
       },
       "usado": {
         "minimo": 42,
@@ -1360,6 +1360,7 @@
           "precio": 39.99,
           "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
           "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-27"
         },
         {
@@ -1432,13 +1433,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 49.99,
-        "ahora": 39.99,
-        "pct": 20,
-        "fecha": "2026-12-26T23:24Z"
       }
     },
     "fisico": true,
