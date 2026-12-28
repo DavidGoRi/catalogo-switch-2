@@ -730,8 +730,8 @@
           "tipo": "usado",
           "precio": 39.99,
           "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-precintado-1335053357",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (39.99 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -5436,19 +5436,17 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 17.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
-        "precioMejora": 4.99,
-        "precioNormal": 29.99
+        "precioMejora": 4.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 17.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Broken-Sword-La-Leyenda-de-los-Templarios-Reforged-Nintendo-Switch-2-Edition-2960866.html",
         "precioMejora": 4.99,
-        "precioNormal": 29.99,
         "nombre": "Broken Sword - La Leyenda de los Templarios: Reforged - Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-28"
       },
@@ -5458,7 +5456,7 @@
           "precio": 17.99,
           "fecha": "2026-12-15T20:20Z",
           "desde": "2026-12-15T20:20Z",
-          "maximo": 17.99
+          "maximo": 29.99
         }
       }
     },
@@ -12308,13 +12306,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 18.48
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 18.48,
-        "ahora": 12.93,
-        "pct": 30,
-        "fecha": "2026-12-21T23:14Z"
       }
     },
     "fisico": false
@@ -13923,7 +13914,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-culdcept-begins-nintendo-switch-aventura-173965933.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 40,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/culdcept-begins-nintendo-switch-2-edition-1315808477"
+      },
       "digital": {
         "precio": 49.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Culdcept-BEGINS-Nintendo-Switch-2-Edition-3116877.html",
@@ -13953,6 +13948,15 @@
           "url": "https://www.game.es/culdcept-begins-nintendo-switch-2/257754",
           "nombre": "Culdcept Begins Nintendo Switch 2",
           "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 40,
+          "url": "https://es.wallapop.com/item/culdcept-begins-nintendo-switch-2-edition-1315808477",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (35 €)",
+          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -13971,6 +13975,12 @@
           "fecha": "2026-12-21T09:14Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 49.9
+        },
+        "usado": {
+          "precio": 40,
+          "fecha": "2026-12-28T23:17Z",
+          "desde": "2026-12-28T23:17Z",
+          "maximo": 40
         },
         "digital": {
           "precio": 49.99,
@@ -14583,8 +14593,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1338889146",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -15469,9 +15479,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-0-accion-161453249.html"
       },
       "usado": {
-        "minimo": 29,
+        "minimo": 34.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/octopath-traveler-0-switch-2-nuevo-1336279617"
+        "url": "https://es.wallapop.com/item/octopath-traveler-0-nintendo-switch-2-1313954585"
       },
       "digital": {
         "precio": 29.99,
@@ -15514,10 +15524,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29,
-          "url": "https://es.wallapop.com/item/octopath-traveler-0-switch-2-nuevo-1336279617",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (29 €)",
+          "precio": 34.99,
+          "url": "https://es.wallapop.com/item/octopath-traveler-0-nintendo-switch-2-1313954585",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (34.99 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -15591,9 +15601,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-quest-vii-reimagined-aventura-162755093.html"
       },
       "usado": {
-        "minimo": 37.48,
+        "minimo": 39.97,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1337291057"
+        "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1319520710"
       },
       "digital": {
         "precio": 45.49,
@@ -15628,10 +15638,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 37.48,
-          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-nintendo-switch-2-1337291057",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (35 €)",
+          "precio": 39.97,
+          "url": "https://es.wallapop.com/item/dragon-quest-vii-reimagined-switch-2-1319520710",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (39.95 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -15963,7 +15973,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dragon-ball-sparking-zero-accion-161453514.html"
       },
       "usado": {
-        "minimo": 39.5,
+        "minimo": 39.99,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010"
       },
@@ -16009,10 +16019,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.5,
+          "precio": 39.99,
           "url": "https://es.wallapop.com/item/dragon-ball-sparking-zero-switch-1196574010",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (39.99 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -20581,7 +20591,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-blueys-quest-for-the-gold-pen-aventura-165065961.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 26.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/precintado-bluey-s-quest-gold-pen-switch-2-1327823606"
+      },
       "digital": {
         "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Bluey-s-Quest-For-The-Gold-Pen-3056376.html",
@@ -20611,6 +20625,15 @@
           "url": "https://www.game.es/blueys-quest-for-the-gold-pen-nintendo-switch-2/253068",
           "nombre": "Bluey´s Quest for the Gold Pen Nintendo Switch 2",
           "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 26.5,
+          "url": "https://es.wallapop.com/item/precintado-bluey-s-quest-gold-pen-switch-2-1327823606",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (25 €)",
+          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -20629,6 +20652,12 @@
           "fecha": "2026-12-28T12:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.9
+        },
+        "usado": {
+          "precio": 26.5,
+          "fecha": "2026-12-16T10:03Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 28
         },
         "digital": {
           "precio": 29.99,
@@ -21041,8 +21070,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/onimusha-way-of-the-sword-nintendo-switch-2-1338870246",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 5,
+          "nota": "mediana de 5 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -24375,7 +24404,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 42.45,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
+      },
       "digital": {
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html",
@@ -24397,6 +24430,15 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 42.45,
+          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
+          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -24415,6 +24457,12 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
+        },
+        "usado": {
+          "precio": 42.45,
+          "fecha": "2026-12-15T19:28Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 42.45
         },
         "digital": {
           "precio": 39.99,
@@ -24542,7 +24590,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 48.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
+      },
       "digital": {
         "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
@@ -24572,6 +24624,15 @@
           "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
           "nombre": "Octopath Traveler Nintendo Switch 2",
           "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 48.5,
+          "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
+          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -24590,6 +24651,12 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.99
+        },
+        "usado": {
+          "precio": 48.5,
+          "fecha": "2026-12-16T11:03Z",
+          "desde": "2026-12-16T11:03Z",
+          "maximo": 50
         },
         "digital": {
           "precio": 35.99,
@@ -25710,7 +25777,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-crew-motorfest-ns2-carreras-181192437.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 34,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-precintado-es-1327650061"
+      },
       "digital": {
         "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html",
@@ -25748,6 +25819,15 @@
           "url": "https://www.xtralife.com/producto/the-crew-motorfest-edicion-nintendo-switch-2-gkc/113392",
           "nombre": "The Crew Motorfest Edición Nintendo Switch 2 - GKC",
           "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 34,
+          "url": "https://es.wallapop.com/item/the-crew-motorfest-switch-2-precintado-es-1327650061",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (34 €)",
+          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -25766,6 +25846,12 @@
           "fecha": "2026-12-24T14:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 46.95
+        },
+        "usado": {
+          "precio": 24,
+          "fecha": "2026-12-23T13:02Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 34.99,
@@ -25850,8 +25936,8 @@
           "tipo": "usado",
           "precio": 24.99,
           "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-28"
         }
       ],
