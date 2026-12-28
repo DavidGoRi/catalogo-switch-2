@@ -488,7 +488,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⚠️ Nuevo — MediaMarkt — 69,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-fire-emblem-fortunes-weave-accion-179667165.html
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200988753-fire-emblem-fortunes-weave-nintendo-switch-2/
 - ⚠️ Nuevo — MediaMarkt · vendido por Blan SRL ES — 97,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fire-emblem-fortunes-weave-juego-de-rol-187654356.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 52,98 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470 (mediana de 12 anuncios; enlace al más cercano (50.95 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614 (mediana de 13 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html
 
 ### Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition
@@ -773,7 +773,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — Xtralife — 79,99 € — https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221
 - Nuevo — El Corte Inglés — 89,90 € — https://www.elcorteingles.es/videojuegos/A55299893-mario-kart-world-nintendo-switch-2/
 - ⚠️ Nuevo — MediaMarkt · vendido por Electro MGD — 93,40 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 62,50 € — https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1338726925 (mediana de 6 anuncios; enlace al más cercano (60 €))
+- ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/mario-kart-8-deluxe-nintendo-switch-1336563897 (mediana de 7 anuncios; enlace al más cercano (65 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Kart-World-2790000.html
 
 ### Mario Tennis Fever
@@ -1458,7 +1458,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ ⚠️ Nuevo — MediaMarkt — 59,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1338729857 (mediana de 19 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1338508772 (mediana de 18 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition
