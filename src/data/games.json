@@ -94,9 +94,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 79.99,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
+        "minimo": 74.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
         "minimo": 65,
@@ -115,6 +115,14 @@
           "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/246601",
           "nombre": "Mario Kart World Nintendo Switch 2",
           "agotado": true,
+          "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 74.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
+          "nombre": "Nintendo Switch 2 Mario Kart World",
           "consultado": "2026-12-28"
         },
         {
@@ -151,21 +159,12 @@
           "consultado": "2026-12-28"
         },
         {
-          "tienda": "MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos)",
-          "tipo": "nuevo",
-          "precio": 93.38,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
-          "nombre": "Juego Nintendo Switch 2  - Mario Kart World, Carreras",
-          "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-28"
-        },
-        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/mario-kart-8-deluxe-nintendo-switch-1336563897",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -197,6 +196,13 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 79.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 79.99,
+        "ahora": 74.99,
+        "pct": 6,
+        "fecha": "2026-12-28T10:03Z"
       }
     },
     "fisico": true,
@@ -298,8 +304,8 @@
           "tipo": "usado",
           "precio": 59,
           "url": "https://es.wallapop.com/item/videojuego-nintendo-switch-2-donkey-kong-bananza-1338207205",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (59 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (59 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -3057,8 +3063,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1311855735",
-          "anuncios": 22,
-          "nota": "mediana de 22 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 23,
+          "nota": "mediana de 23 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -15708,8 +15714,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1335656688",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -24332,11 +24338,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-brigandine-abyss-deluxe-edition-ns2-juego-de-rol-177395293.html"
       },
-      "usado": {
-        "minimo": 42.45,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873"
-      },
+      "usado": null,
       "digital": {
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html",
@@ -24358,15 +24360,6 @@
           "url": "https://www.game.es/brigandine-abyss-deluxe-edition-nintendo-switch-2/261124",
           "nombre": "Brigandine Abyss Deluxe Edition Nintendo Switch 2",
           "consultado": "2026-12-28"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 42.45,
-          "url": "https://es.wallapop.com/item/brigandine-abyss-deluxe-edition-ns2-1313630873",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (49.9 €)",
-          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -24385,12 +24378,6 @@
           "fecha": "2026-12-17T17:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
-        },
-        "usado": {
-          "precio": 42.45,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 42.45
         },
         "digital": {
           "precio": 39.99,
@@ -24518,11 +24505,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-octopath-traveler-ns2-juego-de-rol-181189766.html"
       },
-      "usado": {
-        "minimo": 48.5,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469"
-      },
+      "usado": null,
       "digital": {
         "precio": 35.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Octopath-Traveler--3139372.html",
@@ -24552,15 +24535,6 @@
           "url": "https://www.game.es/octopath-traveler-nintendo-switch-2/264933",
           "nombre": "Octopath Traveler Nintendo Switch 2",
           "consultado": "2026-12-28"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 48.5,
-          "url": "https://es.wallapop.com/item/octopath-traveler-switch-precintado-es-1309868469",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
-          "consultado": "2026-12-28"
         }
       ],
       "digitalOferta": {
@@ -24579,12 +24553,6 @@
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.99
-        },
-        "usado": {
-          "precio": 48.5,
-          "fecha": "2026-12-16T11:03Z",
-          "desde": "2026-12-16T11:03Z",
-          "maximo": 50
         },
         "digital": {
           "precio": 35.99,
@@ -25824,8 +25792,8 @@
           "tipo": "usado",
           "precio": 24.99,
           "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (24.99 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-28"
         }
       ],
