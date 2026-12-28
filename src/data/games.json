@@ -151,10 +151,19 @@
           "consultado": "2026-12-28"
         },
         {
+          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tipo": "nuevo",
+          "precio": 93.38,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
+          "nombre": "Juego Nintendo Switch 2  - Mario Kart World, Carreras",
+          "nota": "vendedor externo del marketplace",
+          "consultado": "2026-12-28"
+        },
+        {
           "tienda": "MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos)",
           "tipo": "nuevo",
-          "precio": 93.39,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
+          "precio": 93.38,
+          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-mario-kart-world-1598255.html",
           "nombre": "Juego Nintendo Switch 2  - Mario Kart World, Carreras",
           "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-28"
@@ -1009,9 +1018,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 69,
+        "minimo": 64.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1338651402"
       },
       "digital": {
         "precio": 69.99,
@@ -1072,10 +1081,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 69,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (69 €)",
+          "precio": 64.5,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1338651402",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -1340,9 +1349,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 47.99,
-        "tienda": "MediaMarkt",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-star-fox-nintendo-switch-2-aventura-177395191.html"
+        "minimo": 49.99,
+        "tienda": "GAME",
+        "url": "https://www.game.es/star-fox-switch-2/263748"
       },
       "usado": {
         "minimo": 47.99,
@@ -1354,14 +1363,6 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Star-Fox-3094728.html"
       },
       "ofertas": [
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 47.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-star-fox-nintendo-switch-2-aventura-177395191.html",
-          "nombre": "Nintendo Switch 2 Star Fox",
-          "consultado": "2026-12-28"
-        },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
@@ -1385,6 +1386,14 @@
           "precio": 52.95,
           "url": "https://www.xtralife.com/producto/star-fox-switch-2-edition/111034",
           "nombre": "Star Fox",
+          "consultado": "2026-12-28"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 53.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-star-fox-nintendo-switch-2-aventura-177395191.html",
+          "nombre": "Nintendo Switch 2 Star Fox",
           "consultado": "2026-12-28"
         },
         {
@@ -1689,9 +1698,9 @@
         "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 52.98,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614"
+        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470"
       },
       "digital": {
         "precio": 69.99,
@@ -1743,10 +1752,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
+          "precio": 52.98,
+          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (50.95 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -3057,8 +3066,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1311855735",
-          "anuncios": 21,
-          "nota": "mediana de 21 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 22,
+          "nota": "mediana de 22 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -3275,9 +3284,9 @@
     ],
     "precios": {
       "nuevo": {
-        "minimo": 59.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200264142-animal-crossing-new-horizons-nintendo-switch-2/"
+        "minimo": 58.99,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
         "minimo": 49.99,
@@ -3290,6 +3299,14 @@
         "precioMejora": 4.99
       },
       "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 58.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html",
+          "nombre": "Nintendo Switch 2 Animal Crossing: New Horizons",
+          "consultado": "2026-12-28"
+        },
         {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
@@ -3313,14 +3330,6 @@
           "url": "https://www.game.es/animal-crossing-new-horizons-nsw2-edition-nintendo-switch-2/253264",
           "nombre": "Animal Crossing New Horizons NSW2 Edition Nintendo Switch 2",
           "agotado": true,
-          "consultado": "2026-12-28"
-        },
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 59.99,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html",
-          "nombre": "Nintendo Switch 2 Animal Crossing: New Horizons",
           "consultado": "2026-12-28"
         },
         {
@@ -14827,8 +14836,8 @@
           "tipo": "usado",
           "precio": 25,
           "url": "https://es.wallapop.com/item/yakuza-0-director-s-cut-nintendo-switch-2-1338582464",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (25 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-28"
         }
       ],
@@ -15236,7 +15245,7 @@
         "url": "https://www.xtralife.com/producto/daemon-x-machina-titanic-scion-switch-2/79820"
       },
       "usado": {
-        "minimo": 39.9,
+        "minimo": 37.45,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-daemon-x-machina-titanic-scion-switch-2-1326459138"
       },
@@ -15266,10 +15275,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 39.9,
+          "precio": 37.45,
           "url": "https://es.wallapop.com/item/precintado-daemon-x-machina-titanic-scion-switch-2-1326459138",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (39.9 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (39.9 €)",
           "consultado": "2026-12-28"
         }
       ],
