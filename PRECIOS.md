@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 312 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 138 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 167 fichas de Switch 2 en el sitemap; 33 fichas consultadas | 31 |
-| MediaMarkt | ok | 483 fichas de Switch 2 en el sitemap; 286 fichas consultadas | 169 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 169 |
 | eShop Nintendo | ok | 830 fichas de Switch 2 en el catálogo de Nintendo España | 340 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 98 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 98 |
 
 ## Enlaces por juego
 
@@ -772,7 +772,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 79,99 € — https://www.game.es/mario-kart-world-nintendo-switch-2/243842
 - Nuevo — Xtralife — 79,99 € — https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221
 - Nuevo — El Corte Inglés — 89,90 € — https://www.elcorteingles.es/videojuegos/A55299893-mario-kart-world-nintendo-switch-2/
-- Nuevo — MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos) — 93,38 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 65,00 € — https://es.wallapop.com/item/mario-kart-8-deluxe-nintendo-switch-1336563897 (mediana de 6 anuncios; enlace al más cercano (65 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Kart-World-2790000.html
 
