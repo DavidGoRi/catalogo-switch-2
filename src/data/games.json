@@ -3773,6 +3773,7 @@
           "precio": 69.99,
           "url": "https://www.game.es/xenoblade-chronicles-2-nsw-2-edition-nintendo-switch-2/263101",
           "nombre": "Xenoblade Chronicles 2 - NSW 2 Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-28"
         }
       ],
@@ -21182,7 +21183,7 @@
       "minimos": {
         "nuevo": {
           "precio": 53.9,
-          "fecha": "2026-12-28T18:03Z",
+          "fecha": "2026-12-28T18:36Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.9
         },
@@ -25832,6 +25833,12 @@
           "fecha": "2026-12-24T14:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 46.95
+        },
+        "usado": {
+          "precio": 24,
+          "fecha": "2026-12-23T13:02Z",
+          "desde": "2026-12-15T19:28Z",
+          "maximo": 39.99
         },
         "digital": {
           "precio": 34.99,
