@@ -279,8 +279,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1338233909",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -635,9 +635,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38.45,
+        "minimo": 38,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
+        "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644"
       },
       "digital": {
         "precio": 69.99,
@@ -671,10 +671,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38.45,
-          "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (38.9 €)",
+          "precio": 38,
+          "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (38 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -1523,9 +1523,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200988751-orbitals-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 42.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-2-nuevo-1331842009"
+        "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903"
       },
       "digital": {
         "precio": 39.99,
@@ -1568,10 +1568,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
-          "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-2-nuevo-1331842009",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (45 €)",
+          "precio": 42.5,
+          "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -1923,7 +1923,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1339195201"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339046512"
       },
       "digital": {
         "precio": 59.99,
@@ -1958,7 +1958,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1339195201",
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339046512",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-29"
@@ -2971,9 +2971,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 40,
+        "minimo": 41,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1339253801"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-edition-1339175899"
       },
       "digital": {
         "precio": 69.99,
@@ -3008,10 +3008,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 40,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1339253801",
-          "anuncios": 23,
-          "nota": "mediana de 23 anuncios; enlace al más cercano (40 €)",
+          "precio": 41,
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-edition-1339175899",
+          "anuncios": 24,
+          "nota": "mediana de 24 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -3582,11 +3582,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-xenoblade-chronicles-definitive-edition-1668357.html"
       },
-      "usado": {
-        "minimo": 50,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1333091054"
-      },
+      "usado": null,
       "digital": {
         "precio": 69.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-Definitive-Edition-Nintendo-Switch-2-Edition-3116045.html",
@@ -3599,15 +3595,6 @@
           "precio": 64.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-xenoblade-chronicles-definitive-edition-1668357.html",
           "nombre": "Nintendo Switch 2 Xenoblade Chronicles: Definitive Edition",
-          "consultado": "2026-12-29"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 50,
-          "url": "https://es.wallapop.com/item/xenoblade-chronicles-definitive-edition-switch-2-1333091054",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -3627,12 +3614,6 @@
           "fecha": "2026-12-18T13:35Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 82.61
-        },
-        "usado": {
-          "precio": 45,
-          "fecha": "2026-12-22T09:59Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 52.5
         },
         "digital": {
           "precio": 69.99,
@@ -4440,9 +4421,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200045457-story-of-seasons-grand-bazaar-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 32,
+        "minimo": 32.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1301069361"
+        "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-nuevo-1289170036"
       },
       "digital": {
         "precio": 35.99,
@@ -4470,10 +4451,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 32,
-          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-1301069361",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (32 €)",
+          "precio": 32.45,
+          "url": "https://es.wallapop.com/item/story-of-seasons-grand-bazaar-switch-2-nuevo-1289170036",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (32.9 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -14741,13 +14722,27 @@
     "nsuid": "70010000095204",
     "precios": {
       "nuevo": null,
-      "usado": null,
+      "usado": {
+        "minimo": 30,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/street-fighter-6-switch-2-1339274554"
+      },
       "digital": {
         "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Street-Fighter-6-2792834.html",
         "precioNormal": 39.99
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 30,
+          "url": "https://es.wallapop.com/item/street-fighter-6-switch-2-1339274554",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (25 €)",
+          "consultado": "2026-12-29"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -14759,6 +14754,12 @@
       },
       "actualizado": "2026-12-29",
       "minimos": {
+        "usado": {
+          "precio": 30,
+          "fecha": "2026-12-29T16:03Z",
+          "desde": "2026-12-29T16:03Z",
+          "maximo": 30
+        },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
@@ -17360,9 +17361,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-assassins-creed-shadows-aventura-165065976.html"
       },
       "usado": {
-        "minimo": 30,
+        "minimo": 29.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1301435690"
+        "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952"
       },
       "digital": {
         "precio": 59.99,
@@ -17388,10 +17389,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 30,
-          "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1301435690",
+          "precio": 29.99,
+          "url": "https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952",
           "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (30 €)",
+          "nota": "mediana de 15 anuncios; enlace al más cercano (29.99 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -17727,8 +17728,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 77,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 76.99,
+        "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -17739,9 +17740,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 77,
+          "precio": 76.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -17760,8 +17761,8 @@
       "actualizado": "2026-12-29",
       "minimos": {
         "nuevo": {
-          "precio": 77,
-          "fecha": "2026-12-29T13:03Z",
+          "precio": 76.99,
+          "fecha": "2026-12-29T16:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
@@ -17943,7 +17944,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 32.5,
+        "minimo": 31.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/gear-club-unlimited-3-nintendo-switch-2-1295689640"
       },
@@ -17956,7 +17957,7 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 32.5,
+          "precio": 31.5,
           "url": "https://es.wallapop.com/item/gear-club-unlimited-3-nintendo-switch-2-1295689640",
           "anuncios": 2,
           "nota": "mediana de 2 anuncios; enlace al más cercano (30 €)",
@@ -17975,8 +17976,8 @@
       "actualizado": "2026-12-29",
       "minimos": {
         "usado": {
-          "precio": 32.5,
-          "fecha": "2026-12-28T13:03Z",
+          "precio": 31.5,
+          "fecha": "2026-12-29T16:03Z",
           "desde": "2026-12-28T13:03Z",
           "maximo": 32.5
         },
@@ -21238,9 +21239,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-rayman-legends-retold-nintendo-switch-2-accion-179667345.html"
       },
       "usado": {
-        "minimo": 34.99,
+        "minimo": 35,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-rayman-legends-retold-switch-2-1338158018"
+        "url": "https://es.wallapop.com/item/rayman-legends-retold-nintendo-switch-2-1339270190"
       },
       "digital": {
         "precio": 39.99,
@@ -21266,10 +21267,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 34.99,
-          "url": "https://es.wallapop.com/item/precintado-rayman-legends-retold-switch-2-1338158018",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (34.99 €)",
+          "precio": 35,
+          "url": "https://es.wallapop.com/item/rayman-legends-retold-nintendo-switch-2-1339270190",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -22891,8 +22892,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1338100936",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -25027,8 +25028,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -25673,9 +25674,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html"
       },
       "usado": {
-        "minimo": 24.49,
+        "minimo": 24.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529"
+        "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634"
       },
       "digital": {
         "precio": 22.49,
@@ -25710,10 +25711,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 24.49,
-          "url": "https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529",
+          "precio": 24.99,
+          "url": "https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634",
           "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (24 €)",
+          "nota": "mediana de 16 anuncios; enlace al más cercano (24.99 €)",
           "consultado": "2026-12-29"
         }
       ],
