@@ -16305,9 +16305,9 @@
     "nsuid": "70010000098920",
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237"
+        "minimo": 74.68,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html"
       },
       "usado": null,
       "digital": {
@@ -16322,6 +16322,7 @@
           "precio": 49.99,
           "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237",
           "nombre": "Disgaea 7 Complete Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-29"
         },
         {
@@ -16349,7 +16350,7 @@
           "precio": 49.99,
           "fecha": "2026-12-22T09:20Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 63.3
+          "maximo": 74.68
         },
         "digital": {
           "precio": 55.99,
