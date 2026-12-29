@@ -279,8 +279,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1338233909",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -952,9 +952,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 68.5,
+        "minimo": 69,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855"
+        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826"
       },
       "digital": {
         "precio": 69.99,
@@ -1015,10 +1015,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 68.5,
-          "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (68 €)",
+          "precio": 69,
+          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1333061826",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (69 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -1959,8 +1959,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339046512",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -2631,7 +2631,11 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-tears-of-the-kingdom-edicion-nintendo-switch-2-aventura-154058238.html"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 57.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1339379666"
+      },
       "digital": {
         "precio": 79.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html",
@@ -2654,6 +2658,15 @@
           "nombre": "The Legend of Zelda: Tears of the Kingdom - NSW2 Edition Nintendo Switch 2",
           "agotado": true,
           "consultado": "2026-12-29"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 57.5,
+          "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1339379666",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (50 €)",
+          "consultado": "2026-12-29"
         }
       ],
       "digitalOferta": {
@@ -2672,6 +2685,12 @@
           "fecha": "2026-12-16T15:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
+        },
+        "usado": {
+          "precio": 54.95,
+          "fecha": "2026-12-22T12:03Z",
+          "desde": "2026-12-16T19:04Z",
+          "maximo": 65
         },
         "digital": {
           "precio": 79.99,
@@ -16599,7 +16618,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 30,
+        "minimo": 32,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/bob-esponja-titanes-de-las-mareas-switch2-1338942713"
       },
@@ -16620,10 +16639,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 30,
+          "precio": 32,
           "url": "https://es.wallapop.com/item/bob-esponja-titanes-de-las-mareas-switch2-1338942713",
-          "anuncios": 3,
-          "nota": "mediana de 3 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -16641,7 +16660,7 @@
           "precio": 29.5,
           "fecha": "2026-12-26T13:03Z",
           "desde": "2026-12-26T13:03Z",
-          "maximo": 30
+          "maximo": 32
         },
         "digital": {
           "precio": 39.99,
