@@ -18,13 +18,13 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Fnac | bloqueada | HTTP 403 | 0 |
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
-| GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 138 |
+| GAME | ok | 312 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 138 |
+| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 161 |
-| El Corte Inglés | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 117 |
+| MediaMarkt | ok | 484 fichas de Switch 2 en el sitemap; 286 fichas consultadas | 161 |
 | eShop Nintendo | ok | 838 fichas de Switch 2 en el catálogo de Nintendo España | 340 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 331 búsquedas | 98 |
+| Wallapop | ok | 331 búsquedas | 94 |
 
 ## Enlaces por juego
 
@@ -666,7 +666,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/
 - Nuevo — MediaMarkt — 59,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-kirby-air-riders-aventura-161453349.html
 - Nuevo — GAME — 69,99 € — https://www.game.es/kirby-air-riders-nintendo-switch-2/250223
-- ⭐ Usado — Wallapop — 38,00 € — https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644 (mediana de 13 anuncios; enlace al más cercano (38 €))
+- ⭐ Usado — Wallapop — 38,45 € — https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812 (mediana de 12 anuncios; enlace al más cercano (38.9 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Kirby-Air-Riders-2785805.html
 
 ### Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World
@@ -830,7 +830,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 25,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/minecraft-edicion-nintendo-switch-2/266289
-- ⭐ Usado — Wallapop — 24,49 € — https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529 (mediana de 16 anuncios; enlace al más cercano (24 €))
+- ⭐ Usado — Wallapop — 24,00 € — https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529 (mediana de 15 anuncios; enlace al más cercano (24 €))
 - ⭐ Digital — eShop — 22,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html
 
 ### Minecraft Dungeons II

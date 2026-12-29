@@ -635,9 +635,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38,
+        "minimo": 38.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644"
+        "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
       },
       "digital": {
         "precio": 69.99,
@@ -671,10 +671,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38,
-          "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (38 €)",
+          "precio": 38.45,
+          "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (38.9 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -18612,7 +18612,7 @@
       "minimos": {
         "usado": {
           "precio": 51.5,
-          "fecha": "2026-12-29T23:01Z",
+          "fecha": "2026-12-29T23:03Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 56.5
         },
@@ -25720,7 +25720,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html"
       },
       "usado": {
-        "minimo": 24.49,
+        "minimo": 24,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529"
       },
@@ -25757,10 +25757,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 24.49,
+          "precio": 24,
           "url": "https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (24 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (24 €)",
           "consultado": "2026-12-29"
         }
       ],
