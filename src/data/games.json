@@ -95,8 +95,8 @@
     "precios": {
       "nuevo": {
         "minimo": 79.99,
-        "tienda": "Xtralife",
-        "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html"
       },
       "usado": {
         "minimo": 74.95,
@@ -143,20 +143,19 @@
           "consultado": "2026-12-29"
         },
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 79.99,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
+          "nombre": "Nintendo Switch 2 Mario Kart World",
+          "consultado": "2026-12-29"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 89.9,
           "url": "https://www.elcorteingles.es/videojuegos/A55299893-mario-kart-world-nintendo-switch-2/",
           "nombre": "Mario Kart World Nintendo Switch 2",
-          "consultado": "2026-12-29"
-        },
-        {
-          "tienda": "MediaMarkt · vendido por Retelia (Entrega a pie de calle productos voluminosos)",
-          "tipo": "nuevo",
-          "precio": 93.64,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-kart-world-161935797.html",
-          "nombre": "Juego Nintendo Switch 2  - Mario Kart World, Carreras",
-          "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-29"
         },
         {
@@ -298,8 +297,8 @@
           "tipo": "usado",
           "precio": 59,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-switch-2-1333551889",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (59 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (59 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -673,9 +672,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200049063-kirby-air-riders-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 38,
+        "minimo": 38.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644"
+        "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812"
       },
       "digital": {
         "precio": 69.99,
@@ -709,10 +708,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 38,
-          "url": "https://es.wallapop.com/item/kirby-air-riders-nintendo-switch-2-1337588644",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (38 €)",
+          "precio": 38.45,
+          "url": "https://es.wallapop.com/item/precintado-kirby-air-riders-switch-2-1322673812",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (38.9 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -874,7 +873,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-deportes-162755105.html"
       },
       "usado": {
-        "minimo": 54.99,
+        "minimo": 52.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-mario-tennis-fever-switch-2-1337768692"
       },
@@ -919,10 +918,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 54.99,
+          "precio": 52.5,
           "url": "https://es.wallapop.com/item/precintado-mario-tennis-fever-switch-2-1337768692",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (54.99 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (54.99 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -990,9 +989,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 64.5,
+        "minimo": 60,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1338651402"
+        "url": "https://es.wallapop.com/item/juego-pokemon-pokopia-para-nintendo-switch-1338978414"
       },
       "digital": {
         "precio": 69.99,
@@ -1053,10 +1052,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 64.5,
-          "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1338651402",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (60 €)",
+          "precio": 60,
+          "url": "https://es.wallapop.com/item/juego-pokemon-pokopia-para-nintendo-switch-1338978414",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (60 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -2558,9 +2557,9 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html"
       },
       "usado": {
-        "minimo": 67.47,
+        "minimo": 69.95,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1334581250"
+        "url": "https://es.wallapop.com/item/nuevo-legend-of-zelda-breath-of-the-wild-sw2-1336609766"
       },
       "digital": {
         "precio": 79.99,
@@ -2579,10 +2578,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 67.47,
-          "url": "https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1334581250",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (65 €)",
+          "precio": 69.95,
+          "url": "https://es.wallapop.com/item/nuevo-legend-of-zelda-breath-of-the-wild-sw2-1336609766",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (69.95 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -3218,8 +3217,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-edicion-1214359730",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -3284,9 +3283,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-animal-crossing-new-horizons-aventura-166737147.html"
       },
       "usado": {
-        "minimo": 49.99,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623"
+        "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-1338857318"
       },
       "digital": {
         "precio": 64.99,
@@ -3330,10 +3329,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.99,
-          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-ed-1218812623",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (49.99 €)",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/animal-crossing-new-horizons-nintendo-switch-2-1338857318",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -7136,7 +7135,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200940902-hollow-knight-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 36.45,
+        "minimo": 36.9,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-hollow-knight-switch-2-edition-1335715608"
       },
@@ -7157,10 +7156,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 36.45,
+          "precio": 36.9,
           "url": "https://es.wallapop.com/item/precintado-hollow-knight-switch-2-edition-1335715608",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (36.9 €)",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (36.9 €)",
           "consultado": "2026-12-29"
         }
       ],
@@ -16324,9 +16323,9 @@
     "nsuid": "70010000098920",
     "precios": {
       "nuevo": {
-        "minimo": 49.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237"
+        "minimo": 74.68,
+        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-disgaea-7-complete-anime-157423818.html"
       },
       "usado": null,
       "digital": {
@@ -16341,6 +16340,7 @@
           "precio": 49.99,
           "url": "https://www.game.es/disgaea-7-complete-deluxe-edition-nintendo-switch-2/247237",
           "nombre": "Disgaea 7 Complete Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-29"
         },
         {
@@ -18184,9 +18184,9 @@
           "consultado": "2026-12-29"
         },
         {
-          "tienda": "MediaMarkt · vendido por infopavon",
+          "tienda": "MediaMarkt · vendido por Electro MGD",
           "tipo": "nuevo",
-          "precio": 86.7,
+          "precio": 86.69,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DYNASTY WARRIORS: ORIGINS, Acción",
           "nota": "vendedor externo del marketplace",
@@ -22514,17 +22514,7 @@
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html",
         "precioNormal": 29.99
       },
-      "ofertas": [
-        {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 35.99,
-          "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-godzilla-destroy-all-monsters-melee-remastered-1668258.html",
-          "nombre": "Nintendo Switch 2 Godzilla: Destroy All Monsters Melee Remastered",
-          "agotado": true,
-          "consultado": "2026-12-29"
-        }
-      ],
+      "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -22919,8 +22909,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1338100936",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-29"
         }
       ],
