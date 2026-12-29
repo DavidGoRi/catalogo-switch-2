@@ -14380,7 +14380,7 @@
     "nsuid": "70010000101699",
     "precios": {
       "nuevo": {
-        "minimo": 24.99,
+        "minimo": 19.99,
         "tienda": "GAME",
         "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819"
       },
@@ -14398,7 +14398,7 @@
         {
           "tienda": "GAME",
           "tipo": "nuevo",
-          "precio": 24.99,
+          "precio": 19.99,
           "url": "https://www.game.es/final-fantasy-vii-remake-intergrade-nintendo-switch-2/256819",
           "nombre": "Final Fantasy VII Remake Intergrade Nintendo Switch 2",
           "consultado": "2026-12-29"
@@ -14425,8 +14425,8 @@
       "actualizado": "2026-12-29",
       "minimos": {
         "nuevo": {
-          "precio": 24.99,
-          "fecha": "2026-12-20T23:21Z",
+          "precio": 19.99,
+          "fecha": "2026-12-29T06:12Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         },
@@ -14442,6 +14442,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 24.99,
+        "ahora": 19.99,
+        "pct": 20,
+        "fecha": "2026-12-29T06:12Z"
       }
     },
     "fisico": true,
