@@ -22,7 +22,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | El Corte Inglés | ok | 246 fichas de Switch 2 en el sitemap; 119 fichas consultadas | 119 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 162 |
-| eShop Nintendo | ok | 839 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
+| eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
 | Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 96 |
 
@@ -580,8 +580,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 24,29 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hitman-Absolution-Nintendo-Switch-2-Edition-3226990.html (pack de mejora: 4,99 €)
 
 ### Hogwarts Legacy
-- Nuevo — GAME — 29,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559
-- ⭐ Nuevo — MediaMarkt — 38,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html
+- ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559
+- Nuevo — MediaMarkt — 38,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html
 - Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200045045-hogwarts-legacy-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/245485
 - ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681 (mediana de 4 anuncios; enlace al más cercano (35 €))
