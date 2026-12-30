@@ -99,7 +99,7 @@
         "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
       },
       "usado": {
-        "minimo": 72.5,
+        "minimo": 70,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1339421765"
       },
@@ -163,10 +163,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 72.5,
+          "precio": 70,
           "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1339421765",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (70 €)",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (70 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -300,8 +300,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch-2-1338233909",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -1680,9 +1680,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-fire-emblem-fortunes-weave-accion-179667165.html"
       },
       "usado": {
-        "minimo": 56,
+        "minimo": 57,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614"
+        "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1315604600"
       },
       "digital": {
         "precio": 69.99,
@@ -1736,10 +1736,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 56,
-          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
+          "precio": 57,
+          "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1315604600",
+          "anuncios": 13,
+          "nota": "mediana de 13 anuncios; enlace al más cercano (57 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -1763,7 +1763,7 @@
           "precio": 50,
           "fecha": "2026-12-23T18:46Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 56
+          "maximo": 57
         },
         "digital": {
           "precio": 69.99,
@@ -2003,8 +2003,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339046512",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -14798,13 +14798,27 @@
     "nsuid": "70010000095204",
     "precios": {
       "nuevo": null,
-      "usado": null,
+      "usado": {
+        "minimo": 24.5,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/street-fighter-6-switch-2-1339274554"
+      },
       "digital": {
         "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Street-Fighter-6-2792834.html",
         "precioNormal": 39.99
       },
-      "ofertas": [],
+      "ofertas": [
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 24.5,
+          "url": "https://es.wallapop.com/item/street-fighter-6-switch-2-1339274554",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (22 €)",
+          "consultado": "2026-12-30"
+        }
+      ],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -14816,6 +14830,12 @@
       },
       "actualizado": "2026-12-30",
       "minimos": {
+        "usado": {
+          "precio": 24.5,
+          "fecha": "2026-12-30T08:36Z",
+          "desde": "2026-12-29T16:03Z",
+          "maximo": 30
+        },
         "digital": {
           "precio": 19.99,
           "fecha": "2026-12-15T19:28Z",
@@ -15676,8 +15696,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1335656688",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -16066,8 +16086,8 @@
           "tipo": "usado",
           "precio": 30,
           "url": "https://es.wallapop.com/item/star-wars-outlaws-gold-edition-nintendo-switch-1336127062",
-          "anuncios": 13,
-          "nota": "mediana de 13 anuncios; enlace al más cercano (30 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -16442,7 +16462,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 19.45,
+        "minimo": 19,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184"
       },
@@ -16463,10 +16483,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 19.45,
+          "precio": 19,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184",
-          "anuncios": 20,
-          "nota": "mediana de 20 anuncios; enlace al más cercano (19 €)",
+          "anuncios": 21,
+          "nota": "mediana de 21 anuncios; enlace al más cercano (19 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -20001,13 +20021,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 34.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 36.99,
-        "ahora": 34.99,
-        "pct": 5,
-        "fecha": "2026-12-23T08:34Z"
       }
     },
     "fisico": true,
@@ -21721,9 +21734,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-final-fantasy-resonance-nintendo-switch-2-accion-179667394.html"
       },
       "usado": {
-        "minimo": 52.45,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-1315896317"
+        "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1320067589"
       },
       "digital": {
         "precio": 53.99,
@@ -21751,10 +21764,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.45,
-          "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-1315896317",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (54.9 €)",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/final-fantasy-resonance-nintendo-switch-2-1320067589",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -22346,13 +22359,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 59.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 59.9,
-        "ahora": 44.9,
-        "pct": 25,
-        "fecha": "2026-12-23T08:34Z"
       }
     },
     "fisico": true,
@@ -23032,7 +23038,7 @@
       "usado": {
         "minimo": 35,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1338100936"
+        "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-1338878708"
       },
       "digital": {
         "precio": 69.99,
@@ -23051,7 +23057,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 35,
-          "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-2-1338100936",
+          "url": "https://es.wallapop.com/item/ea-sports-fc-27-para-nintendo-switch-1338878708",
           "anuncios": 15,
           "nota": "mediana de 15 anuncios; enlace al más cercano (35 €)",
           "consultado": "2026-12-30"
