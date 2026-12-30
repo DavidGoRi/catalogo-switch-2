@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 138 |
-| El Corte Inglés | ok | 244 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
+| El Corte Inglés | ok | 246 fichas de Switch 2 en el sitemap; 119 fichas consultadas | 119 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 161 |
 | eShop Nintendo | ok | 838 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
@@ -723,7 +723,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 59,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html
 
 ### Little Nightmares Enhanced Edition - Complete Edition
-- ⭐ Nuevo — GAME — 19,99 € — https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993
+- ⭐ Nuevo — El Corte Inglés — 19,90 € — https://www.elcorteingles.es/videojuegos/A200045451-little-nightmares-enhanced-complete-edition-nintendo-switch-2/
+- Nuevo — GAME — 19,99 € — https://www.game.es/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2/247993
 - ⭐ Digital — eShop — 7,49 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html
 
 ### Little Nightmares II Enhanced Edition
@@ -1345,6 +1346,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ ⚠️ Nuevo — MediaMarkt — 69,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-super-mario-party-jamboree-jamboree-tv-aventura-154058187.html
 - Nuevo — GAME — 69,99 € — https://www.game.es/super-mario-party-jamboree-nsw2-edition-nintendo-switch-2/243848
 - Nuevo — Xtralife — 69,99 € — https://www.xtralife.com/producto/super-mario-party-jamboree-switch-2/103682
+- Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A55299918-super-mario-party-jamboree-nintendo-switch-2/
 - ⚠️ Nuevo — MediaMarkt · vendido por MS2 Digital — 106,07 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-sw2-super-mario-party-jamboree-arcade-158292635.html (vendedor externo del marketplace)
 - ⭐ ⚠️ Usado — Wallapop — 58,25 € — https://es.wallapop.com/item/super-mario-party-jamboree-nintendo-switch-2-1155932216 (mediana de 2 anuncios; enlace al más cercano (61.99 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html (pack de mejora: 19,99 €)
