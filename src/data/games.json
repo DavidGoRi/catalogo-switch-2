@@ -582,17 +582,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
-          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
+          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
-          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
+          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -1337,17 +1337,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
-          "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/star-fox-switch-2/263748",
+          "nombre": "Star Fox - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-switch-2/263748",
-          "nombre": "Star Fox - Switch 2",
+          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
+          "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -1942,7 +1942,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-1339621345"
+        "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch2-1339560584"
       },
       "digital": {
         "precio": 59.99,
@@ -3286,7 +3286,6 @@
           "precio": 59.99,
           "url": "https://www.game.es/animal-crossing-new-horizons-nsw2-edition-nintendo-switch-2/253264",
           "nombre": "Animal Crossing New Horizons NSW2 Edition Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -15517,7 +15516,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 57.45,
+        "minimo": 55,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1339238910"
       },
