@@ -1337,17 +1337,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
-          "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/star-fox-switch-2/263748",
+          "nombre": "Star Fox - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-switch-2/263748",
-          "nombre": "Star Fox - Switch 2",
+          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
+          "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -23729,11 +23729,7 @@
     ],
     "nsuid": "70010000130303",
     "precios": {
-      "nuevo": {
-        "minimo": 24.9,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/"
-      },
+      "nuevo": null,
       "usado": {
         "minimo": 20,
         "tienda": "Wallapop",
@@ -23750,6 +23746,7 @@
           "precio": 24.9,
           "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/",
           "nombre": "The Walking Dead Streets of Survival Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -23772,12 +23769,6 @@
       },
       "actualizado": "2026-12-30",
       "minimos": {
-        "nuevo": {
-          "precio": 24.9,
-          "fecha": "2026-12-21T10:38Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 34.9
-        },
         "usado": {
           "precio": 20,
           "fecha": "2026-12-19T14:16Z",
