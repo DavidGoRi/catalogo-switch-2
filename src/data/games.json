@@ -4757,19 +4757,17 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 8.05,
+        "precio": 12.79,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html",
-        "precioMejora": 3.99,
-        "precioNormal": 12.79
+        "precioMejora": 4.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 8.05,
+        "precio": 12.79,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html",
-        "precioMejora": 3.99,
-        "precioNormal": 12.79,
+        "precioMejora": 4.99,
         "nombre": "KUUKIYOMI 4: Consider It Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-30"
       },
@@ -12906,19 +12904,17 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 18.89,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html",
-        "precioMejora": 0.99,
-        "precioNormal": 20.99
+        "precioMejora": 0.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 18.89,
+        "precio": 20.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html",
         "precioMejora": 0.99,
-        "precioNormal": 20.99,
         "nombre": "Alphadia F – Nintendo Switch™ 2 Edition",
         "consultado": "2026-12-30"
       },
@@ -12928,7 +12924,7 @@
           "precio": 18.89,
           "fecha": "2026-12-18T15:35Z",
           "desde": "2026-12-18T15:35Z",
-          "maximo": 18.89
+          "maximo": 20.99
         }
       }
     },
@@ -14437,8 +14433,9 @@
         "url": "https://es.wallapop.com/item/split-fiction-nintendo-switch-2-nuevo-precintado-1308641130"
       },
       "digital": {
-        "precio": 49.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SPLIT-FICTION-2792072.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SPLIT-FICTION-2792072.html",
+        "precioNormal": 49.99
       },
       "ofertas": [
         {
@@ -14470,8 +14467,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 49.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/SPLIT-FICTION-2792072.html",
+        "precioNormal": 49.99,
         "nombre": "SPLIT FICTION",
         "consultado": "2026-12-30"
       },
@@ -14490,18 +14488,18 @@
           "maximo": 41.99
         },
         "digital": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-30T23:05Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 49.99
         }
       },
       "bajada": {
-        "tipo": "nuevo",
-        "antes": 39.9,
-        "ahora": 36.99,
-        "pct": 7,
-        "fecha": "2026-12-28T11:03Z"
+        "tipo": "digital",
+        "antes": 49.99,
+        "ahora": 29.99,
+        "pct": 40,
+        "fecha": "2026-12-30T23:05Z"
       }
     },
     "fisico": true,
@@ -15961,9 +15959,8 @@
         "url": "https://es.wallapop.com/item/cronos-the-new-dawn-nintendo-switch-2-1339302042"
       },
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html",
-        "precioNormal": 59.99
+        "precio": 59.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html"
       },
       "ofertas": [
         {
@@ -15996,9 +15993,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 59.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html",
-        "precioNormal": 59.99,
         "nombre": "Cronos: The New Dawn",
         "consultado": "2026-12-30"
       },
@@ -16020,7 +16016,7 @@
           "precio": 29.99,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 29.99
+          "maximo": 59.99
         }
       }
     },
@@ -17336,9 +17332,8 @@
       },
       "usado": null,
       "digital": {
-        "precio": 10.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html",
-        "precioNormal": 19.99
+        "precio": 19.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html"
       },
       "ofertas": [
         {
@@ -17353,9 +17348,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 10.99,
+        "precio": 19.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html",
-        "precioNormal": 19.99,
         "nombre": "Squirrel with a Gun",
         "consultado": "2026-12-30"
       },
@@ -19728,9 +19722,8 @@
       },
       "usado": null,
       "digital": {
-        "precio": 22.74,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html",
-        "precioNormal": 34.99
+        "precio": 34.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html"
       },
       "ofertas": [
         {
@@ -19745,9 +19738,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 22.74,
+        "precio": 34.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html",
-        "precioNormal": 34.99,
         "nombre": "Smalland: Survive the Wilds",
         "consultado": "2026-12-30"
       },
@@ -22740,8 +22732,9 @@
         "url": "https://es.wallapop.com/item/ea-sports-fc-27-switch-2-1335019136"
       },
       "digital": {
-        "precio": 69.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html"
+        "precio": 27.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html",
+        "precioNormal": 69.99
       },
       "ofertas": [
         {
@@ -22765,8 +22758,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 69.99,
+        "precio": 27.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html",
+        "precioNormal": 69.99,
         "nombre": "EA SPORTS FC™ 27",
         "consultado": "2026-12-30"
       },
@@ -22785,11 +22779,18 @@
           "maximo": 45
         },
         "digital": {
-          "precio": 69.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 27.99,
+          "fecha": "2026-12-30T23:05Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 69.99,
+        "ahora": 27.99,
+        "pct": 60,
+        "fecha": "2026-12-30T23:05Z"
       }
     },
     "fisico": true,
@@ -24863,8 +24864,9 @@
         "url": "https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483"
       },
       "digital": {
-        "precio": 39.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/It-Takes-Two-3222039.html"
+        "precio": 29.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/It-Takes-Two-3222039.html",
+        "precioNormal": 39.99
       },
       "ofertas": [
         {
@@ -24904,8 +24906,9 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 39.99,
+        "precio": 29.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/It-Takes-Two-3222039.html",
+        "precioNormal": 39.99,
         "nombre": "It Takes Two",
         "consultado": "2026-12-30"
       },
@@ -24924,11 +24927,18 @@
           "maximo": 34.9
         },
         "digital": {
-          "precio": 39.99,
-          "fecha": "2026-12-15T19:28Z",
+          "precio": 29.99,
+          "fecha": "2026-12-30T23:05Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 39.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 39.99,
+        "ahora": 29.99,
+        "pct": 25,
+        "fecha": "2026-12-30T23:05Z"
       }
     },
     "fisico": true,
