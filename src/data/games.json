@@ -99,9 +99,9 @@
         "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
       },
       "usado": {
-        "minimo": 72.5,
+        "minimo": 75,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1339421765"
+        "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-1335068500"
       },
       "digital": {
         "precio": 79.99,
@@ -162,10 +162,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 72.5,
-          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-1339421765",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (70 €)",
+          "precio": 75,
+          "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-1335068500",
+          "anuncios": 3,
+          "nota": "mediana de 3 anuncios; enlace al más cercano (75 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -189,7 +189,7 @@
           "precio": 62.5,
           "fecha": "2026-12-28T02:06Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 74.95
+          "maximo": 75
         },
         "digital": {
           "precio": 79.99,
@@ -582,17 +582,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
-          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
+          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
-          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
+          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
           "consultado": "2026-12-30"
         },
         {
@@ -989,7 +989,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 68.5,
+        "minimo": 68,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855"
       },
@@ -1043,10 +1043,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 68.5,
+          "precio": 68,
           "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (68 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (68 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -1337,17 +1337,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-switch-2/263748",
-          "nombre": "Star Fox - Switch 2",
-          "consultado": "2026-12-30"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 49.99,
           "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
           "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -1978,8 +1969,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch2-1339560584",
-          "anuncios": 18,
-          "nota": "mediana de 18 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -5635,28 +5626,14 @@
       "Mejoras técnicas de resolución y rendimiento"
     ],
     "precios": {
-      "nuevo": {
-        "minimo": 91.75,
-        "tienda": "MediaMarkt · vendido por M24",
-        "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-shuten-order-aventura-170135874.html"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 52.48,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/SHUTEN-ORDER-Nintendo-Switch-2-Edition-2974442.html",
         "precioMejora": 2.49
       },
-      "ofertas": [
-        {
-          "tienda": "MediaMarkt · vendido por M24",
-          "tipo": "nuevo",
-          "precio": 91.75,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-shuten-order-aventura-170135874.html",
-          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 SHUTEN ORDER, Aventura",
-          "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-30"
-        }
-      ],
+      "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
@@ -5668,12 +5645,6 @@
       },
       "actualizado": "2026-12-30",
       "minimos": {
-        "nuevo": {
-          "precio": 70.72,
-          "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 91.75
-        },
         "digital": {
           "precio": 52.48,
           "fecha": "2026-12-15T19:05Z",
@@ -15516,9 +15487,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200191812-resident-evil-requiem-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 57.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1339238910"
+        "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786"
       },
       "digital": {
         "precio": 39.99,
@@ -15545,10 +15516,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
-          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-2-1339238910",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
+          "precio": 57.45,
+          "url": "https://es.wallapop.com/item/resident-evil-requiem-nintendo-switch-1323892786",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (59.9 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -16307,7 +16278,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 19.45,
+        "minimo": 19,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184"
       },
@@ -16328,10 +16299,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 19.45,
+          "precio": 19,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184",
-          "anuncios": 24,
-          "nota": "mediana de 24 anuncios; enlace al más cercano (19 €)",
+          "anuncios": 23,
+          "nota": "mediana de 23 anuncios; enlace al más cercano (19 €)",
           "consultado": "2026-12-30"
         }
       ],
@@ -17083,7 +17054,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773"
+        "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1338399565"
       },
       "digital": {
         "precio": 17.99,
@@ -17120,7 +17091,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773",
+          "url": "https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1338399565",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-30"
@@ -18605,7 +18576,7 @@
       "usado": {
         "minimo": 67,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441"
+        "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-switch-2-1330148170"
       },
       "digital": {
         "precio": 55.99,
@@ -18625,7 +18596,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 67,
-          "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-nintendo-switch-2-1332023441",
+          "url": "https://es.wallapop.com/item/indiana-jones-y-el-gran-circulo-switch-2-1330148170",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-30"
@@ -24908,7 +24879,7 @@
       "usado": {
         "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-it-takes-two-nintendo-switch-2-1338931533"
+        "url": "https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483"
       },
       "digital": {
         "precio": 39.99,
@@ -24943,7 +24914,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 30,
-          "url": "https://es.wallapop.com/item/precintado-it-takes-two-nintendo-switch-2-1338931533",
+          "url": "https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-30"
