@@ -1337,17 +1337,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
-          "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/star-fox-switch-2/263748",
+          "nombre": "Star Fox - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-switch-2/263748",
-          "nombre": "Star Fox - Switch 2",
+          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
+          "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -14796,9 +14796,9 @@
     "nsuid": "70010000095418",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559"
+        "minimo": 38.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html"
       },
       "usado": {
         "minimo": 35,
@@ -14817,6 +14817,7 @@
           "precio": 29.99,
           "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -14882,13 +14883,6 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 17.99
         }
-      },
-      "bajada": {
-        "tipo": "nuevo",
-        "antes": 38.9,
-        "ahora": 29.99,
-        "pct": 23,
-        "fecha": "2026-12-30T16:03Z"
       }
     },
     "fisico": true,
@@ -25635,6 +25629,7 @@
           "precio": 29.99,
           "url": "https://www.game.es/minecraft-edicion-nintendo-switch-2/266289",
           "nombre": "Minecraft Edición Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
