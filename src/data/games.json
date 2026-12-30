@@ -825,26 +825,35 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 29.99,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/TOKYO-SCRAMBLE-3016780.html"
+        "precio": 14.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/TOKYO-SCRAMBLE-3016780.html",
+        "precioNormal": 29.99
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 29.99,
+        "precio": 14.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/TOKYO-SCRAMBLE-3016780.html",
+        "precioNormal": 29.99,
         "nombre": "TOKYO SCRAMBLE",
         "consultado": "2026-12-30"
       },
       "actualizado": "2026-12-30",
       "minimos": {
         "digital": {
-          "precio": 29.99,
-          "fecha": "2026-12-15T19:05Z",
+          "precio": 14.99,
+          "fecha": "2026-12-30T14:30Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
+      },
+      "bajada": {
+        "tipo": "digital",
+        "antes": 29.99,
+        "ahora": 14.99,
+        "pct": 50,
+        "fecha": "2026-12-30T14:30Z"
       }
     },
     "fisico": false,
@@ -1347,17 +1356,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
-          "nombre": "Star Fox Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/star-fox-switch-2/263748",
+          "nombre": "Star Fox - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 49.99,
-          "url": "https://www.game.es/star-fox-switch-2/263748",
-          "nombre": "Star Fox - Switch 2",
+          "url": "https://www.game.es/star-fox-nintendo-switch-2/261234",
+          "nombre": "Star Fox Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -5016,13 +5025,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 29.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 29.99,
-        "ahora": 17.99,
-        "pct": 40,
-        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": true
@@ -5579,13 +5581,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 4.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 4.99,
-        "ahora": 3.49,
-        "pct": 30,
-        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false
@@ -7553,13 +7548,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 14.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 14.99,
-        "ahora": 10.49,
-        "pct": 30,
-        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false
@@ -13221,13 +13209,6 @@
           "desde": "2026-12-16T14:14Z",
           "maximo": 4.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 4.99,
-        "ahora": 3.49,
-        "pct": 30,
-        "fecha": "2026-12-23T14:05Z"
       }
     },
     "fisico": false
