@@ -582,17 +582,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
-          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
+          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
           "consultado": "2026-12-30"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556",
-          "nombre": "Hyrule Warriors La era del Destierro - Switch 2",
+          "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-nintendo-switch-2/251054",
+          "nombre": "Hyrule Warriors La era del Destierro Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-30"
         },
         {
@@ -1002,8 +1002,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/pokemon-pokopia-switch-2/259562",
-          "nombre": "Pokémon Pokopia - Switch 2",
+          "url": "https://www.game.es/pokemon-pokopia-nintendo-switch-2/253592",
+          "nombre": "Pokémon Pokopia Nintendo Switch 2",
           "consultado": "2026-12-30"
         },
         {
@@ -1686,8 +1686,8 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 69.99,
-          "url": "https://www.game.es/fire-emblem-fortunes-weave-switch-2/267650",
-          "nombre": "Fire Emblem Fortunes Weave - Switch 2",
+          "url": "https://www.game.es/fire-emblem-fortunes-weave-nintendo-switch-2/263099",
+          "nombre": "Fire Emblem Fortune´s Weave Nintendo Switch 2",
           "consultado": "2026-12-30"
         },
         {
@@ -6478,13 +6478,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 15.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 15.99,
-        "ahora": 7.99,
-        "pct": 50,
-        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -6595,13 +6588,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 15.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 15.99,
-        "ahora": 7.99,
-        "pct": 50,
-        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -11014,13 +11000,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 20.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 20.99,
-        "ahora": 12.59,
-        "pct": 40,
-        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
@@ -11465,13 +11444,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 20.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 20.99,
-        "ahora": 10.49,
-        "pct": 50,
-        "fecha": "2026-12-23T23:09Z"
       }
     },
     "fisico": false
