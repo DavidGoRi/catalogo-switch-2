@@ -235,7 +235,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/donkey-kong-country-tropical-freeze-switch-1337970444"
+        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch2-1339561514"
       },
       "digital": {
         "precio": 69.99,
@@ -297,7 +297,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/donkey-kong-country-tropical-freeze-switch-1337970444",
+          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch2-1339561514",
           "anuncios": 8,
           "nota": "mediana de 8 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-31"
@@ -572,7 +572,11 @@
         "tienda": "GAME",
         "url": "https://www.game.es/hyrule-warriors-la-era-del-destierro-switch-2/259556"
       },
-      "usado": null,
+      "usado": {
+        "minimo": 50,
+        "tienda": "Wallapop",
+        "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1339854425"
+      },
       "digital": {
         "precio": 69.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Hyrule-Warriors-La-era-del-destierro-2789659.html"
@@ -603,6 +607,15 @@
           "nombre": "Juego Nintendo Switch 2  - Hyrule Warriors: Crónica del Sellado, para Nintendo Switch 2, Estándar, Aventura",
           "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-31"
+        },
+        {
+          "tienda": "Wallapop",
+          "tipo": "usado",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/hyrule-warriors-la-era-del-destierro-switch-2-1339854425",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (45 €)",
+          "consultado": "2026-12-31"
         }
       ],
       "digitalOferta": {
@@ -620,6 +633,12 @@
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 69.99
+        },
+        "usado": {
+          "precio": 45,
+          "fecha": "2026-12-17T18:32Z",
+          "desde": "2026-12-15T19:05Z",
+          "maximo": 66
         },
         "digital": {
           "precio": 69.99,
@@ -989,9 +1008,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 65,
+        "minimo": 68,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/juego-nintendo-switch-pokemon-pokopia-1339669656"
+        "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855"
       },
       "digital": {
         "precio": 69.99,
@@ -1043,10 +1062,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 65,
-          "url": "https://es.wallapop.com/item/juego-nintendo-switch-pokemon-pokopia-1339669656",
+          "precio": 68,
+          "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855",
           "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
+          "nota": "mediana de 9 anuncios; enlace al más cercano (68 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -1158,7 +1177,7 @@
         "url": "https://www.game.es/yoshi-and-the-mysterious-book-switch-2/263747"
       },
       "usado": {
-        "minimo": 50,
+        "minimo": 52.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/juego-nintendo-switch-yoshi-mysterious-book-1339356827"
       },
@@ -1195,10 +1214,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 50,
+          "precio": 52.5,
           "url": "https://es.wallapop.com/item/juego-nintendo-switch-yoshi-mysterious-book-1339356827",
-          "anuncios": 7,
-          "nota": "mediana de 7 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 6,
+          "nota": "mediana de 6 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -2947,9 +2966,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 42,
+        "minimo": 44.9,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-switch-2-edicion-1291016762"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293"
       },
       "digital": {
         "precio": 69.99,
@@ -2984,10 +3003,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 42,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-switch-2-edicion-1291016762",
+          "precio": 44.9,
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293",
           "anuncios": 21,
-          "nota": "mediana de 21 anuncios; enlace al más cercano (42 €)",
+          "nota": "mediana de 21 anuncios; enlace al más cercano (44.9 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -4013,9 +4032,9 @@
         "url": "https://www.xtralife.com/producto/rune-factory-guardians-of-azuma-switch-2/103699"
       },
       "usado": {
-        "minimo": 37.5,
+        "minimo": 39.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301"
+        "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1339855322"
       },
       "digital": {
         "precio": 34.99,
@@ -4035,10 +4054,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 37.5,
-          "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1223894301",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (35 €)",
+          "precio": 39.99,
+          "url": "https://es.wallapop.com/item/rune-factory-guardians-of-azuma-switch-2-1339855322",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (39.99 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -4921,8 +4940,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -14169,7 +14188,7 @@
       "usado": {
         "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-1330306910"
+        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461"
       },
       "digital": {
         "precio": 27.99,
@@ -14205,7 +14224,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 45,
-          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-1330306910",
+          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-31"
