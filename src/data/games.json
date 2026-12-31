@@ -22809,11 +22809,7 @@
     ],
     "nsuid": "70010000110124",
     "precios": {
-      "nuevo": {
-        "minimo": 34.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872"
-      },
+      "nuevo": null,
       "usado": {
         "minimo": 35,
         "tienda": "Wallapop",
@@ -22831,6 +22827,7 @@
           "precio": 34.99,
           "url": "https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872",
           "nombre": "EA Sports FC 27 Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-31"
         },
         {
@@ -22854,12 +22851,6 @@
       },
       "actualizado": "2026-12-31",
       "minimos": {
-        "nuevo": {
-          "precio": 34.99,
-          "fecha": "2026-12-20T23:21Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 69.99
-        },
         "usado": {
           "precio": 35,
           "fecha": "2026-12-28T12:03Z",
