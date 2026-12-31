@@ -1026,9 +1026,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-pokemon-pokopia-aventura-166737280.html"
       },
       "usado": {
-        "minimo": 68,
+        "minimo": 66.5,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855"
+        "url": "https://es.wallapop.com/item/juego-nintendo-switch-pokemon-pokopia-1339669656"
       },
       "digital": {
         "precio": 69.99,
@@ -1080,10 +1080,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 68,
-          "url": "https://es.wallapop.com/item/nuevo-pokemon-pokopia-nintendo-switch-2-1256952855",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (68 €)",
+          "precio": 66.5,
+          "url": "https://es.wallapop.com/item/juego-nintendo-switch-pokemon-pokopia-1339669656",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -1488,7 +1488,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/splatoon-raiders-para-nintendo-switch-1339371819"
+        "url": "https://es.wallapop.com/item/splatoon-raiders-para-nintendo-switch-2-1339902166"
       },
       "digital": {
         "precio": 49.99,
@@ -1531,9 +1531,9 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/splatoon-raiders-para-nintendo-switch-1339371819",
-          "anuncios": 10,
-          "nota": "mediana de 10 anuncios; enlace al más cercano (40 €)",
+          "url": "https://es.wallapop.com/item/splatoon-raiders-para-nintendo-switch-2-1339902166",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -1722,7 +1722,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-fire-emblem-fortunes-weave-accion-179667165.html"
       },
       "usado": {
-        "minimo": 55,
+        "minimo": 56,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614"
       },
@@ -1767,10 +1767,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 55,
+          "precio": 56,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 12,
+          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -2026,8 +2026,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339832247",
-          "anuncios": 20,
-          "nota": "mediana de 20 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -3004,9 +3004,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 42,
+        "minimo": 43.45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-switch-2-edicion-1291016762"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293"
       },
       "digital": {
         "precio": 69.99,
@@ -3041,10 +3041,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 42,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-switch-2-edicion-1291016762",
-          "anuncios": 21,
-          "nota": "mediana de 21 anuncios; enlace al más cercano (42 €)",
+          "precio": 43.45,
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293",
+          "anuncios": 20,
+          "nota": "mediana de 20 anuncios; enlace al más cercano (44.9 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -3129,6 +3129,14 @@
       },
       "ofertas": [
         {
+          "tienda": "MediaMarkt",
+          "tipo": "nuevo",
+          "precio": 39.9,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
+          "nombre": "Nintendo Switch 2 Metroid Prime 4 Beyond",
+          "consultado": "2026-12-31"
+        },
+        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 39.9,
@@ -3179,15 +3187,6 @@
           "consultado": "2026-12-31"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
-          "tipo": "nuevo",
-          "precio": 70.31,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
-          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 METROID PRIME 4: BEYOND-NINTENDO SWITCH, Acción",
-          "nota": "vendedor externo del marketplace",
-          "consultado": "2026-12-31"
-        },
-        {
           "tienda": "MediaMarkt · vendido por MS2 Digital",
           "tipo": "nuevo",
           "precio": 90.59,
@@ -3201,8 +3200,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1318799701",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -14317,8 +14316,8 @@
           "tipo": "usado",
           "precio": 45,
           "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (45 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -18688,7 +18687,7 @@
       "usado": {
         "minimo": 31,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-nintendo-switch-2-1339887719"
+        "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-nintendo-switch-2-1338582360"
       },
       "digital": {
         "precio": 8.99,
@@ -18725,7 +18724,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 31,
-          "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-nintendo-switch-2-1339887719",
+          "url": "https://es.wallapop.com/item/final-fantasy-vii-rebirth-nintendo-switch-2-1338582360",
           "anuncios": 10,
           "nota": "mediana de 10 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-31"
