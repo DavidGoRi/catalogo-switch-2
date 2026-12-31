@@ -1889,9 +1889,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 52.95,
+        "minimo": 50,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/nintendo-switch-sports-resort-switch-2-nuevo-1315932026"
+        "url": "https://es.wallapop.com/item/precintado-nintendo-switch-sports-resort-nsw2-1336939724"
       },
       "digital": {
         "precio": 49.99,
@@ -1917,10 +1917,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 52.95,
-          "url": "https://es.wallapop.com/item/nintendo-switch-sports-resort-switch-2-nuevo-1315932026",
-          "anuncios": 6,
-          "nota": "mediana de 6 anuncios; enlace al más cercano (55.9 €)",
+          "precio": 50,
+          "url": "https://es.wallapop.com/item/precintado-nintendo-switch-sports-resort-nsw2-1336939724",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (50 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -3129,14 +3129,6 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt",
-          "tipo": "nuevo",
-          "precio": 39.9,
-          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
-          "nombre": "Nintendo Switch 2 Metroid Prime 4 Beyond",
-          "consultado": "2026-12-31"
-        },
-        {
           "tienda": "El Corte Inglés",
           "tipo": "nuevo",
           "precio": 39.9,
@@ -3184,6 +3176,15 @@
           "precio": 62.99,
           "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html",
           "nombre": "Nintendo Switch 2 Metroid Prime 4: Beyond",
+          "consultado": "2026-12-31"
+        },
+        {
+          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tipo": "nuevo",
+          "precio": 70.31,
+          "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html",
+          "nombre": "Juego Nintendo Switch 2  - SWITCH 2 METROID PRIME 4: BEYOND-NINTENDO SWITCH, Acción",
+          "nota": "vendedor externo del marketplace",
           "consultado": "2026-12-31"
         },
         {
@@ -16713,7 +16714,7 @@
       "usado": {
         "minimo": 25,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/precintado-yakuza-kiwami-2-nintendo-switch-2-1315325486"
+        "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634"
       },
       "digital": {
         "precio": 14.99,
@@ -16760,7 +16761,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 25,
-          "url": "https://es.wallapop.com/item/precintado-yakuza-kiwami-2-nintendo-switch-2-1315325486",
+          "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-31"
@@ -17649,8 +17650,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 76.94,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 76.93,
+        "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -17661,9 +17662,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 76.94,
+          "precio": 76.93,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -17682,8 +17683,8 @@
       "actualizado": "2026-12-31",
       "minimos": {
         "nuevo": {
-          "precio": 76.94,
-          "fecha": "2026-12-31T09:05Z",
+          "precio": 76.93,
+          "fecha": "2026-12-31T22:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
