@@ -14807,9 +14807,9 @@
     "nsuid": "70010000095418",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559"
+        "minimo": 38.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html"
       },
       "usado": {
         "minimo": 35,
@@ -14828,6 +14828,7 @@
           "precio": 29.99,
           "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-31"
         },
         {
