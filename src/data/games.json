@@ -9360,11 +9360,7 @@
       "Mejoras técnicas de resolución y rendimiento"
     ],
     "precios": {
-      "nuevo": {
-        "minimo": 49.99,
-        "tienda": "El Corte Inglés",
-        "url": "https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 31.99,
@@ -9388,6 +9384,7 @@
           "precio": 49.99,
           "url": "https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/",
           "nombre": "Moonlight Peaks Nintendo Switch 2 Edition",
+          "agotado": true,
           "consultado": "2026-12-31"
         }
       ],
@@ -9403,12 +9400,6 @@
       },
       "actualizado": "2026-12-31",
       "minimos": {
-        "nuevo": {
-          "precio": 49.99,
-          "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 49.99
-        },
         "digital": {
           "precio": 31.99,
           "fecha": "2026-12-17T14:11Z",
@@ -14816,9 +14807,9 @@
     "nsuid": "70010000095418",
     "precios": {
       "nuevo": {
-        "minimo": 29.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559"
+        "minimo": 38.9,
+        "tienda": "MediaMarkt",
+        "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html"
       },
       "usado": {
         "minimo": 35,
@@ -14837,6 +14828,7 @@
           "precio": 29.99,
           "url": "https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559",
           "nombre": "Hogwarts Legacy Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2026-12-31"
         },
         {

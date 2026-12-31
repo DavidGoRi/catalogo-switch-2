@@ -2,7 +2,7 @@
 
 Última consulta: 2026-12-31. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **179** de 363
+- Con precio nuevo: **178** de 363
 - Con precio usado: **94**
 - Con precio digital (eShop): **341**
 - Sin ningún precio: **19**
@@ -577,8 +577,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 24,29 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Hitman-Absolution-Nintendo-Switch-2-Edition-3226990.html (pack de mejora: 4,99 €)
 
 ### Hogwarts Legacy
-- ⭐ Nuevo — GAME — 29,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559
-- Nuevo — MediaMarkt — 38,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html
+- Nuevo — GAME — 29,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/248559
+- ⭐ Nuevo — MediaMarkt — 38,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-hogwarts-legacy-1600294.html
 - Nuevo — El Corte Inglés — 39,90 € — https://www.elcorteingles.es/videojuegos/A200045045-hogwarts-legacy-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/hogwarts-legacy-nintendo-switch-2/245485
 - ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/hogwarts-legacy-nintendo-switch-2-1336060681 (mediana de 4 anuncios; enlace al más cercano (35 €))
@@ -879,7 +879,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Moonlight Peaks – Nintendo Switch 2 Edition
 - Nuevo — GAME — 44,99 € — https://www.game.es/moonlight-peaks-nintendo-switch-2-edition/268607
-- ⭐ Nuevo — El Corte Inglés — 49,99 € — https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/
+- Nuevo — El Corte Inglés — 49,99 € — https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/
 - ⭐ Digital — eShop — 31,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moonlight-Peaks-Nintendo-Switch-2-Edition-3115563.html (pack de mejora: 5,00 €)
 
 ### Moonlighter 2: The Endless Vault
