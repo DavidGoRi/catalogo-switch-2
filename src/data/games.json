@@ -1645,8 +1645,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/orbitals-nintendo-switch-precintado-1330244903",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -2026,8 +2026,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339832247",
-          "anuncios": 19,
-          "nota": "mediana de 19 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (55 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -3120,7 +3120,7 @@
       "usado": {
         "minimo": 40,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1318799701"
+        "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-edicion-1214359730"
       },
       "digital": {
         "precio": 69.99,
@@ -3199,7 +3199,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 40,
-          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-1318799701",
+          "url": "https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-edicion-1214359730",
           "anuncios": 17,
           "nota": "mediana de 17 anuncios; enlace al más cercano (40 €)",
           "consultado": "2026-12-31"
@@ -16720,7 +16720,7 @@
       "usado": {
         "minimo": 25,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/yakuza-kiwami-2-nintendo-switch-2-1297480202"
+        "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634"
       },
       "digital": {
         "precio": 14.99,
@@ -16767,7 +16767,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 25,
-          "url": "https://es.wallapop.com/item/yakuza-kiwami-2-nintendo-switch-2-1297480202",
+          "url": "https://es.wallapop.com/item/yakuza-kiwami-2-switch2-nuevo-1310600634",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (25 €)",
           "consultado": "2026-12-31"
@@ -18067,7 +18067,7 @@
         {
           "tienda": "MediaMarkt · vendido por infopavon",
           "tipo": "nuevo",
-          "precio": 86.56,
+          "precio": 86.54,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DYNASTY WARRIORS: ORIGINS, Acción",
           "nota": "vendedor externo del marketplace",
@@ -18411,9 +18411,9 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453298.html"
       },
       "usado": {
-        "minimo": 29.95,
+        "minimo": 30,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117"
+        "url": "https://es.wallapop.com/item/reanimal-switch2-nuevo-1339919794"
       },
       "digital": {
         "precio": 31.99,
@@ -18450,10 +18450,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 29.95,
-          "url": "https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (29.9 €)",
+          "precio": 30,
+          "url": "https://es.wallapop.com/item/reanimal-switch2-nuevo-1339919794",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (30 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -25615,7 +25615,7 @@
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html"
       },
       "usado": {
-        "minimo": 24,
+        "minimo": 24.49,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/minecraft-switch-2-pal-espana-nuevo-precintado-1337504825"
       },
@@ -25652,10 +25652,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 24,
+          "precio": 24.49,
           "url": "https://es.wallapop.com/item/minecraft-switch-2-pal-espana-nuevo-precintado-1337504825",
-          "anuncios": 17,
-          "nota": "mediana de 17 anuncios; enlace al más cercano (24 €)",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (24 €)",
           "consultado": "2026-12-31"
         }
       ],
@@ -26202,8 +26202,8 @@
     "nsuid": "70010000104365",
     "precios": {
       "nuevo": {
-        "minimo": 65.17,
-        "tienda": "MediaMarkt · vendido por ePolis",
+        "minimo": 62.03,
+        "tienda": "MediaMarkt · vendido por infopavon",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-diablo-iv-age-of-hatred-collection-ns2-accion-185199507.html"
       },
       "usado": null,
@@ -26214,9 +26214,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por ePolis",
+          "tienda": "MediaMarkt · vendido por infopavon",
           "tipo": "nuevo",
-          "precio": 65.17,
+          "precio": 62.03,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-diablo-iv-age-of-hatred-collection-ns2-accion-185199507.html",
           "nombre": "Juego Nintendo Switch 2  - Diablo IV Age of Hatred Collection NS2, Acción",
           "nota": "vendedor externo del marketplace",
@@ -26235,8 +26235,8 @@
       "actualizado": "2026-12-31",
       "minimos": {
         "nuevo": {
-          "precio": 64.52,
-          "fecha": "2026-12-27T16:03Z",
+          "precio": 62.03,
+          "fecha": "2026-12-31T17:02Z",
           "desde": "2026-12-23T11:42Z",
           "maximo": 65.17
         },
@@ -26246,6 +26246,13 @@
           "desde": "2026-12-15T19:28Z",
           "maximo": 69.99
         }
+      },
+      "bajada": {
+        "tipo": "nuevo",
+        "antes": 65.17,
+        "ahora": 62.03,
+        "pct": 5,
+        "fecha": "2026-12-31T17:02Z"
       }
     },
     "fisico": true,
