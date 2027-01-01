@@ -23885,15 +23885,6 @@
       },
       "ofertas": [
         {
-          "tienda": "El Corte Inglés",
-          "tipo": "nuevo",
-          "precio": 34.9,
-          "url": "https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/",
-          "nombre": "The Walking Dead Streets of Survival Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2027-01-01"
-        },
-        {
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 20,

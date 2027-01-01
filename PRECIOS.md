@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 136 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 118 fichas consultadas | 118 |
+| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 160 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
@@ -1478,7 +1478,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 16,24 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Slormancer-Nintendo-Switch-2-Edition-3238967.html
 
 ### The Walking Dead: Streets of Survival
-- Nuevo — El Corte Inglés — 34,90 € — https://www.elcorteingles.es/videojuegos/A202571164-the-walking-dead-streets-of-survival-nintendo-switch-2/
 - ⭐ ⚠️ Usado — Wallapop — 20,00 € — https://es.wallapop.com/item/the-walking-dead-streets-of-survival-switch-2-1332702090 (mediana de 2 anuncios; enlace al más cercano (15 €))
 - ⭐ Digital — eShop — 13,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Walking-Dead-Streets-of-Survival-3155140.html
 
