@@ -1900,7 +1900,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200988756-nintendo-switch-sports-resort-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 49.95,
+        "minimo": 50,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/precintado-nintendo-switch-sports-resort-nsw2-1336939724"
       },
@@ -1928,10 +1928,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 49.95,
+          "precio": 50,
           "url": "https://es.wallapop.com/item/precintado-nintendo-switch-sports-resort-nsw2-1336939724",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (50 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -2037,8 +2037,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1340190201",
-          "anuncios": 22,
-          "nota": "mediana de 22 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 21,
+          "nota": "mediana de 21 anuncios; enlace al más cercano (55 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -13022,17 +13022,15 @@
       "nuevo": null,
       "usado": null,
       "digital": {
-        "precio": 11.89,
-        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html",
-        "precioNormal": 16.99
+        "precio": 16.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html"
       },
       "ofertas": [],
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 11.89,
+        "precio": 16.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html",
-        "precioNormal": 16.99,
         "nombre": "Sugardew Island - Nintendo Switch™ 2 Edition",
         "consultado": "2027-01-01"
       },
@@ -13042,7 +13040,7 @@
           "precio": 11.89,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 11.89
+          "maximo": 16.99
         }
       }
     },
@@ -14269,9 +14267,9 @@
         "url": "https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622"
       },
       "usado": {
-        "minimo": 43,
+        "minimo": 42.9,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-es-1327302822"
+        "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337743381"
       },
       "digital": {
         "precio": 27.99,
@@ -14306,10 +14304,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 43,
-          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-switch-2-nuevo-es-1327302822",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (43 €)",
+          "precio": 42.9,
+          "url": "https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337743381",
+          "anuncios": 16,
+          "nota": "mediana de 16 anuncios; enlace al más cercano (42.8 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -14331,8 +14329,8 @@
           "maximo": 44.95
         },
         "usado": {
-          "precio": 43,
-          "fecha": "2026-12-21T19:21Z",
+          "precio": 42.9,
+          "fecha": "2027-01-01T23:33Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 47.91
         },
@@ -18388,20 +18386,20 @@
       },
       "ofertas": [
         {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 39.99,
-          "url": "https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097",
-          "nombre": "REANIMAL Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
-          "consultado": "2027-01-01"
-        },
-        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 39.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453298.html",
           "nombre": "Nintendo Switch 2 Reanimal (Deluxe Edition) (Game Key Card)",
+          "consultado": "2027-01-01"
+        },
+        {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 54.99,
+          "url": "https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097",
+          "nombre": "REANIMAL Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2027-01-01"
         },
         {
@@ -21236,9 +21234,8 @@
       },
       "usado": null,
       "digital": {
-        "precio": 18.39,
-        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html",
-        "precioNormal": 22.99
+        "precio": 22.99,
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html"
       },
       "ofertas": [
         {
@@ -21261,9 +21258,8 @@
       "digitalOferta": {
         "tienda": "eShop Nintendo",
         "tipo": "digital",
-        "precio": 18.39,
+        "precio": 22.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Solarpunk-3104696.html",
-        "precioNormal": 22.99,
         "nombre": "Solarpunk",
         "consultado": "2027-01-01"
       },
@@ -21279,7 +21275,7 @@
           "precio": 18.39,
           "fecha": "2026-12-15T19:28Z",
           "desde": "2026-12-15T19:28Z",
-          "maximo": 18.39
+          "maximo": 22.99
         }
       }
     },
@@ -22802,8 +22798,8 @@
           "tipo": "usado",
           "precio": 35,
           "url": "https://es.wallapop.com/item/ea-sports-fc-27-switch-2-1335019136",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (35 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (35 €)",
           "consultado": "2027-01-01"
         }
       ],
