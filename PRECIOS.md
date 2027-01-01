@@ -24,7 +24,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 160 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 97 |
+| Wallapop | ok | 332 búsquedas | 97 |
 
 ## Enlaces por juego
 
@@ -252,7 +252,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — Xtralife — 39,95 € — https://www.xtralife.com/producto/cyberpunk-2077-ultimate-edition-switch-2/103622
 - ⚠️ Nuevo — MediaMarkt — 49,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-cyberpunk-2077-ultimate-edition-1598484.html
 - Nuevo — El Corte Inglés — 49,90 € — https://www.elcorteingles.es/videojuegos/A55510828-cyberpunk-2077-ultimate-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461 (mediana de 16 anuncios; enlace al más cercano (45 €))
+- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1337366461 (mediana de 17 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html
 
 ### Daemon X Machina: Titanic Scion
@@ -412,7 +412,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### EA SPORTS FC 26
 - Nuevo — GAME — 29,99 € — https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617
-- ⭐ Usado — Wallapop — 19,95 € — https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004 (mediana de 24 anuncios; enlace al más cercano (19.9 €))
+- ⭐ Usado — Wallapop — 19,45 € — https://es.wallapop.com/item/ea-sports-fc-26-nintendo-switch-1332195184 (mediana de 22 anuncios; enlace al más cercano (19 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-26-2873781.html
 
 ### EA SPORTS FC 27
@@ -431,7 +431,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/
 - Nuevo — GAME — 59,99 € — https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/247990
 - Nuevo — GAME — 59,99 € — https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/270332
-- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292 (mediana de 15 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292 (mediana de 16 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ELDEN-RING-Tarnished-Edition-2791969.html
 
 ### Everything is Crab – Nintendo Switch 2 Edition
@@ -486,7 +486,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/fire-emblem-fortunes-weave-nintendo-switch-2/263099
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200988753-fire-emblem-fortunes-weave-nintendo-switch-2/
 - ⚠️ Nuevo — MediaMarkt · vendido por Blan SRL ES — 97,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fire-emblem-fortunes-weave-juego-de-rol-187654356.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 56,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614 (mediana de 12 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614 (mediana de 11 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html
 
 ### Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition
@@ -674,7 +674,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/kirby-y-la-tierra-olvidada-nsw2-edition-nintendo-switch-2/243849
 - Nuevo — Xtralife — 74,99 € — https://www.xtralife.com/producto/kirby-and-the-forgotten-land-switch-2/103684
 - Nuevo — El Corte Inglés — 79,99 € — https://www.elcorteingles.es/videojuegos/A55299919-kirby-y-la-tierra-olvidada-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 58,00 € — https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-1336811650 (mediana de 7 anuncios; enlace al más cercano (58 €))
+- ⭐ Usado — Wallapop — 60,50 € — https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-1336811650 (mediana de 8 anuncios; enlace al más cercano (58 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Kirby-y-la-tierra-olvidada-Nintendo-Switch-2-Edition-El-mundo-astral-2787773.html (pack de mejora: 19,99 €)
 
 ### Kirby and the World Beyond
@@ -786,7 +786,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⚠️ Nuevo — MediaMarkt — 29,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-marvel-cosmic-invasion-accion-166737143.html
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200269230-marvel-cosmic-invasion-nintendo-switch-2/
 - Nuevo — GAME — 39,99 € — https://www.game.es/marvel-cosmic-invasion-nintendo-switch-2/253724
-- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1338399565 (mediana de 6 anuncios; enlace al más cercano (30 €))
+- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/marvel-cosmic-invasion-nintendo-switch-2-1287927773 (mediana de 6 anuncios; enlace al más cercano (30 €))
 - ⭐ Digital — eShop — 17,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/MARVEL-Cosmic-Invasion-2945386.html
 
 ### Marvel's Guardians of the Galaxy: Encore Edition
@@ -1638,7 +1638,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 54,99 € — https://www.game.es/yoshi-and-the-mysterious-book-nintendo-switch-2/267317
 - ⭐ Nuevo — GAME — 59,99 € — https://www.game.es/yoshi-and-the-mysterious-book-switch-2/263747
 - Nuevo — GAME — 69,99 € — https://www.game.es/yoshi-and-the-mysterious-book-nintendo-switch-2/258399
-- ⭐ Usado — Wallapop — 52,50 € — https://es.wallapop.com/item/juego-nintendo-switch-yoshi-mysterious-book-1339356827 (mediana de 6 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/juego-nintendo-switch-yoshi-mysterious-book-1339356827 (mediana de 7 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Yoshi-and-the-Mysterious-Book-2915259.html
 
 ### Ys VIII: Lacrimosa of DANA
