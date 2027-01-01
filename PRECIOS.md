@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 137 |
 | El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 en el sitemap (se mantienen los últimos precios conocidos) | 160 |
+| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 160 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 332 búsquedas | 98 |
+| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 98 |
 
 ## Enlaces por juego
 
@@ -1097,8 +1097,8 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Rayman-Legends-Retold-3110638.html
 
 ### REANIMAL
+- Nuevo — GAME — 39,99 € — https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097
 - ⭐ Nuevo — MediaMarkt — 39,99 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453298.html
-- Nuevo — GAME — 54,99 € — https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097
 - Nuevo — MediaMarkt · vendido por M24 — 58,33 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453261.html (vendedor externo del marketplace)
 - ⭐ Usado — Wallapop — 29,95 € — https://es.wallapop.com/item/reanimal-nintendo-switch-2-1327388117 (mediana de 8 anuncios; enlace al más cercano (29.9 €))
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/REANIMAL-2994010.html

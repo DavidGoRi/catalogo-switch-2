@@ -18386,20 +18386,20 @@
       },
       "ofertas": [
         {
+          "tienda": "GAME",
+          "tipo": "nuevo",
+          "precio": 39.99,
+          "url": "https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097",
+          "nombre": "REANIMAL Deluxe Edition Nintendo Switch 2",
+          "agotado": true,
+          "consultado": "2027-01-01"
+        },
+        {
           "tienda": "MediaMarkt",
           "tipo": "nuevo",
           "precio": 39.99,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-reanimal-terror-161453298.html",
           "nombre": "Nintendo Switch 2 Reanimal (Deluxe Edition) (Game Key Card)",
-          "consultado": "2027-01-01"
-        },
-        {
-          "tienda": "GAME",
-          "tipo": "nuevo",
-          "precio": 54.99,
-          "url": "https://www.game.es/reanimal-deluxe-edition-nintendo-switch-2/250097",
-          "nombre": "REANIMAL Deluxe Edition Nintendo Switch 2",
-          "agotado": true,
           "consultado": "2027-01-01"
         },
         {
