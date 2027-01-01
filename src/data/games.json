@@ -99,7 +99,7 @@
         "url": "https://www.xtralife.com/producto/mario-kart-world-nintendo-switch-2/83221"
       },
       "usado": {
-        "minimo": 74.9,
+        "minimo": 74.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/mario-kart-world-ns2-1313632210"
       },
@@ -121,17 +121,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2027-01-01"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2027-01-01"
         },
         {
@@ -162,10 +162,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 74.9,
+          "precio": 74.95,
           "url": "https://es.wallapop.com/item/mario-kart-world-ns2-1313632210",
-          "anuncios": 5,
-          "nota": "mediana de 5 anuncios; enlace al más cercano (74.9 €)",
+          "anuncios": 4,
+          "nota": "mediana de 4 anuncios; enlace al más cercano (74.9 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -1743,8 +1743,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1331909614",
-          "anuncios": 12,
-          "nota": "mediana de 12 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 11,
+          "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -3006,9 +3006,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 44.95,
+        "minimo": 44.9,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/juego-leyendas-pokemon-z-a-nintendo-switch-2-1340070793"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293"
       },
       "digital": {
         "precio": 69.99,
@@ -3043,10 +3043,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 44.95,
-          "url": "https://es.wallapop.com/item/juego-leyendas-pokemon-z-a-nintendo-switch-2-1340070793",
-          "anuncios": 18,
-          "nota": "mediana de 18 anuncios; enlace al más cercano (45 €)",
+          "precio": 44.9,
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293",
+          "anuncios": 19,
+          "nota": "mediana de 19 anuncios; enlace al más cercano (44.9 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -14416,8 +14416,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292",
-          "anuncios": 14,
-          "nota": "mediana de 14 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 15,
+          "nota": "mediana de 15 anuncios; enlace al más cercano (50 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -17618,8 +17618,8 @@
     "nsuid": "70010000103194",
     "precios": {
       "nuevo": {
-        "minimo": 76.92,
-        "tienda": "MediaMarkt · vendido por Blan SRL ES",
+        "minimo": 76.91,
+        "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html"
       },
       "usado": null,
@@ -17629,9 +17629,9 @@
       },
       "ofertas": [
         {
-          "tienda": "MediaMarkt · vendido por Blan SRL ES",
+          "tienda": "MediaMarkt · vendido por M24",
           "tipo": "nuevo",
-          "precio": 76.92,
+          "precio": 76.91,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-elder-scrolls-v-skyrim-anniversary-edition-juego-de-rol-174957811.html",
           "nombre": "Juego Nintendo Switch 2  - The Elder Scrolls V: Skyrim Anniversary Edition, Juego de rol",
           "nota": "vendedor externo del marketplace",
@@ -17649,8 +17649,8 @@
       "actualizado": "2027-01-01",
       "minimos": {
         "nuevo": {
-          "precio": 76.92,
-          "fecha": "2027-01-01T09:03Z",
+          "precio": 76.91,
+          "fecha": "2027-01-01T15:02Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 77.32
         },
@@ -18023,9 +18023,9 @@
           "consultado": "2027-01-01"
         },
         {
-          "tienda": "MediaMarkt · vendido por Electro MGD",
+          "tienda": "MediaMarkt · vendido por infopavon",
           "tipo": "nuevo",
-          "precio": 86.45,
+          "precio": 86.44,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-dynasty-warriors-origins-accion-165065072.html",
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DYNASTY WARRIORS: ORIGINS, Acción",
           "nota": "vendedor externo del marketplace",
