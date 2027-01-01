@@ -121,17 +121,17 @@
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
-          "nombre": "Mario Kart World - Switch 2",
+          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
+          "nombre": "Mario Kart World Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2027-01-01"
         },
         {
           "tienda": "GAME",
           "tipo": "nuevo",
           "precio": 79.99,
-          "url": "https://www.game.es/mario-kart-world-nintendo-switch-2/243842",
-          "nombre": "Mario Kart World Nintendo Switch 2",
-          "agotado": true,
+          "url": "https://www.game.es/mario-kart-world-switch-2/259549",
+          "nombre": "Mario Kart World - Switch 2",
           "consultado": "2027-01-01"
         },
         {
@@ -164,8 +164,8 @@
           "tipo": "usado",
           "precio": 74.95,
           "url": "https://es.wallapop.com/item/mario-kart-world-ns2-1313632210",
-          "anuncios": 4,
-          "nota": "mediana de 4 anuncios; enlace al más cercano (74.9 €)",
+          "anuncios": 2,
+          "nota": "mediana de 2 anuncios; enlace al más cercano (74.9 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -235,7 +235,7 @@
       "usado": {
         "minimo": 55,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch2-1339561514"
+        "url": "https://es.wallapop.com/item/donkey-kong-country-tropical-freeze-switch-1337970444"
       },
       "digital": {
         "precio": 69.99,
@@ -297,7 +297,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 55,
-          "url": "https://es.wallapop.com/item/donkey-kong-bananza-nintendo-switch2-1339561514",
+          "url": "https://es.wallapop.com/item/donkey-kong-country-tropical-freeze-switch-1337970444",
           "anuncios": 11,
           "nota": "mediana de 11 anuncios; enlace al más cercano (55 €)",
           "consultado": "2027-01-01"
@@ -1063,8 +1063,8 @@
           "tipo": "usado",
           "precio": 65,
           "url": "https://es.wallapop.com/item/pokemon-pokopia-nintendo-switch-2-1278863754",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (65 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (65 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -2755,7 +2755,7 @@
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-kirby-y-la-tierra-olvidada-el-mundo-astral-aventura-154058244.html"
       },
       "usado": {
-        "minimo": 60.5,
+        "minimo": 58,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-1336811650"
       },
@@ -2809,10 +2809,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 60.5,
+          "precio": 58,
           "url": "https://es.wallapop.com/item/kirby-y-la-tierra-olvidada-switch-2-precintado-1336811650",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (58 €)",
+          "anuncios": 7,
+          "nota": "mediana de 7 anuncios; enlace al más cercano (58 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -2919,9 +2919,9 @@
           "consultado": "2027-01-01"
         },
         {
-          "tienda": "MediaMarkt · vendido por MS2 Digital",
+          "tienda": "MediaMarkt · vendido por ASD ES",
           "tipo": "nuevo",
-          "precio": 105.95,
+          "precio": 105.94,
           "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-sw2-super-mario-party-jamboree-arcade-158292635.html",
           "nombre": "Juego Nintendo Switch 2  - SW2 SUPER MARIO PARTY JAMBOREE, Arcade",
           "nota": "vendedor externo del marketplace",
@@ -3006,9 +3006,9 @@
         "url": "https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/"
       },
       "usado": {
-        "minimo": 44.9,
+        "minimo": 45,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293"
+        "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1331215922"
       },
       "digital": {
         "precio": 69.99,
@@ -3043,10 +3043,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 44.9,
-          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-nuevo-1282171293",
-          "anuncios": 19,
-          "nota": "mediana de 19 anuncios; enlace al más cercano (44.9 €)",
+          "precio": 45,
+          "url": "https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1331215922",
+          "anuncios": 18,
+          "nota": "mediana de 18 anuncios; enlace al más cercano (45 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -3071,7 +3071,7 @@
           "precio": 40,
           "fecha": "2026-12-15T19:05Z",
           "desde": "2026-12-15T19:05Z",
-          "maximo": 44.95
+          "maximo": 45
         },
         "digital": {
           "precio": 69.99,
@@ -3779,11 +3779,7 @@
         "tienda": "MediaMarkt",
         "url": "https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-xenoblade-chronicles-x-definitive-edition-nintendo-switch-juego-de-rol-172072768.html"
       },
-      "usado": {
-        "minimo": 52.95,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-switch-2-1252633223"
-      },
+      "usado": null,
       "digital": {
         "precio": 64.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-X-Definitive-Edition-Nintendo-Switch-2-Edition-3026104.html",
@@ -3822,15 +3818,6 @@
           "url": "https://www.game.es/xenoblade-chronicles-x-definitive-edition-nsw2-edition-nintendo-switch-2/257621",
           "nombre": "Xenoblade Chronicles X Definitive Edition NSW2 Edition Nintendo Switch 2",
           "consultado": "2027-01-01"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 52.95,
-          "url": "https://es.wallapop.com/item/xenoblade-chronicles-x-definitive-edition-switch-2-1252633223",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (50.99 €)",
-          "consultado": "2027-01-01"
         }
       ],
       "digitalOferta": {
@@ -3849,12 +3836,6 @@
           "fecha": "2026-12-16T10:03Z",
           "desde": "2026-12-15T19:05Z",
           "maximo": 59.9
-        },
-        "usado": {
-          "precio": 50.95,
-          "fecha": "2026-12-15T19:05Z",
-          "desde": "2026-12-15T19:05Z",
-          "maximo": 52.95
         },
         "digital": {
           "precio": 64.99,
@@ -4985,8 +4966,8 @@
           "tipo": "usado",
           "precio": 40,
           "url": "https://es.wallapop.com/item/hades-ii-nintendo-switch-2-precintado-1320443855",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (40 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (40 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -11083,7 +11064,7 @@
       "usado": {
         "minimo": 49.99,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/trails-in-the-sky-2nd-chapter-switch-2-1306671181"
+        "url": "https://es.wallapop.com/item/trails-in-the-sky-2nd-chapter-switch-2-1330899790"
       },
       "digital": {
         "precio": 51.99,
@@ -11122,7 +11103,7 @@
           "tienda": "Wallapop",
           "tipo": "usado",
           "precio": 49.99,
-          "url": "https://es.wallapop.com/item/trails-in-the-sky-2nd-chapter-switch-2-1306671181",
+          "url": "https://es.wallapop.com/item/trails-in-the-sky-2nd-chapter-switch-2-1330899790",
           "anuncios": 5,
           "nota": "mediana de 5 anuncios; enlace al más cercano (49.99 €)",
           "consultado": "2027-01-01"
@@ -14175,9 +14156,9 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 27.5,
+        "minimo": 26,
         "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1314369874"
+        "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1339560998"
       },
       "digital": {
         "precio": 49.99,
@@ -14196,10 +14177,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 27.5,
-          "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1314369874",
+          "precio": 26,
+          "url": "https://es.wallapop.com/item/final-fantasy-vii-remake-intergrade-switch-2-1339560998",
           "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (27 €)",
+          "nota": "mediana de 16 anuncios; enlace al más cercano (25 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -17524,7 +17505,7 @@
         "url": "https://www.game.es/the-rogue-prince-of-persia-nintendo-switch-2/253824"
       },
       "usado": {
-        "minimo": 20,
+        "minimo": 21,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1333654912"
       },
@@ -17553,10 +17534,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 20,
+          "precio": 21,
           "url": "https://es.wallapop.com/item/the-rogue-prince-of-persia-nintendo-switch-2-1333654912",
-          "anuncios": 9,
-          "nota": "mediana de 9 anuncios; enlace al más cercano (20 €)",
+          "anuncios": 8,
+          "nota": "mediana de 8 anuncios; enlace al más cercano (20 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -22020,7 +22001,7 @@
         "url": "https://www.elcorteingles.es/videojuegos/A202319896-stellar-blade-complete-edition-nintendo-switch-2/"
       },
       "usado": {
-        "minimo": 45,
+        "minimo": 45.5,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-nintendo-switch-2-1336447430"
       },
@@ -22040,10 +22021,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 45,
+          "precio": 45.5,
           "url": "https://es.wallapop.com/item/stellar-blade-complete-edition-nintendo-switch-2-1336447430",
-          "anuncios": 11,
-          "nota": "mediana de 11 anuncios; enlace al más cercano (45 €)",
+          "anuncios": 10,
+          "nota": "mediana de 10 anuncios; enlace al más cercano (45 €)",
           "consultado": "2027-01-01"
         }
       ],
@@ -25570,8 +25551,8 @@
           "tipo": "usado",
           "precio": 24,
           "url": "https://es.wallapop.com/item/minecraft-switch-2-pal-espana-nuevo-precintado-1337504825",
-          "anuncios": 16,
-          "nota": "mediana de 16 anuncios; enlace al más cercano (24 €)",
+          "anuncios": 17,
+          "nota": "mediana de 17 anuncios; enlace al más cercano (24 €)",
           "consultado": "2027-01-01"
         }
       ],
