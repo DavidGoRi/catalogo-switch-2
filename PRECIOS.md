@@ -3,7 +3,7 @@
 Última consulta: 2027-01-02. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
 - Con precio nuevo: **175** de 363
-- Con precio usado: **95**
+- Con precio usado: **94**
 - Con precio digital (eShop): **341**
 - Sin ningún precio: **19**
 
@@ -16,15 +16,15 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 |---|---|---|---|
 | Amazon.es | omitida | sus condiciones de uso prohíben el acceso automatizado y no hay API de precios sin cuenta de afiliado | 1 |
 | Fnac | bloqueada | robots.txt no permite /SearchResult/ResultList.aspx | 0 |
-| Carrefour | bloqueada | HTTP 403 | 0 |
+| Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
+| GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 137 |
 | El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
 | MediaMarkt | ok | 409 fichas de Switch 2 en el sitemap; 253 fichas consultadas | 158 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
-| GAME | error | fetch failed (se mantienen los últimos precios conocidos) | 137 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | ok | 332 búsquedas | 95 |
+| Wallapop | ok | 332 búsquedas | 94 |
 
 ## Enlaces por juego
 
@@ -330,7 +330,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Disney Epic Mickey: Rebrushed
 - Nuevo — GAME — 39,99 € — https://www.game.es/disney-epic-mickey-rebrushed-nintendo-switch-2/261235
 - ⭐ Nuevo — MediaMarkt · vendido por M24 — 48,50 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-disney-epic-mickey-rebrushed-game-key-card-1664050.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 30,95 € — https://es.wallapop.com/item/disney-epic-mickey-rebrushed-nintendo-switch-2-1339362935 (mediana de 2 anuncios; enlace al más cercano (27 €))
 - ⭐ Digital — eShop — 39,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disney-Epic-Mickey-Rebrushed-3169971.html
 
 ### Disney Speedstorm – Nintendo Switch 2 Edition
@@ -410,7 +409,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### EA SPORTS FC 26
 - Nuevo — GAME — 29,99 € — https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617
-- ⭐ Usado — Wallapop — 19,90 € — https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004 (mediana de 25 anuncios; enlace al más cercano (19.9 €))
+- ⭐ Usado — Wallapop — 19,95 € — https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004 (mediana de 24 anuncios; enlace al más cercano (19.9 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-26-2873781.html
 
 ### EA SPORTS FC 27
@@ -429,7 +428,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200972178-elden-ring-tarnished-edition-nintendo-switch-2/
 - Nuevo — GAME — 59,99 € — https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/247990
 - Nuevo — GAME — 59,99 € — https://www.game.es/elden-ring-tarnished-edition-nintendo-switch-2/270332
-- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292 (mediana de 15 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292 (mediana de 14 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/ELDEN-RING-Tarnished-Edition-2791969.html
 
 ### Everything is Crab – Nintendo Switch 2 Edition
@@ -778,7 +777,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/mario-tennis-fever-nintendo-switch-2/251057
 - Nuevo — El Corte Inglés — 79,90 € — https://www.elcorteingles.es/videojuegos/A200067441-mario-tennis-fever-nintendo-switch-2-edition/
 - Nuevo — MediaMarkt · vendido por ASD ES — 94,01 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-mario-tennis-fever-para-nintendo-switch-2-estandar-genero-deportes-deportes-177670056.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1339832579 (mediana de 8 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1339832579 (mediana de 9 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Mario-Tennis-Fever-2915160.html
 
 ### MARVEL Cosmic Invasion
@@ -1447,7 +1446,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 59,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-aventura-185199539.html
 - Nuevo — GAME — 59,99 € — https://www.game.es/the-legend-of-zelda-ocarina-of-time-switch-2/268627
 - Nuevo — El Corte Inglés — 69,90 € — https://www.elcorteingles.es/videojuegos/A202302816-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339725332 (mediana de 21 anuncios; enlace al más cercano (55 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339725332 (mediana de 20 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html
 
 ### The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition

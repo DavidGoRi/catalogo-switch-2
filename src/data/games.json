@@ -957,8 +957,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/mario-tennis-fever-nintendo-switch-2-1339832579",
-          "anuncios": 8,
-          "nota": "mediana de 8 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 9,
+          "nota": "mediana de 9 anuncios; enlace al más cercano (55 €)",
           "consultado": "2027-01-02"
         }
       ],
@@ -2037,8 +2037,8 @@
           "tipo": "usado",
           "precio": 55,
           "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1339725332",
-          "anuncios": 21,
-          "nota": "mediana de 21 anuncios; enlace al más cercano (55 €)",
+          "anuncios": 20,
+          "nota": "mediana de 20 anuncios; enlace al más cercano (55 €)",
           "consultado": "2027-01-02"
         }
       ],
@@ -14388,8 +14388,8 @@
           "tipo": "usado",
           "precio": 50,
           "url": "https://es.wallapop.com/item/elden-ring-tarnished-edition-nintendo-switch-2-1337991292",
-          "anuncios": 15,
-          "nota": "mediana de 15 anuncios; enlace al más cercano (50 €)",
+          "anuncios": 14,
+          "nota": "mediana de 14 anuncios; enlace al más cercano (50 €)",
           "consultado": "2027-01-02"
         }
       ],
@@ -16253,7 +16253,7 @@
     "precios": {
       "nuevo": null,
       "usado": {
-        "minimo": 19.9,
+        "minimo": 19.95,
         "tienda": "Wallapop",
         "url": "https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004"
       },
@@ -16274,10 +16274,10 @@
         {
           "tienda": "Wallapop",
           "tipo": "usado",
-          "precio": 19.9,
+          "precio": 19.95,
           "url": "https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004",
-          "anuncios": 25,
-          "nota": "mediana de 25 anuncios; enlace al más cercano (19.9 €)",
+          "anuncios": 24,
+          "nota": "mediana de 24 anuncios; enlace al más cercano (19.9 €)",
           "consultado": "2027-01-02"
         }
       ],
@@ -23126,11 +23126,7 @@
         "tienda": "MediaMarkt · vendido por M24",
         "url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-disney-epic-mickey-rebrushed-game-key-card-1664050.html"
       },
-      "usado": {
-        "minimo": 30.95,
-        "tienda": "Wallapop",
-        "url": "https://es.wallapop.com/item/disney-epic-mickey-rebrushed-nintendo-switch-2-1339362935"
-      },
+      "usado": null,
       "digital": {
         "precio": 39.99,
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Disney-Epic-Mickey-Rebrushed-3169971.html"
@@ -23153,15 +23149,6 @@
           "nombre": "Juego Nintendo Switch 2  - SWITCH 2 DISNEY EPIC MICKEY: REBRUSHED, Plataformas",
           "nota": "vendedor externo del marketplace",
           "consultado": "2027-01-02"
-        },
-        {
-          "tienda": "Wallapop",
-          "tipo": "usado",
-          "precio": 30.95,
-          "url": "https://es.wallapop.com/item/disney-epic-mickey-rebrushed-nintendo-switch-2-1339362935",
-          "anuncios": 2,
-          "nota": "mediana de 2 anuncios; enlace al más cercano (27 €)",
-          "consultado": "2027-01-02"
         }
       ],
       "digitalOferta": {
@@ -23179,12 +23166,6 @@
           "fecha": "2026-12-28T07:23Z",
           "desde": "2026-12-15T19:28Z",
           "maximo": 48.5
-        },
-        "usado": {
-          "precio": 30.95,
-          "fecha": "2026-12-31T12:02Z",
-          "desde": "2026-12-29T20:03Z",
-          "maximo": 34.95
         },
         "digital": {
           "precio": 39.99,
