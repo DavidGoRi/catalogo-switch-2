@@ -21,10 +21,10 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 137 |
 | El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
-| MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 158 |
+| MediaMarkt | ok | 409 fichas de Switch 2 en el sitemap; 253 fichas consultadas | 158 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
 | eBay.es | omitida | faltan EBAY_CLIENT_ID y EBAY_CLIENT_SECRET en .env | 0 |
-| Wallapop | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 95 |
+| Wallapop | ok | 332 búsquedas | 95 |
 
 ## Enlaces por juego
 
@@ -89,7 +89,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 ### Assassin's Creed Shadows
 - ⭐ Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A200263717-assassins-creed-shadows-nintendo-switch-2/
 - Nuevo — MediaMarkt · vendido por infopavon — 76,80 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-assassins-creed-shadows-aventura-165065976.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 29,99 € — https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952 (mediana de 16 anuncios; enlace al más cercano (29.99 €))
+- ⭐ Usado — Wallapop — 29,99 € — https://es.wallapop.com/item/assassin-s-creed-shadows-nintendo-switch-2-1202340952 (mediana de 17 anuncios; enlace al más cercano (29.99 €))
 - ⭐ Digital — eShop — 59,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Assassin-s-Creed-Shadows-2967695.html
 
 ### Astral Ascent – Nintendo Switch 2 Edition
@@ -410,12 +410,12 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### EA SPORTS FC 26
 - Nuevo — GAME — 29,99 € — https://www.game.es/ea-sports-fc-26-nintendo-switch-2/248617
-- ⭐ Usado — Wallapop — 19,95 € — https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1338877004 (mediana de 24 anuncios; enlace al más cercano (19.9 €))
+- ⭐ Usado — Wallapop — 20,00 € — https://es.wallapop.com/item/ea-sports-fc-26-para-nintendo-switch-2-1339500666 (mediana de 25 anuncios; enlace al más cercano (20 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-26-2873781.html
 
 ### EA SPORTS FC 27
 - Nuevo — GAME — 34,99 € — https://www.game.es/ea-sports-fc-27-nintendo-switch-2/264872
-- ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/ea-sports-fc-27-switch-2-1335019136 (mediana de 13 anuncios; enlace al más cercano (35 €))
+- ⭐ Usado — Wallapop — 35,00 € — https://es.wallapop.com/item/ea-sports-fc-27-switch-2-1335019136 (mediana de 12 anuncios; enlace al más cercano (35 €))
 - ⭐ Digital — eShop — 27,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html
 
 ### EA SPORTS Madden NFL 26
@@ -484,7 +484,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — GAME — 69,99 € — https://www.game.es/fire-emblem-fortunes-weave-nintendo-switch-2/263099
 - Nuevo — El Corte Inglés — 74,90 € — https://www.elcorteingles.es/videojuegos/A200988753-fire-emblem-fortunes-weave-nintendo-switch-2/
 - Nuevo — MediaMarkt · vendido por Blan SRL ES — 97,54 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-fire-emblem-fortunes-weave-juego-de-rol-187654356.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 52,98 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-1330724470 (mediana de 10 anuncios; enlace al más cercano (50.95 €))
+- ⭐ Usado — Wallapop — 55,00 € — https://es.wallapop.com/item/fire-emblem-fortune-s-weave-nintendo-switch-2-1335567134 (mediana de 11 anuncios; enlace al más cercano (55 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html
 
 ### Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition
@@ -647,7 +647,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 26,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-it-takes-two-game-key-card-1675797.html
 - Nuevo — Xtralife — 28,95 € — https://www.xtralife.com/producto/it-takes-two-switch-2-game-key-card/114152
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202414224-it-takes-two-gkc-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483 (mediana de 8 anuncios; enlace al más cercano (30 €))
+- ⭐ Usado — Wallapop — 30,00 € — https://es.wallapop.com/item/it-takes-two-switch2-nuevo-1335101483 (mediana de 9 anuncios; enlace al más cercano (30 €))
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/It-Takes-Two-3222039.html
 
 ### Jumbo Airport Story – Nintendo Switch 2 Edition
@@ -701,7 +701,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt — 67,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-nintendo-switch-2-lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-aventura-168280117.html
 - Nuevo — GAME — 69,99 € — https://www.game.es/lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-nintendo-switch-2/254994
 - Nuevo — El Corte Inglés — 84,90 € — https://www.elcorteingles.es/videojuegos/A200278417-lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-nintendo-switch-2/
-- ⭐ Usado — Wallapop — 44,50 € — https://es.wallapop.com/item/lego-batman-el-legado-caballero-oscuro-switch-2-1340277439 (mediana de 4 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 44,50 € — https://es.wallapop.com/item/lego-batman-el-legado-del-caballero-oscuro-switc-1339361170 (mediana de 4 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/LEGO-Batman-El-Legado-del-Caballero-Oscuro-2984554.html
 
 ### LEGO Harry Potter Collection
@@ -811,7 +811,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - Nuevo — MediaMarkt — 62,99 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-metroid-prime-4-beyond-1673181.html
 - Nuevo — MediaMarkt · vendido por Electro MGD — 70,31 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-accion-162742157.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por MS2 Digital — 90,59 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-metroid-prime-4-beyond-para-nintendo-switch-2-accion-177670068.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-edicion-1214359730 (mediana de 16 anuncios; enlace al más cercano (40 €))
+- ⭐ Usado — Wallapop — 40,00 € — https://es.wallapop.com/item/metroid-prime-4-beyond-nintendo-switch-2-edicion-1214359730 (mediana de 17 anuncios; enlace al más cercano (40 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Metroid-Prime-4-Beyond-Nintendo-Switch-2-Edition-2790001.html (pack de mejora: 9,99 €)
 
 ### Metroid Ravenous
@@ -830,7 +830,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt — 25,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-minecraft-ns2-plataformas-182960052.html
 - Nuevo — El Corte Inglés — 29,90 € — https://www.elcorteingles.es/videojuegos/A202011112-minecraft-nintendo-switch-2/
 - Nuevo — GAME — 29,99 € — https://www.game.es/minecraft-edicion-nintendo-switch-2/266289
-- ⭐ Usado — Wallapop — 24,00 € — https://es.wallapop.com/item/minecraft-nintendo-switch2-precintado-1339031529 (mediana de 17 anuncios; enlace al más cercano (24 €))
+- ⭐ Usado — Wallapop — 24,99 € — https://es.wallapop.com/item/precintado-minecraft-switch-2-nuevo-1332434634 (mediana de 17 anuncios; enlace al más cercano (24.99 €))
 - ⭐ Digital — eShop — 29,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Minecraft-3212505.html
 
 ### Minecraft Dungeons II
@@ -906,7 +906,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/NBA-2K26-2910946.html
 
 ### NBA 2K27
-- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/nba-2k27-nintendo-switch2-1338896449 (mediana de 3 anuncios; enlace al más cercano (50 €))
+- ⭐ Usado — Wallapop — 50,00 € — https://es.wallapop.com/item/nba-2k27-nintendo-switch2-1338896449 (mediana de 2 anuncios; enlace al más cercano (50 €))
 - ⭐ Digital — eShop — 31,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/NBA-2K27-3143988.html
 
 ### Nicktoons & The Dice of Destiny
@@ -1024,7 +1024,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — El Corte Inglés — 59,90 € — https://www.elcorteingles.es/videojuegos/A200044542-leyendas-pokemon-z-a-nintendo-switch-2-edtion/
 - Nuevo — GAME — 59,99 € — https://www.game.es/leyendas-pokemon-z-a-nsw2-edition-nintendo-switch-2/246605
 - Nuevo — Xtralife — 59,99 € — https://www.xtralife.com/producto/pokemon-leyendas-z-a-switch-2/104569
-- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1331215922 (mediana de 17 anuncios; enlace al más cercano (45 €))
+- ⭐ Usado — Wallapop — 45,00 € — https://es.wallapop.com/item/leyendas-pokemon-z-a-nintendo-switch-2-1331215922 (mediana de 18 anuncios; enlace al más cercano (45 €))
 - ⭐ Digital — eShop — 69,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Leyendas-Pokemon-Z-A-Nintendo-Switch-2-Edition-2827849.html (pack de mejora: 9,99 €)
 
 ### Pokémon Pokopia
@@ -1440,7 +1440,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition
 - ⭐ Nuevo — MediaMarkt — 69,90 € — https://www.mediamarkt.es/es/product/_nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-aventura-154058178.html
-- ⭐ Usado — Wallapop — 67,47 € — https://es.wallapop.com/item/the-legend-of-zelda-breath-of-the-wild-switch-1334581250 (mediana de 4 anuncios; enlace al más cercano (65 €))
+- ⭐ Usado — Wallapop — 69,95 € — https://es.wallapop.com/item/nuevo-legend-of-zelda-breath-of-the-wild-sw2-1336609766 (mediana de 3 anuncios; enlace al más cercano (69.95 €))
 - ⭐ Digital — eShop — 79,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Breath-of-the-Wild-Nintendo-Switch-2-Edition-2787250.html (pack de mejora: 9,99 €)
 
 ### The Legend of Zelda: Ocarina of Time
@@ -1580,7 +1580,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Nuevo — MediaMarkt · vendido por ePolis — 47,91 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-ns2-juego-de-lucha-172073589.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por ShopInpex — 53,36 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-game-key-card-deportes-170241550.html (vendedor externo del marketplace)
 - Nuevo — MediaMarkt · vendido por M24 — 66,96 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-wwe-2k26-para-nintendo-switch-2-edicion-estandar-genero-deportes-deportes-177671211.html (vendedor externo del marketplace)
-- ⭐ Usado — Wallapop — 29,00 € — https://es.wallapop.com/item/wwe-2k26-nintendo-switch-2-precintado-1332006821 (mediana de 2 anuncios; enlace al más cercano (29 €))
+- ⭐ Usado — Wallapop — 29,00 € — https://es.wallapop.com/item/wwe-2k26-nintendo-switch-2-1325564105 (mediana de 2 anuncios; enlace al más cercano (29 €))
 - ⭐ Digital — eShop — 23,09 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/WWE-2K26-Edicion-Estandar-3018249.html
 
 ### Xenoblade Chronicles 2 – Nintendo Switch 2 Edition
