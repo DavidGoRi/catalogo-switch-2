@@ -2,7 +2,7 @@
 
 Última consulta: 2027-01-02. Generado por `npm run prices` (scripts/update-prices.js). Los precios cambian a menudo: compruébalos en la tienda.
 
-- Con precio nuevo: **178** de 363
+- Con precio nuevo: **177** de 363
 - Con precio usado: **98**
 - Con precio digital (eShop): **341**
 - Sin ningún precio: **19**
@@ -1526,7 +1526,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 - ⭐ Digital — eShop — 53,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Tropico-7-Special-Edition-3266045.html
 
 ### Truxton Extreme
-- ⭐ Nuevo — GAME — 44,99 € — https://www.game.es/truxton-extreme-nintendo-switch-2/260740
+- Nuevo — GAME — 44,99 € — https://www.game.es/truxton-extreme-nintendo-switch-2/260740
 - ⭐ Digital — eShop — 22,99 € — https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Truxton-Extreme-3079724.html
 
 ### Two Point Hospital: Full Health Collection

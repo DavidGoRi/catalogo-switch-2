@@ -19806,11 +19806,7 @@
     ],
     "nsuid": "70010000118170",
     "precios": {
-      "nuevo": {
-        "minimo": 44.99,
-        "tienda": "GAME",
-        "url": "https://www.game.es/truxton-extreme-nintendo-switch-2/260740"
-      },
+      "nuevo": null,
       "usado": null,
       "digital": {
         "precio": 22.99,
@@ -19823,6 +19819,7 @@
           "precio": 44.99,
           "url": "https://www.game.es/truxton-extreme-nintendo-switch-2/260740",
           "nombre": "Truxton Extreme Nintendo Switch 2",
+          "agotado": true,
           "consultado": "2027-01-02"
         }
       ],
@@ -19836,12 +19833,6 @@
       },
       "actualizado": "2027-01-02",
       "minimos": {
-        "nuevo": {
-          "precio": 44.99,
-          "fecha": "2026-12-15T19:28Z",
-          "desde": "2026-12-15T19:28Z",
-          "maximo": 44.99
-        },
         "digital": {
           "precio": 22.99,
           "fecha": "2026-12-15T19:28Z",
