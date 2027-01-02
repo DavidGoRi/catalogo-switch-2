@@ -12518,13 +12518,6 @@
           "desde": "2026-12-15T19:05Z",
           "maximo": 24.99
         }
-      },
-      "bajada": {
-        "tipo": "digital",
-        "antes": 24.99,
-        "ahora": 16.24,
-        "pct": 35,
-        "fecha": "2026-12-26T07:08Z"
       }
     },
     "fisico": true
