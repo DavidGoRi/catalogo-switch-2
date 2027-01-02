@@ -19,7 +19,7 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 | Carrefour | bloqueada | robots.txt no permite / | 0 |
 | CeX | bloqueada | HTTP 403 | 0 |
 | GAME | ok | 311 fichas de Switch 2 en el sitemap; 151 fichas consultadas | 137 |
-| El Corte Inglés | ok | 245 fichas de Switch 2 en el sitemap; 117 fichas consultadas | 117 |
+| El Corte Inglés | ok | 243 fichas de Switch 2 en el sitemap; 115 fichas consultadas | 115 |
 | Xtralife | ok | 168 fichas de Switch 2 en el sitemap; 34 fichas consultadas | 31 |
 | MediaMarkt | bloqueada | HTTP 403 (se mantienen los últimos precios conocidos) | 160 |
 | eShop Nintendo | ok | 840 fichas de Switch 2 en el catálogo de Nintendo España | 341 |
@@ -733,7 +733,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Little Nightmares III
 - ⭐ ⚠️ Nuevo — MediaMarkt — 24,90 € — https://www.mediamarkt.es/es/product/_juego-nintendo-switch-2-little-nightmares-iii-aventura-159463456.html
-- Nuevo — El Corte Inglés — 24,90 € — https://www.elcorteingles.es/videojuegos/A200045444-little-nightmares-iii-nintendo-switch-2/
 - Nuevo — GAME — 24,99 € — https://www.game.es/little-nightmares-iii-nintendo-switch-2/257941
 - Nuevo — GAME — 29,99 € — https://www.game.es/little-nightmares-iii-nintendo-switch-2/247726
 - Nuevo — Xtralife — 36,95 € — https://www.xtralife.com/producto/little-nightmares-iii-switch-2/103745
@@ -881,7 +880,6 @@ En el usado de Wallapop y eBay el precio es la **mediana** de los anuncios razon
 
 ### Moonlight Peaks – Nintendo Switch 2 Edition
 - Nuevo — GAME — 44,99 € — https://www.game.es/moonlight-peaks-nintendo-switch-2-edition/268607
-- Nuevo — El Corte Inglés — 49,99 € — https://www.elcorteingles.es/videojuegos/A200983411-moonlight-peaks-nintendo-switch-2-edition/
 - ⭐ Digital — eShop — 31,99 € — https://www.nintendo.com/es-es/Juegos/Nintendo-Switch-2-Edition/Moonlight-Peaks-Nintendo-Switch-2-Edition-3115563.html (pack de mejora: 5,00 €)
 
 ### Moonlighter 2: The Endless Vault
